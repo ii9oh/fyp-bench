@@ -1,0 +1,4 @@
++ cd '/Users/sohaib/Desktop/APU/Semester 2/RMCE/final assignment/fyp-bench'
++ scripts/make_model.sh google/gemma-4-E2B-it gemma-4-E2B-it Q4_K_M
+== download google/gemma-4-E2B-it @ 4adf15748de9e1a0097b6274cee9c15836c41c37
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.

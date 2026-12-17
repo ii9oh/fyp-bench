@@ -1,0 +1,42 @@
+{
+  "plan_id": "android-energy-llama1b-2026-12-05",
+  "platform_engine_args": {
+    "android": [
+      "-c",
+      "4096",
+      "-t",
+      "8",
+      "--jinja",
+      "--cache-ram",
+      "0"
+    ],
+    "ios": [
+      "-c",
+      "4096",
+      "-ngl",
+      "99",
+      "--jinja",
+      "--cache-ram",
+      "0"
+    ]
+  },
+  "min_cooldown_s": 120,
+  "idle_baseline_s": 30,
+  "cooldown_between_items_s": 0,
+  "receiver_url": "http://192.168.8.112:8765/upload",
+  "receiver_token": "u4F6Nq-mhSPqr8yBTRyF6w",
+  "jobs": [
+    {
+      "job_id": "llama-3.2-1b-instruct__gguf-imatrix__Q4_K_M-imml",
+      "model": "llama-3.2-1b-instruct",
+      "method": "gguf-imatrix",
+      "variant": "Q4_K_M-imml",
+      "bits": 4,
+      "file": "Llama-3.2-1B-Instruct-Q4_K_M-imml.gguf",
+      "sha256": "ac737ceb9d330804827948d7ab9eb8a8c860c34198fe96064af89e01d784138f",
+      "requests": "smoke30.jsonl",
+      "chat_template_kwargs": {},
+      "notes": "energy run: unplugged, current integral + battery %"
+    }
+  ]
+}

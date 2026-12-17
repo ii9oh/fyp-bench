@@ -1,0 +1,90 @@
+{
+  "plan_id": "ios-ladder-llama1b-2026-12-05",
+  "platform_engine_args": {
+    "android": [
+      "-c",
+      "4096",
+      "-t",
+      "8",
+      "--jinja",
+      "--cache-ram",
+      "0"
+    ],
+    "ios": [
+      "-c",
+      "4096",
+      "-ngl",
+      "99",
+      "--jinja",
+      "--cache-ram",
+      "0"
+    ]
+  },
+  "min_cooldown_s": 120,
+  "idle_baseline_s": 30,
+  "cooldown_between_items_s": 0,
+  "receiver_url": "http://192.168.8.112:8765/upload",
+  "receiver_token": "3Zy2O9ejJ8InmpoE8VijEQ",
+  "jobs": [
+    {
+      "job_id": "llama-3.2-1b-instruct__Q8_0",
+      "model": "llama-3.2-1b-instruct",
+      "method": "gguf",
+      "variant": "Q8_0",
+      "bits": 8,
+      "file": "Llama-3.2-1B-Instruct-Q8_0.gguf",
+      "sha256": "9ae56e1d682502150d27b0176371d8c372f70f91d3f426c4189c8ed8250ec89c",
+      "requests": "smoke30.jsonl",
+      "chat_template_kwargs": {},
+      "notes": ""
+    },
+    {
+      "job_id": "llama-3.2-1b-instruct__Q4_K_M",
+      "model": "llama-3.2-1b-instruct",
+      "method": "gguf",
+      "variant": "Q4_K_M",
+      "bits": 4,
+      "file": "Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+      "sha256": "0060df406df0e87f8e23e92691edcb538db28ceae34a361db1eac0589d127f99",
+      "requests": "smoke30.jsonl",
+      "chat_template_kwargs": {},
+      "notes": ""
+    },
+    {
+      "job_id": "llama-3.2-1b-instruct__gguf-imatrix__Q4_K_M-imml",
+      "model": "llama-3.2-1b-instruct",
+      "method": "gguf-imatrix",
+      "variant": "Q4_K_M-imml",
+      "bits": 4,
+      "file": "Llama-3.2-1B-Instruct-Q4_K_M-imml.gguf",
+      "sha256": "ac737ceb9d330804827948d7ab9eb8a8c860c34198fe96064af89e01d784138f",
+      "requests": "smoke30.jsonl",
+      "chat_template_kwargs": {},
+      "notes": ""
+    },
+    {
+      "job_id": "llama-3.2-1b-instruct__gguf-imatrix__Q3_K_M-imml",
+      "model": "llama-3.2-1b-instruct",
+      "method": "gguf-imatrix",
+      "variant": "Q3_K_M-imml",
+      "bits": 3,
+      "file": "Llama-3.2-1B-Instruct-Q3_K_M-imml.gguf",
+      "sha256": "8135b74eb8520181b65b74fefb29ca42c402aa15c91ee6a7e3739f2e4e83411b",
+      "requests": "smoke30.jsonl",
+      "chat_template_kwargs": {},
+      "notes": ""
+    },
+    {
+      "job_id": "llama-3.2-1b-instruct__gguf-imatrix__Q2_K-imml",
+      "model": "llama-3.2-1b-instruct",
+      "method": "gguf-imatrix",
+      "variant": "Q2_K-imml",
+      "bits": 2,
+      "file": "Llama-3.2-1B-Instruct-Q2_K-imml.gguf",
+      "sha256": "08b47c5cf6fdaec65e02e16f0ad0a3dec9642fae7970183dcc1c8aa899881039",
+      "requests": "smoke30.jsonl",
+      "chat_template_kwargs": {},
+      "notes": ""
+    }
+  ]
+}

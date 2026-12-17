@@ -1,0 +1,51 @@
+model,version,item_set,n,lenient_pct,strict_pct,capped_wrong_pct,k_lenient,k_strict,k_capped_wrong,source
+llama-3.2-1b-instruct,F16,own items,450,26.44,26.00,26.00,119,117,117,results/quant/acc/mac-llama-3.2-1b-instruct-F16.jsonl; results/quant/acc/mac-llama-3.2-1b-instruct-F16-mc.jsonl
+llama-3.2-1b-instruct,F16,MATH210,210,18.57,18.10,18.10,39,38,38,results/quant/acc/mac-llama-3.2-1b-instruct-F16.jsonl; results/quant/acc/mac-llama-3.2-1b-instruct-F16-mc.jsonl
+llama-3.2-1b-instruct,Q4_K_M,own items,450,22.00,21.56,21.56,99,97,97,results/quant/acc/mac-llama-3.2-1b-instruct-Q4_K_M.jsonl; results/quant/acc/mac-llama-3.2-1b-instruct-Q4_K_M-mc.jsonl
+llama-3.2-1b-instruct,Q4_K_M,MATH210,210,15.71,15.24,15.24,33,32,32,results/quant/acc/mac-llama-3.2-1b-instruct-Q4_K_M.jsonl; results/quant/acc/mac-llama-3.2-1b-instruct-Q4_K_M-mc.jsonl
+llama-3.2-1b-instruct,Q4_K_M-imml,own items,450,24.44,23.78,23.78,110,107,107,results/quant/acc/mac-llama-3.2-1b-instruct-Q4_K_M-imml.jsonl; results/quant/acc/mac-llama-3.2-1b-instruct-Q4_K_M-imml-mc.jsonl
+llama-3.2-1b-instruct,Q4_K_M-imml,MATH210,210,20.48,19.52,19.52,43,41,41,results/quant/acc/mac-llama-3.2-1b-instruct-Q4_K_M-imml.jsonl; results/quant/acc/mac-llama-3.2-1b-instruct-Q4_K_M-imml-mc.jsonl
+llama-3.2-1b-instruct,Q3_K_M-imml,own items,450,19.11,18.89,18.89,86,85,85,results/quant/acc/mac-llama-3.2-1b-instruct-Q3_K_M-imml.jsonl; results/quant/acc/mac-llama-3.2-1b-instruct-Q3_K_M-imml-mc.jsonl
+llama-3.2-1b-instruct,Q3_K_M-imml,MATH210,210,11.43,10.95,10.95,24,23,23,results/quant/acc/mac-llama-3.2-1b-instruct-Q3_K_M-imml.jsonl; results/quant/acc/mac-llama-3.2-1b-instruct-Q3_K_M-imml-mc.jsonl
+llama-3.2-1b-instruct,Q2_K-imml,own items,450,4.67,3.11,3.11,21,14,14,results/quant/acc/mac-llama-3.2-1b-instruct-Q2_K-imml.jsonl; results/quant/acc/mac-llama-3.2-1b-instruct-Q2_K-imml-mc.jsonl
+llama-3.2-1b-instruct,Q2_K-imml,MATH210,210,3.81,1.90,1.90,8,4,4,results/quant/acc/mac-llama-3.2-1b-instruct-Q2_K-imml.jsonl; results/quant/acc/mac-llama-3.2-1b-instruct-Q2_K-imml-mc.jsonl
+qwen3.5-2b,F16,own items,450,50.44,48.22,48.00,227,217,216,results/quant/acc/mac-qwen3.5-2b-F16.jsonl; results/quant/acc/mac-qwen3.5-2b-F16-mc.jsonl
+qwen3.5-2b,F16,MATH210,210,43.33,40.48,40.48,91,85,85,results/quant/acc/mac-qwen3.5-2b-F16.jsonl; results/quant/acc/mac-qwen3.5-2b-F16-mc.jsonl
+qwen3.5-2b,Q4_K_M,own items,450,40.67,38.22,38.22,183,172,172,results/quant/acc/mac-qwen3.5-2b-Q4_K_M.jsonl; results/quant/acc/mac-qwen3.5-2b-Q4_K_M-mc.jsonl
+qwen3.5-2b,Q4_K_M,MATH210,210,31.90,30.48,30.48,67,64,64,results/quant/acc/mac-qwen3.5-2b-Q4_K_M.jsonl; results/quant/acc/mac-qwen3.5-2b-Q4_K_M-mc.jsonl
+qwen3.5-2b,Q4_K_M-imml,own items,450,50.44,48.00,48.00,227,216,216,results/quant/acc/mac-qwen3.5-2b-Q4_K_M-imml.jsonl; results/quant/acc/mac-qwen3.5-2b-Q4_K_M-imml-mc.jsonl
+qwen3.5-2b,Q4_K_M-imml,MATH210,210,42.38,39.05,39.05,89,82,82,results/quant/acc/mac-qwen3.5-2b-Q4_K_M-imml.jsonl; results/quant/acc/mac-qwen3.5-2b-Q4_K_M-imml-mc.jsonl
+qwen3.5-2b,Q3_K_M-imml,own items,450,34.00,32.44,32.44,153,146,146,results/quant/acc/mac-qwen3.5-2b-Q3_K_M-imml.jsonl; results/quant/acc/mac-qwen3.5-2b-Q3_K_M-imml-mc.jsonl
+qwen3.5-2b,Q3_K_M-imml,MATH210,210,29.52,26.67,26.67,62,56,56,results/quant/acc/mac-qwen3.5-2b-Q3_K_M-imml.jsonl; results/quant/acc/mac-qwen3.5-2b-Q3_K_M-imml-mc.jsonl
+qwen3.5-2b,Q2_K-imml,own items,450,33.11,30.00,18.22,149,135,82,results/quant/acc/mac-qwen3.5-2b-Q2_K-imml.jsonl; results/quant/acc/mac-qwen3.5-2b-Q2_K-imml-mc.jsonl
+qwen3.5-2b,Q2_K-imml,MATH210,210,28.10,23.81,17.14,59,50,36,results/quant/acc/mac-qwen3.5-2b-Q2_K-imml.jsonl; results/quant/acc/mac-qwen3.5-2b-Q2_K-imml-mc.jsonl
+gemma-4-e2b-it,Q8_0-cpu,own items,210,51.90,48.57,47.62,109,102,100,results/quant/acc/mac-gemma-4-e2b-it-Q8_0-cpu-math30.jsonl; results/quant/acc/mac-gemma-4-e2b-it-Q8_0-cpu-mc.jsonl
+gemma-4-e2b-it,Q8_0-cpu,MATH210,210,51.90,48.57,47.62,109,102,100,results/quant/acc/mac-gemma-4-e2b-it-Q8_0-cpu-math30.jsonl; results/quant/acc/mac-gemma-4-e2b-it-Q8_0-cpu-mc.jsonl
+gemma-4-e2b-it,Q4_K_M,own items,210,49.52,44.29,44.29,104,93,93,results/quant/acc/mac-gemma-4-e2b-it-Q4_K_M-math30.jsonl; results/quant/acc/mac-gemma-4-e2b-it-Q4_K_M-mc.jsonl
+gemma-4-e2b-it,Q4_K_M,MATH210,210,49.52,44.29,44.29,104,93,93,results/quant/acc/mac-gemma-4-e2b-it-Q4_K_M-math30.jsonl; results/quant/acc/mac-gemma-4-e2b-it-Q4_K_M-mc.jsonl
+gemma-4-e2b-it,Q4_K_M-imml,own items,210,50.48,46.19,45.71,106,97,96,results/quant/acc/mac-gemma-4-e2b-it-Q4_K_M-imml-math30.jsonl; results/quant/acc/mac-gemma-4-e2b-it-Q4_K_M-imml-mc.jsonl
+gemma-4-e2b-it,Q4_K_M-imml,MATH210,210,50.48,46.19,45.71,106,97,96,results/quant/acc/mac-gemma-4-e2b-it-Q4_K_M-imml-math30.jsonl; results/quant/acc/mac-gemma-4-e2b-it-Q4_K_M-imml-mc.jsonl
+gemma-4-e2b-it,Q3_K_M-imml,own items,210,49.05,43.33,43.33,103,91,91,results/quant/acc/mac-gemma-4-e2b-it-Q3_K_M-imml-math30.jsonl; results/quant/acc/mac-gemma-4-e2b-it-Q3_K_M-imml-mc.jsonl
+gemma-4-e2b-it,Q3_K_M-imml,MATH210,210,49.05,43.33,43.33,103,91,91,results/quant/acc/mac-gemma-4-e2b-it-Q3_K_M-imml-math30.jsonl; results/quant/acc/mac-gemma-4-e2b-it-Q3_K_M-imml-mc.jsonl
+gemma-4-e2b-it,Q2_K-imml,own items,210,42.86,38.57,38.57,90,81,81,results/quant/acc/mac-gemma-4-e2b-it-Q2_K-imml-math30.jsonl; results/quant/acc/mac-gemma-4-e2b-it-Q2_K-imml-mc.jsonl
+gemma-4-e2b-it,Q2_K-imml,MATH210,210,42.86,38.57,38.57,90,81,81,results/quant/acc/mac-gemma-4-e2b-it-Q2_K-imml-math30.jsonl; results/quant/acc/mac-gemma-4-e2b-it-Q2_K-imml-mc.jsonl
+phi-4-mini-instruct,Q8_0,own items,210,57.62,57.14,56.67,121,120,119,results/quant/acc/mac-phi-4-mini-instruct-Q8_0-math30.jsonl; results/quant/acc/mac-phi-4-mini-instruct-Q8_0-mc.jsonl
+phi-4-mini-instruct,Q8_0,MATH210,210,57.62,57.14,56.67,121,120,119,results/quant/acc/mac-phi-4-mini-instruct-Q8_0-math30.jsonl; results/quant/acc/mac-phi-4-mini-instruct-Q8_0-mc.jsonl
+phi-4-mini-instruct,Q4_K_M,own items,210,46.67,45.71,45.71,98,96,96,results/quant/acc/mac-phi-4-mini-instruct-Q4_K_M-math30.jsonl; results/quant/acc/mac-phi-4-mini-instruct-Q4_K_M-mc.jsonl
+phi-4-mini-instruct,Q4_K_M,MATH210,210,46.67,45.71,45.71,98,96,96,results/quant/acc/mac-phi-4-mini-instruct-Q4_K_M-math30.jsonl; results/quant/acc/mac-phi-4-mini-instruct-Q4_K_M-mc.jsonl
+phi-4-mini-instruct,Q4_K_M-imml,own items,210,52.38,51.90,51.90,110,109,109,results/quant/acc/mac-phi-4-mini-instruct-Q4_K_M-imml-math30.jsonl; results/quant/acc/mac-phi-4-mini-instruct-Q4_K_M-imml-mc.jsonl
+phi-4-mini-instruct,Q4_K_M-imml,MATH210,210,52.38,51.90,51.90,110,109,109,results/quant/acc/mac-phi-4-mini-instruct-Q4_K_M-imml-math30.jsonl; results/quant/acc/mac-phi-4-mini-instruct-Q4_K_M-imml-mc.jsonl
+phi-4-mini-instruct,Q3_K_M-imml,own items,210,45.71,45.24,45.24,96,95,95,results/quant/acc/mac-phi-4-mini-instruct-Q3_K_M-imml-math30.jsonl; results/quant/acc/mac-phi-4-mini-instruct-Q3_K_M-imml-mc.jsonl
+phi-4-mini-instruct,Q3_K_M-imml,MATH210,210,45.71,45.24,45.24,96,95,95,results/quant/acc/mac-phi-4-mini-instruct-Q3_K_M-imml-math30.jsonl; results/quant/acc/mac-phi-4-mini-instruct-Q3_K_M-imml-mc.jsonl
+phi-4-mini-instruct,Q2_K-imml,own items,210,32.38,31.43,31.43,68,66,66,results/quant/acc/mac-phi-4-mini-instruct-Q2_K-imml-math30.jsonl; results/quant/acc/mac-phi-4-mini-instruct-Q2_K-imml-mc.jsonl
+phi-4-mini-instruct,Q2_K-imml,MATH210,210,32.38,31.43,31.43,68,66,66,results/quant/acc/mac-phi-4-mini-instruct-Q2_K-imml-math30.jsonl; results/quant/acc/mac-phi-4-mini-instruct-Q2_K-imml-mc.jsonl
+qwen3.5-4b,Q8_0-cpu,own items,116,80.17,76.72,76.72,93,89,89,results/quant/acc/mac-qwen3.5-4b-Q8_0-cpu-math30.jsonl; results/quant/acc/mac-qwen3.5-4b-Q8_0-cpu-mc.jsonl
+qwen3.5-4b,Q8_0-cpu,MATH210,116,80.17,76.72,76.72,93,89,89,results/quant/acc/mac-qwen3.5-4b-Q8_0-cpu-math30.jsonl; results/quant/acc/mac-qwen3.5-4b-Q8_0-cpu-mc.jsonl
+qwen3.5-4b,Q4_K_M,own items,210,67.62,64.29,63.33,142,135,133,results/quant/acc/mac-qwen3.5-4b-Q4_K_M-math30.jsonl; results/quant/acc/mac-qwen3.5-4b-Q4_K_M-mc.jsonl
+qwen3.5-4b,Q4_K_M,MATH210,210,67.62,64.29,63.33,142,135,133,results/quant/acc/mac-qwen3.5-4b-Q4_K_M-math30.jsonl; results/quant/acc/mac-qwen3.5-4b-Q4_K_M-mc.jsonl
+qwen3.5-4b,Q4_K_M-imml,own items,210,66.19,65.71,65.71,139,138,138,results/quant/acc/mac-qwen3.5-4b-Q4_K_M-imml-math30.jsonl; results/quant/acc/mac-qwen3.5-4b-Q4_K_M-imml-mc.jsonl
+qwen3.5-4b,Q4_K_M-imml,MATH210,210,66.19,65.71,65.71,139,138,138,results/quant/acc/mac-qwen3.5-4b-Q4_K_M-imml-math30.jsonl; results/quant/acc/mac-qwen3.5-4b-Q4_K_M-imml-mc.jsonl
+qwen3.5-4b,Q3_K_M-imml,own items,210,64.76,62.38,62.38,136,131,131,results/quant/acc/mac-qwen3.5-4b-Q3_K_M-imml-math30.jsonl; results/quant/acc/mac-qwen3.5-4b-Q3_K_M-imml-mc.jsonl
+qwen3.5-4b,Q3_K_M-imml,MATH210,210,64.76,62.38,62.38,136,131,131,results/quant/acc/mac-qwen3.5-4b-Q3_K_M-imml-math30.jsonl; results/quant/acc/mac-qwen3.5-4b-Q3_K_M-imml-mc.jsonl
+qwen3.5-4b,Q2_K-imml,own items,210,58.57,54.76,54.76,123,115,115,results/quant/acc/mac-qwen3.5-4b-Q2_K-imml-math30.jsonl; results/quant/acc/mac-qwen3.5-4b-Q2_K-imml-mc.jsonl
+qwen3.5-4b,Q2_K-imml,MATH210,210,58.57,54.76,54.76,123,115,115,results/quant/acc/mac-qwen3.5-4b-Q2_K-imml-math30.jsonl; results/quant/acc/mac-qwen3.5-4b-Q2_K-imml-mc.jsonl

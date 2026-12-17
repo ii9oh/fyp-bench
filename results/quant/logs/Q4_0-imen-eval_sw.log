@@ -1,0 +1,65 @@
+0.00.647.622 W model has unused tensor blk.24.attn_norm.weight (size = 8192 bytes) -- ignoring
+0.00.647.627 W model has unused tensor blk.24.post_attention_norm.weight (size = 8192 bytes) -- ignoring
+0.00.647.632 W model has unused tensor blk.24.attn_q.weight (size = 4718592 bytes) -- ignoring
+0.00.647.634 W model has unused tensor blk.24.attn_k.weight (size = 589824 bytes) -- ignoring
+0.00.647.636 W model has unused tensor blk.24.attn_v.weight (size = 589824 bytes) -- ignoring
+0.00.647.643 W model has unused tensor blk.24.attn_output.weight (size = 2359296 bytes) -- ignoring
+0.00.647.645 W model has unused tensor blk.24.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.00.647.647 W model has unused tensor blk.24.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.00.647.649 W model has unused tensor blk.24.ffn_gate.weight (size = 7077888 bytes) -- ignoring
+0.00.647.651 W model has unused tensor blk.24.ffn_down.weight (size = 7077888 bytes) -- ignoring
+0.00.647.653 W model has unused tensor blk.24.ffn_up.weight (size = 7077888 bytes) -- ignoring
+0.00.647.656 W model has unused tensor blk.24.nextn.eh_proj.weight (size = 4718592 bytes) -- ignoring
+0.00.647.658 W model has unused tensor blk.24.nextn.enorm.weight (size = 8192 bytes) -- ignoring
+0.00.647.660 W model has unused tensor blk.24.nextn.hnorm.weight (size = 8192 bytes) -- ignoring
+0.00.647.667 W model has unused tensor blk.24.nextn.shared_head_norm.weight (size = 8192 bytes) -- ignoring
+0.00.753.015 I cmn          init: llama threadpool init, n_threads = 4
+0.00.800.868 I 
+0.00.800.896 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | LLAMAFILE = 1 | ACCELERATE = 1 | REPACK = 1 | 
+0.00.811.907 I kl_divergence: computing over 2 chunks, n_ctx=512, batch_size=512, n_seq=1
+0.01.837.798 I kl_divergence: 1.03 seconds per pass - ETA 0.03 minutes
+
+chunk             PPL               ln(PPL(Q)/PPL(base))          KL Divergence              Δp RMS            Same top p
+   1       4.3476 ±    0.5511       0.05665 ±    0.02613       0.07123 ±    0.00619     8.839 ±  0.864 %    88.235 ±  2.022 %
+   2       2.8201 ±    0.2213       0.05273 ±    0.01495       0.04620 ±    0.00347     7.265 ±  0.558 %    92.549 ±  1.164 %
+
+====== Perplexity statistics ======
+Mean PPL(Q)                   :   2.820092 ±   0.221271
+Mean PPL(base)                :   2.675235 ±   0.202630
+Cor(ln(PPL(Q)), ln(PPL(base))):  98.18%
+Mean ln(PPL(Q)/PPL(base))     :   0.052732 ±   0.014953
+Mean PPL(Q)/PPL(base)         :   1.054147 ±   0.015763
+Mean PPL(Q)-PPL(base)         :   0.144857 ±   0.044481
+
+====== KL divergence statistics ======
+Mean    KLD:   0.046195 ±   0.003473
+Maximum KLD:   0.649954
+99.9%   KLD:   0.640647
+99.0%   KLD:   0.358684
+95.0%   KLD:   0.172757
+90.0%   KLD:   0.120036
+Median  KLD:   0.014725
+10.0%   KLD:   0.000078
+ 5.0%   KLD:   0.000028
+ 1.0%   KLD:   0.000004
+ 0.1%   KLD:   0.000001
+Minimum KLD:   0.000001
+
+====== Token probability statistics ======
+Mean    Δp: -0.932 ± 0.319 %
+Maximum Δp: 49.134%
+99.9%   Δp: 38.324%
+99.0%   Δp: 17.105%
+95.0%   Δp:  9.479%
+90.0%   Δp:  4.050%
+75.0%   Δp:  0.110%
+Median  Δp: -0.049%
+25.0%   Δp: -1.652%
+10.0%   Δp: -7.830%
+ 5.0%   Δp: -13.757%
+ 1.0%   Δp: -22.946%
+ 0.1%   Δp: -40.496%
+Minimum Δp: -41.880%
+RMS Δp    :  7.265 ± 0.558 %
+Same top p: 92.549 ± 1.164 %
+

@@ -1,0 +1,1191 @@
+{
+ "R0": {
+  "first": {
+   "Gemma 4 E2B": {
+    "capped_wrong:r0": [
+     "Q3_K_M-imml",
+     [
+      "commonsense"
+     ]
+    ],
+    "capped_wrong:r0s": [
+     "4-bit",
+     [
+      "commonsense"
+     ]
+    ],
+    "capped_wrong:r1": [
+     "Q3_K_M-imml",
+     [
+      "commonsense"
+     ]
+    ],
+    "capped_wrong:r2": [
+     "Q3_K_M-imml",
+     [
+      "commonsense"
+     ]
+    ],
+    "lenient:r0": [
+     "Q3_K_M-imml",
+     [
+      "commonsense"
+     ]
+    ],
+    "lenient:r0s": [
+     "4-bit",
+     [
+      "commonsense"
+     ]
+    ],
+    "lenient:r1": [
+     "Q3_K_M-imml",
+     [
+      "commonsense"
+     ]
+    ],
+    "lenient:r2": [
+     "Q3_K_M-imml",
+     [
+      "commonsense"
+     ]
+    ],
+    "strict:r0": [
+     "Q3_K_M-imml",
+     [
+      "commonsense"
+     ]
+    ],
+    "strict:r0s": [
+     "4-bit",
+     [
+      "commonsense"
+     ]
+    ],
+    "strict:r1": [
+     "Q3_K_M-imml",
+     [
+      "commonsense"
+     ]
+    ],
+    "strict:r2": [
+     "Q3_K_M-imml",
+     [
+      "commonsense",
+      "maths"
+     ]
+    ]
+   },
+   "Llama 3.2 1B": {
+    "capped_wrong:r0": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "capped_wrong:r0s": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "capped_wrong:r1": [
+     "Q2_K-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "capped_wrong:r2": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "lenient:r0": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "lenient:r0s": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "lenient:r1": [
+     "Q2_K-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "lenient:r2": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "strict:r0": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "strict:r0s": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "strict:r1": [
+     "Q2_K-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "strict:r2": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ]
+   },
+   "Phi-4-mini": {
+    "capped_wrong:r0": [
+     "Q4_K_M-imml",
+     [
+      "multilingual"
+     ]
+    ],
+    "capped_wrong:r0s": [
+     "4-bit",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "capped_wrong:r1": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "capped_wrong:r2": [
+     "Q4_K_M-imml",
+     [
+      "multilingual"
+     ]
+    ],
+    "lenient:r0": [
+     "Q4_K_M-imml",
+     [
+      "multilingual"
+     ]
+    ],
+    "lenient:r0s": [
+     "4-bit",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "lenient:r1": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "lenient:r2": [
+     "Q4_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "strict:r0": [
+     "Q4_K_M-imml",
+     [
+      "multilingual"
+     ]
+    ],
+    "strict:r0s": [
+     "4-bit",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "strict:r1": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "strict:r2": [
+     "Q4_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ]
+   },
+   "Qwen3.5 2B": {
+    "capped_wrong:r0": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "capped_wrong:r0s": [
+     "4-bit",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "capped_wrong:r1": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "capped_wrong:r2": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "lenient:r0": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "lenient:r0s": [
+     "4-bit",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "lenient:r1": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "lenient:r2": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "strict:r0": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "strict:r0s": [
+     "4-bit",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "strict:r1": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "strict:r2": [
+     "Q3_K_M-imml",
+     [
+      "maths",
+      "multilingual"
+     ]
+    ]
+   },
+   "Qwen3.5 4B": {
+    "capped_wrong:r0": [
+     "Q2_K-imml",
+     [
+      "knowledge",
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "capped_wrong:r0s": [
+     "Q2_K-imml",
+     [
+      "knowledge",
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "capped_wrong:r1": [
+     null,
+     []
+    ],
+    "capped_wrong:r2": [
+     "Q2_K-imml",
+     [
+      "knowledge",
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "lenient:r0": [
+     "Q2_K-imml",
+     [
+      "knowledge",
+      "maths"
+     ]
+    ],
+    "lenient:r0s": [
+     "Q2_K-imml",
+     [
+      "knowledge",
+      "maths"
+     ]
+    ],
+    "lenient:r1": [
+     null,
+     []
+    ],
+    "lenient:r2": [
+     "Q2_K-imml",
+     [
+      "knowledge",
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "strict:r0": [
+     "Q2_K-imml",
+     [
+      "knowledge",
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "strict:r0s": [
+     "Q2_K-imml",
+     [
+      "knowledge",
+      "maths",
+      "multilingual"
+     ]
+    ],
+    "strict:r1": [
+     null,
+     []
+    ],
+    "strict:r2": [
+     "Q2_K-imml",
+     [
+      "knowledge",
+      "maths",
+      "multilingual"
+     ]
+    ]
+   }
+  },
+  "imml4_hits": [
+   {
+    "capability": "multilingual",
+    "ci": [
+     -0.1371353543497872,
+     -0.005939482638121343
+    ],
+    "delta": -0.07222222222222222,
+    "model": "phi-4-mini-instruct",
+    "p": 0.04703102743951604,
+    "p_holm": 0.3762482195161283
+   }
+  ],
+  "maths_or_multilingual_first": {
+   "r0": [
+    "Llama 3.2 1B",
+    "Qwen3.5 2B",
+    "Phi-4-mini",
+    "Qwen3.5 4B"
+   ],
+   "r0s": [
+    "Llama 3.2 1B",
+    "Qwen3.5 2B",
+    "Phi-4-mini",
+    "Qwen3.5 4B"
+   ],
+   "r1": [
+    "Llama 3.2 1B",
+    "Qwen3.5 2B",
+    "Phi-4-mini"
+   ],
+   "r2": [
+    "Llama 3.2 1B",
+    "Qwen3.5 2B",
+    "Phi-4-mini",
+    "Qwen3.5 4B"
+   ]
+  },
+  "maths_or_multilingual_first_R0_by_scoring_rule": {
+   "capped_wrong": 4,
+   "lenient": 4,
+   "strict": 4
+  },
+  "plan_file_mtime": "2026-10-06 08:19:27 UTC",
+  "stock4_hits": [
+   {
+    "capability": "maths",
+    "ci": [
+     -0.1738525446737694,
+     -0.053261258913345925
+    ],
+    "delta": -0.11428571428571428,
+    "model": "qwen3.5-2b"
+   },
+   {
+    "capability": "multilingual",
+    "ci": [
+     -0.16182292190439213,
+     -0.03701489415960521
+    ],
+    "delta": -0.1,
+    "model": "qwen3.5-2b"
+   },
+   {
+    "capability": "commonsense",
+    "ci": [
+     -0.08017213180040844,
+     -0.01977938205094587
+    ],
+    "delta": -0.05,
+    "model": "gemma-4-e2b-it"
+   },
+   {
+    "capability": "maths",
+    "ci": [
+     -0.16532894339197174,
+     -0.052058777484117975
+    ],
+    "delta": -0.10952380952380952,
+    "model": "phi-4-mini-instruct"
+   },
+   {
+    "capability": "multilingual",
+    "ci": [
+     -0.19661989975708782,
+     -0.06760920682992166
+    ],
+    "delta": -0.13333333333333333,
+    "model": "phi-4-mini-instruct"
+   }
+  ]
+ },
+ "android_app_vs_mac_pooled_imml_unplugged": {
+  "commonsense": {
+   "flips": 0,
+   "n": 30
+  },
+  "knowledge": {
+   "flips": 1,
+   "n": 15
+  },
+  "maths": {
+   "flips": 7,
+   "n": 105
+  },
+  "multilingual": {
+   "flips": 6,
+   "n": 90
+  }
+ },
+ "first_capability_count_R1": {
+  "commonsense": 1,
+  "maths": 3,
+  "multilingual": 3
+ },
+ "first_rung_R1": {
+  "gemma-4-e2b-it": {
+   "capabilities": [
+    "commonsense"
+   ],
+   "rung": "Q3_K_M-imml"
+  },
+  "llama-3.2-1b-instruct": {
+   "capabilities": [
+    "maths",
+    "multilingual"
+   ],
+   "rung": "Q2_K-imml"
+  },
+  "phi-4-mini-instruct": {
+   "capabilities": [
+    "maths",
+    "multilingual"
+   ],
+   "rung": "Q3_K_M-imml"
+  },
+  "qwen3.5-2b": {
+   "capabilities": [
+    "maths",
+    "multilingual"
+   ],
+   "rung": "Q3_K_M-imml"
+  },
+  "qwen3.5-4b": {
+   "capabilities": [],
+   "rung": null
+  }
+ },
+ "floor": {
+  "commonsense": {
+   "flips": 6,
+   "n": 400
+  },
+  "knowledge": {
+   "flips": 6,
+   "n": 200
+  },
+  "maths": {
+   "flips": 48,
+   "n": 210
+  },
+  "multilingual": {
+   "flips": 43,
+   "n": 180
+  }
+ },
+ "floor4": {
+  "above_mc": 27
+ },
+ "floor_label_counts": {
+  "commonsense|above floor": 17,
+  "commonsense|within floor": 3,
+  "knowledge|above floor": 10,
+  "knowledge|within floor": 10,
+  "maths|within floor": 20,
+  "multilingual|below floor": 1,
+  "multilingual|within floor": 19
+ },
+ "floor_label_counts_paired": {
+  "commonsense|above floor": 17,
+  "commonsense|within floor": 3,
+  "knowledge|above floor": 10,
+  "knowledge|within floor": 10,
+  "maths|below floor": 1,
+  "maths|within floor": 19,
+  "multilingual|below floor": 2,
+  "multilingual|within floor": 18
+ },
+ "ios_ladder_metal": {
+  "flips": 2,
+  "n": 630,
+  "runs": 21,
+  "same_text": 614
+ },
+ "ios_metal_pairs": {
+  "flips": 2,
+  "n": 1590,
+  "pairs": 27,
+  "same_text": 1564
+ },
+ "iphone_vs_mac_metal_810": {
+  "flips": 0,
+  "n": 810,
+  "same_text": 802
+ },
+ "knowledge_first_R2": [
+  {
+   "capabilities": [
+    "knowledge",
+    "maths",
+    "multilingual"
+   ],
+   "model": "qwen3.5-4b",
+   "rung": "Q2_K-imml"
+  }
+ ],
+ "mac_metal_vs_android_810": {
+  "a_only": 26,
+  "acc_android": 0.6197530864197531,
+  "acc_mac": 0.6098765432098765,
+  "b_only": 34,
+  "delta": 0.009876543209876543,
+  "flips": 60,
+  "n": 810,
+  "newcombe": [
+   -0.009000961442541228,
+   0.02874466340019226
+  ],
+  "p": 0.36629400670329104
+ },
+ "maccpu_floor": {
+  "maths": {
+   "flips": 82,
+   "n": 450
+  },
+  "multilingual": {
+   "flips": 56,
+   "n": 300
+  }
+ },
+ "maccpu_floor_labels": [
+  {
+   "f_only": 59,
+   "flips": 90,
+   "label": "within floor",
+   "model": "llama-3.2-1b-instruct",
+   "n": 450,
+   "p_holm": 0.7483488352094158,
+   "plabel": "within floor",
+   "q_only": 67,
+   "stratum": "cap:maths",
+   "variant": "Q4_K_M"
+  },
+  {
+   "f_only": 45,
+   "flips": 47,
+   "label": "within floor",
+   "model": "llama-3.2-1b-instruct",
+   "n": 300,
+   "p_holm": 0.7483488352094158,
+   "plabel": "within floor",
+   "q_only": 36,
+   "stratum": "cap:multilingual",
+   "variant": "Q4_K_M"
+  },
+  {
+   "f_only": 61,
+   "flips": 97,
+   "label": "within floor",
+   "model": "llama-3.2-1b-instruct",
+   "n": 450,
+   "p_holm": 0.4630743317687901,
+   "plabel": "within floor",
+   "q_only": 76,
+   "stratum": "cap:maths",
+   "variant": "Q4_K_M-imml"
+  },
+  {
+   "f_only": 47,
+   "flips": 51,
+   "label": "within floor",
+   "model": "llama-3.2-1b-instruct",
+   "n": 300,
+   "p_holm": 0.6718086491746106,
+   "plabel": "within floor",
+   "q_only": 42,
+   "stratum": "cap:multilingual",
+   "variant": "Q4_K_M-imml"
+  },
+  {
+   "f_only": 63,
+   "flips": 83,
+   "label": "within floor",
+   "model": "llama-3.2-1b-instruct",
+   "n": 450,
+   "p_holm": 1.0,
+   "plabel": "within floor",
+   "q_only": 64,
+   "stratum": "cap:maths",
+   "variant": "Q3_K_M-imml"
+  },
+  {
+   "f_only": 44,
+   "flips": 42,
+   "label": "within floor",
+   "model": "llama-3.2-1b-instruct",
+   "n": 300,
+   "p_holm": 0.26035536063825526,
+   "plabel": "within floor",
+   "q_only": 30,
+   "stratum": "cap:multilingual",
+   "variant": "Q3_K_M-imml"
+  },
+  {
+   "f_only": 64,
+   "flips": 112,
+   "label": "within floor",
+   "model": "llama-3.2-1b-instruct",
+   "n": 450,
+   "p_holm": 0.04150747833550742,
+   "plabel": "above floor",
+   "q_only": 94,
+   "stratum": "cap:maths",
+   "variant": "Q2_K-imml"
+  },
+  {
+   "f_only": 44,
+   "flips": 54,
+   "label": "within floor",
+   "model": "llama-3.2-1b-instruct",
+   "n": 300,
+   "p_holm": 0.9142116370824501,
+   "plabel": "within floor",
+   "q_only": 42,
+   "stratum": "cap:multilingual",
+   "variant": "Q2_K-imml"
+  },
+  {
+   "f_only": 47,
+   "flips": 102,
+   "label": "within floor",
+   "model": "qwen3.5-2b",
+   "n": 450,
+   "p_holm": 0.14938506015953215,
+   "plabel": "within floor",
+   "q_only": 67,
+   "stratum": "cap:maths",
+   "variant": "Q4_K_M"
+  },
+  {
+   "f_only": 36,
+   "flips": 56,
+   "label": "within floor",
+   "model": "qwen3.5-2b",
+   "n": 300,
+   "p_holm": 1.0,
+   "plabel": "within floor",
+   "q_only": 36,
+   "stratum": "cap:multilingual",
+   "variant": "Q4_K_M"
+  },
+  {
+   "f_only": 47,
+   "flips": 92,
+   "label": "within floor",
+   "model": "qwen3.5-2b",
+   "n": 450,
+   "p_holm": 0.7551678465961971,
+   "plabel": "within floor",
+   "q_only": 57,
+   "stratum": "cap:maths",
+   "variant": "Q4_K_M-imml"
+  },
+  {
+   "f_only": 31,
+   "flips": 62,
+   "label": "within floor",
+   "model": "qwen3.5-2b",
+   "n": 300,
+   "p_holm": 0.7551678465961971,
+   "plabel": "within floor",
+   "q_only": 37,
+   "stratum": "cap:multilingual",
+   "variant": "Q4_K_M-imml"
+  },
+  {
+   "f_only": 52,
+   "flips": 140,
+   "label": "above floor",
+   "model": "qwen3.5-2b",
+   "n": 450,
+   "p_holm": 1.2116991350141982e-05,
+   "plabel": "above floor",
+   "q_only": 110,
+   "stratum": "cap:maths",
+   "variant": "Q3_K_M-imml"
+  },
+  {
+   "f_only": 35,
+   "flips": 93,
+   "label": "above floor",
+   "model": "qwen3.5-2b",
+   "n": 300,
+   "p_holm": 0.00044530244806265524,
+   "plabel": "above floor",
+   "q_only": 72,
+   "stratum": "cap:multilingual",
+   "variant": "Q3_K_M-imml"
+  },
+  {
+   "f_only": 39,
+   "flips": 144,
+   "label": "above floor",
+   "model": "qwen3.5-2b",
+   "n": 450,
+   "p_holm": 3.2131269803140597e-07,
+   "plabel": "above floor",
+   "q_only": 101,
+   "stratum": "cap:maths",
+   "variant": "Q2_K-imml"
+  },
+  {
+   "f_only": 27,
+   "flips": 87,
+   "label": "above floor",
+   "model": "qwen3.5-2b",
+   "n": 300,
+   "p_holm": 0.001016220951347889,
+   "plabel": "above floor",
+   "q_only": 58,
+   "stratum": "cap:multilingual",
+   "variant": "Q2_K-imml"
+  },
+  {
+   "f_only": 26,
+   "flips": 45,
+   "label": "within floor",
+   "model": "gemma-4-e2b-it",
+   "n": 210,
+   "p_holm": 1.0,
+   "plabel": "within floor",
+   "q_only": 32,
+   "stratum": "cap:maths",
+   "variant": "Q4_K_M"
+  },
+  {
+   "f_only": 25,
+   "flips": 41,
+   "label": "within floor",
+   "model": "gemma-4-e2b-it",
+   "n": 180,
+   "p_holm": 1.0,
+   "plabel": "within floor",
+   "q_only": 28,
+   "stratum": "cap:multilingual",
+   "variant": "Q4_K_M"
+  },
+  {
+   "f_only": 34,
+   "flips": 33,
+   "label": "within floor",
+   "model": "gemma-4-e2b-it",
+   "n": 210,
+   "p_holm": 0.5257733601756501,
+   "plabel": "within floor",
+   "q_only": 28,
+   "stratum": "cap:maths",
+   "variant": "Q4_K_M-imml"
+  },
+  {
+   "f_only": 33,
+   "flips": 28,
+   "label": "within floor",
+   "model": "gemma-4-e2b-it",
+   "n": 180,
+   "p_holm": 0.45761108246871235,
+   "plabel": "within floor",
+   "q_only": 23,
+   "stratum": "cap:multilingual",
+   "variant": "Q4_K_M-imml"
+  },
+  {
+   "f_only": 30,
+   "flips": 40,
+   "label": "within floor",
+   "model": "gemma-4-e2b-it",
+   "n": 210,
+   "p_holm": 1.0,
+   "plabel": "within floor",
+   "q_only": 31,
+   "stratum": "cap:maths",
+   "variant": "Q3_K_M-imml"
+  },
+  {
+   "f_only": 29,
+   "flips": 35,
+   "label": "within floor",
+   "model": "gemma-4-e2b-it",
+   "n": 180,
+   "p_holm": 1.0,
+   "plabel": "within floor",
+   "q_only": 26,
+   "stratum": "cap:multilingual",
+   "variant": "Q3_K_M-imml"
+  },
+  {
+   "f_only": 26,
+   "flips": 55,
+   "label": "within floor",
+   "model": "gemma-4-e2b-it",
+   "n": 210,
+   "p_holm": 0.13623734856819952,
+   "plabel": "within floor",
+   "q_only": 42,
+   "stratum": "cap:maths",
+   "variant": "Q2_K-imml"
+  },
+  {
+   "f_only": 25,
+   "flips": 46,
+   "label": "within floor",
+   "model": "gemma-4-e2b-it",
+   "n": 180,
+   "p_holm": 0.3581433018061379,
+   "plabel": "within floor",
+   "q_only": 33,
+   "stratum": "cap:multilingual",
+   "variant": "Q2_K-imml"
+  },
+  {
+   "f_only": 31,
+   "flips": 39,
+   "label": "within floor",
+   "model": "phi-4-mini-instruct",
+   "n": 210,
+   "p_holm": 1.0,
+   "plabel": "within floor",
+   "q_only": 31,
+   "stratum": "cap:maths",
+   "variant": "Q4_K_M"
+  },
+  {
+   "f_only": 30,
+   "flips": 38,
+   "label": "within floor",
+   "model": "phi-4-mini-instruct",
+   "n": 180,
+   "p_holm": 1.0,
+   "plabel": "within floor",
+   "q_only": 30,
+   "stratum": "cap:multilingual",
+   "variant": "Q4_K_M"
+  },
+  {
+   "f_only": 33,
+   "flips": 39,
+   "label": "within floor",
+   "model": "phi-4-mini-instruct",
+   "n": 210,
+   "p_holm": 1.0,
+   "plabel": "within floor",
+   "q_only": 33,
+   "stratum": "cap:maths",
+   "variant": "Q4_K_M-imml"
+  },
+  {
+   "f_only": 32,
+   "flips": 37,
+   "label": "within floor",
+   "model": "phi-4-mini-instruct",
+   "n": 180,
+   "p_holm": 1.0,
+   "plabel": "within floor",
+   "q_only": 31,
+   "stratum": "cap:multilingual",
+   "variant": "Q4_K_M-imml"
+  },
+  {
+   "f_only": 31,
+   "flips": 37,
+   "label": "within floor",
+   "model": "phi-4-mini-instruct",
+   "n": 210,
+   "p_holm": 1.0,
+   "plabel": "within floor",
+   "q_only": 29,
+   "stratum": "cap:maths",
+   "variant": "Q3_K_M-imml"
+  },
+  {
+   "f_only": 30,
+   "flips": 34,
+   "label": "within floor",
+   "model": "phi-4-mini-instruct",
+   "n": 180,
+   "p_holm": 1.0,
+   "plabel": "within floor",
+   "q_only": 26,
+   "stratum": "cap:multilingual",
+   "variant": "Q3_K_M-imml"
+  },
+  {
+   "f_only": 24,
+   "flips": 59,
+   "label": "above floor",
+   "model": "phi-4-mini-instruct",
+   "n": 210,
+   "p_holm": 0.04105386742741414,
+   "plabel": "above floor",
+   "q_only": 44,
+   "stratum": "cap:maths",
+   "variant": "Q2_K-imml"
+  },
+  {
+   "f_only": 23,
+   "flips": 57,
+   "label": "above floor",
+   "model": "phi-4-mini-instruct",
+   "n": 180,
+   "p_holm": 0.04105386742741414,
+   "plabel": "above floor",
+   "q_only": 42,
+   "stratum": "cap:multilingual",
+   "variant": "Q2_K-imml"
+  },
+  {
+   "f_only": 20,
+   "flips": 17,
+   "label": "within floor",
+   "model": "qwen3.5-4b",
+   "n": 116,
+   "p_holm": 0.39152830513194203,
+   "plabel": "within floor",
+   "q_only": 14,
+   "stratum": "cap:maths",
+   "variant": "Q4_K_M"
+  },
+  {
+   "f_only": 19,
+   "flips": 13,
+   "label": "within floor",
+   "model": "qwen3.5-4b",
+   "n": 86,
+   "p_holm": 0.27209189534187317,
+   "plabel": "within floor",
+   "q_only": 10,
+   "stratum": "cap:multilingual",
+   "variant": "Q4_K_M"
+  },
+  {
+   "f_only": 19,
+   "flips": 18,
+   "label": "within floor",
+   "model": "qwen3.5-4b",
+   "n": 116,
+   "p_holm": 0.48685024166479707,
+   "plabel": "within floor",
+   "q_only": 14,
+   "stratum": "cap:maths",
+   "variant": "Q4_K_M-imml"
+  },
+  {
+   "f_only": 18,
+   "flips": 13,
+   "label": "within floor",
+   "model": "qwen3.5-4b",
+   "n": 86,
+   "p_holm": 0.24415624141693115,
+   "plabel": "within floor",
+   "q_only": 9,
+   "stratum": "cap:multilingual",
+   "variant": "Q4_K_M-imml"
+  },
+  {
+   "f_only": 18,
+   "flips": 19,
+   "label": "within floor",
+   "model": "qwen3.5-4b",
+   "n": 116,
+   "p_holm": 0.6898569017648697,
+   "plabel": "within floor",
+   "q_only": 14,
+   "stratum": "cap:maths",
+   "variant": "Q3_K_M-imml"
+  },
+  {
+   "f_only": 17,
+   "flips": 16,
+   "label": "within floor",
+   "model": "qwen3.5-4b",
+   "n": 86,
+   "p_holm": 0.6898569017648697,
+   "plabel": "within floor",
+   "q_only": 11,
+   "stratum": "cap:multilingual",
+   "variant": "Q3_K_M-imml"
+  },
+  {
+   "f_only": 19,
+   "flips": 25,
+   "label": "within floor",
+   "model": "qwen3.5-4b",
+   "n": 116,
+   "p_holm": 1.0,
+   "plabel": "within floor",
+   "q_only": 21,
+   "stratum": "cap:maths",
+   "variant": "Q2_K-imml"
+  },
+  {
+   "f_only": 18,
+   "flips": 19,
+   "label": "within floor",
+   "model": "qwen3.5-4b",
+   "n": 86,
+   "p_holm": 1.0,
+   "plabel": "within floor",
+   "q_only": 15,
+   "stratum": "cap:multilingual",
+   "variant": "Q2_K-imml"
+  }
+ ],
+ "parity_designated": {
+  "identical": 10,
+  "pairs": 10
+ },
+ "same_device_repeats": {
+  "android_app_ref": {
+   "flips": 0,
+   "n": 270,
+   "pairs": 9,
+   "same": 270
+  },
+  "android_harness": [
+   [
+    "app `20261128-074738-android-qwen3.5-2b-Q4_K_M-imml`",
+    30,
+    10,
+    1,
+    1,
+    21
+   ],
+   [
+    "app `20261202-120320-android-qwen3.5-2b-Q4_K_M-imml`",
+    30,
+    10,
+    1,
+    1,
+    21
+   ],
+   [
+    "llama-server ref `ref-android-qwen2b-imml.jsonl`",
+    30,
+    10,
+    1,
+    1,
+    21
+   ]
+  ],
+  "ios": {
+   "flips": 0,
+   "n": 600,
+   "pairs": 20,
+   "same": 596
+  },
+  "mac": [
+   [
+    450,
+    450,
+    0
+   ]
+  ]
+ }
+}

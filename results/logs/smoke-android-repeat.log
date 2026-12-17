@@ -1,0 +1,106 @@
+30 items to run (0 already in smoke-android-repeat.jsonl)
+[1/30   3%] mmlu-107                 correct=1 decode=5.4 tok/s item=2.3s elapsed=0.0m eta=1.1m
+[2/30   7%] mmlu-124                 correct=0 decode=3.3 tok/s item=2.6s elapsed=0.1m eta=1.1m
+[3/30  10%] mmlu-394                 correct=1 decode=3.7 tok/s item=2.7s elapsed=0.1m eta=1.1m
+[4/30  13%] arc-MCAS_2006_9_44       correct=0 decode=4.9 tok/s item=3.7s elapsed=0.2m eta=1.2m
+[5/30  17%] arc-Mercury_7166425      correct=0 decode=8.5 tok/s item=2.8s elapsed=0.2m eta=1.2m
+[6/30  20%] arc-Mercury_7186568      correct=1 decode=8.8 tok/s item=2.8s elapsed=0.3m eta=1.1m
+[7/30  23%] hellaswag-712            correct=0 decode=2.6 tok/s item=3.4s elapsed=0.3m eta=1.1m
+[8/30  27%] hellaswag-951            correct=1 decode=4.9 tok/s item=3.8s elapsed=0.4m eta=1.1m
+[9/30  30%] hellaswag-1085           correct=0 decode=8.5 tok/s item=3.1s elapsed=0.5m eta=1.1m
+[10/30  33%] gsm8k-263                correct=1 decode=7.7 tok/s item=23.2s elapsed=0.8m eta=1.7m
+[11/30  37%] gsm8k-265                correct=0 decode=7.4 tok/s item=33.0s elapsed=1.4m eta=2.4m
+[12/30  40%] gsm8k-284                correct=1 decode=7.5 tok/s item=30.3s elapsed=1.9m eta=2.8m
+[13/30  43%] mgsm-en-0                correct=0 decode=7.6 tok/s item=43.5s elapsed=2.6m eta=3.4m
+[14/30  47%] mgsm-en-11               correct=0 decode=7.5 tok/s item=42.3s elapsed=3.3m eta=3.8m
+[15/30  50%] mgsm-en-20               correct=0 decode=7.5 tok/s item=41.9s elapsed=4.0m eta=4.0m
+[16/30  53%] mgsm-zh-0                correct=0 decode=7.5 tok/s item=34.0s elapsed=4.6m eta=4.0m
+[17/30  57%] mgsm-zh-11               correct=1 decode=7.5 tok/s item=23.2s elapsed=5.0m eta=3.8m
+[18/30  60%] mgsm-zh-20               correct=0 decode=7.5 tok/s item=44.8s elapsed=5.7m eta=3.8m
+[19/30  63%] mgsm-ja-0                correct=1 decode=7.7 tok/s item=26.9s elapsed=6.2m eta=3.6m
+[20/30  67%] mgsm-ja-11               correct=0 decode=7.5 tok/s item=39.6s elapsed=6.8m eta=3.4m
+[21/30  70%] mgsm-ja-20               correct=1 decode=7.5 tok/s item=32.1s elapsed=7.4m eta=3.2m
+[22/30  73%] mgsm-th-0                correct=0 decode=7.4 tok/s item=73.3s elapsed=8.6m eta=3.1m
+[23/30  77%] mgsm-th-11               correct=0 decode=7.5 tok/s item=72.5s elapsed=9.8m eta=3.0m
+[24/30  80%] mgsm-th-20               correct=0 decode=7.4 tok/s item=73.6s elapsed=11.0m eta=2.8m
+[25/30  83%] mgsm-bn-0                correct=0 decode=7.1 tok/s item=80.7s elapsed=12.4m eta=2.5m
+[26/30  87%] mgsm-bn-11               correct=0 decode=7.0 tok/s item=78.9s elapsed=13.7m eta=2.1m
+Traceback (most recent call last):
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 1430, in getresponse
+    response.begin()
+  File "/usr/local/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 300, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/requests/adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/util/retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/util/util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 1430, in getresponse
+    response.begin()
+  File "/usr/local/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 300, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+urllib3.exceptions.ProtocolError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/sohaib/Desktop/APU/Semester 2/RMCE/final assignment/fyp-bench/bench/runner.py", line 193, in <module>
+    main()
+  File "/Users/sohaib/Desktop/APU/Semester 2/RMCE/final assignment/fyp-bench/bench/runner.py", line 138, in main
+    data, t0, t1 = query(args.base_url, item, gen_cfg, template_kwargs, args.timeout)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/Desktop/APU/Semester 2/RMCE/final assignment/fyp-bench/bench/runner.py", line 80, in query
+    resp = requests.post(f"{base_url}/v1/chat/completions", json=body, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/requests/api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/requests/adapters.py", line 659, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))

@@ -1,0 +1,7 @@
+version,file,ple_type,ple_bytes,other_bytes,total_tensor_bytes
+F16,models/gguf/gemma-4-E2B-it-F16.gguf,F16,4697620480,4597864588,9295485068
+Q8_0,models/ladder/gemma-4-E2B-it-Q8_0.gguf,Q8_0,2495610880,2456066188,4951677068
+Q4_K_M,models/ladder/gemma-4-E2B-it-Q4_K_M.gguf,Q6_K,1926758400,1485301900,3412060300
+Q4_K_M-imml,models/ladder/gemma-4-E2B-it-Q4_K_M-imml.gguf,Q6_K,1926758400,1485301900,3412060300
+Q3_K_M-imml,models/ladder/gemma-4-E2B-it-Q3_K_M-imml.gguf,Q6_K,1926758400,1258772620,3185531020
+Q2_K-imml,models/ladder/gemma-4-E2B-it-Q2_K-imml.gguf,Q6_K,1926758400,1046509708,2973268108

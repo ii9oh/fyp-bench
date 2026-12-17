@@ -1,0 +1,14 @@
+600 items to run (0 already in mac-qwen3.5-4b-Q8_0-mc.jsonl)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/sohaib/Desktop/APU/Semester 2/RMCE/final assignment/fyp-bench/bench/runner.py", line 194, in <module>
+    main()
+  File "/Users/sohaib/Desktop/APU/Semester 2/RMCE/final assignment/fyp-bench/bench/runner.py", line 137, in main
+    data, t0, t1 = query(args.base_url, item, gen_cfg, template_kwargs, args.timeout)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/Desktop/APU/Semester 2/RMCE/final assignment/fyp-bench/bench/runner.py", line 78, in query
+    resp.raise_for_status()
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8090/v1/chat/completions

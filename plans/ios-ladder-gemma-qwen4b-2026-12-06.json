@@ -1,0 +1,170 @@
+{
+  "plan_id": "ios-ladder-gemma-qwen4b-2026-12-06",
+  "platform_engine_args": {
+    "android": [
+      "-c",
+      "4096",
+      "-t",
+      "8",
+      "--jinja",
+      "--cache-ram",
+      "0"
+    ],
+    "ios": [
+      "-c",
+      "4096",
+      "-ngl",
+      "99",
+      "--jinja",
+      "--cache-ram",
+      "0"
+    ]
+  },
+  "min_cooldown_s": 120,
+  "idle_baseline_s": 30,
+  "cooldown_between_items_s": 0,
+  "receiver_url": "http://172.20.10.3:8765/upload",
+  "receiver_token": "AM2KQ6JAJx5-hr4IWT8O5A",
+  "jobs": [
+    {
+      "job_id": "gemma-4-e2b-it__Q4_K_M",
+      "model": "gemma-4-e2b-it",
+      "method": "gguf",
+      "variant": "Q4_K_M",
+      "bits": 4,
+      "file": "gemma-4-E2B-it-Q4_K_M.gguf",
+      "sha256": "bdf11791220f39d71edc032903b726af956ccdf066363f6389fbfd1fa83469a3",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "gemma-4-e2b-it__gguf-imatrix__Q4_K_M-imml",
+      "model": "gemma-4-e2b-it",
+      "method": "gguf-imatrix",
+      "variant": "Q4_K_M-imml",
+      "bits": 4,
+      "file": "gemma-4-E2B-it-Q4_K_M-imml.gguf",
+      "sha256": "69d8eb6de4d3a757a2b973345e8c37ccacd1fc330ca077751567bbdc56b029b2",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "gemma-4-e2b-it__gguf-imatrix__Q3_K_M-imml",
+      "model": "gemma-4-e2b-it",
+      "method": "gguf-imatrix",
+      "variant": "Q3_K_M-imml",
+      "bits": 3,
+      "file": "gemma-4-E2B-it-Q3_K_M-imml.gguf",
+      "sha256": "fd4e814272ba22ec2c8fbe99c0ab1cdd004d2d95777504a13a7b488aa6669b50",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "gemma-4-e2b-it__gguf-imatrix__Q2_K-imml",
+      "model": "gemma-4-e2b-it",
+      "method": "gguf-imatrix",
+      "variant": "Q2_K-imml",
+      "bits": 2,
+      "file": "gemma-4-E2B-it-Q2_K-imml.gguf",
+      "sha256": "cf7ce33b4afe62fb98495d88469d467232799a890ccc24d57a65ac9c94214e5c",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "qwen3.5-4b__Q4_K_M",
+      "model": "qwen3.5-4b",
+      "method": "gguf",
+      "variant": "Q4_K_M",
+      "bits": 4,
+      "file": "Qwen3.5-4B-Q4_K_M.gguf",
+      "sha256": "9ab03d05c8a23837fd47ed3c351745751c8babe6e81dc4f148242f447c103daf",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "qwen3.5-4b__gguf-imatrix__Q4_K_M-imml",
+      "model": "qwen3.5-4b",
+      "method": "gguf-imatrix",
+      "variant": "Q4_K_M-imml",
+      "bits": 4,
+      "file": "Qwen3.5-4B-Q4_K_M-imml.gguf",
+      "sha256": "9d2574e61c7c2017c23ed4b4f2e60318a10c08f3630115040a9860587903c5f7",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "qwen3.5-4b__gguf-imatrix__Q3_K_M-imml",
+      "model": "qwen3.5-4b",
+      "method": "gguf-imatrix",
+      "variant": "Q3_K_M-imml",
+      "bits": 3,
+      "file": "Qwen3.5-4B-Q3_K_M-imml.gguf",
+      "sha256": "9c33b0f301aa2b64affc25a932bda50770ddf4dad0beb0a5deca013de134a148",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "qwen3.5-4b__gguf-imatrix__Q2_K-imml",
+      "model": "qwen3.5-4b",
+      "method": "gguf-imatrix",
+      "variant": "Q2_K-imml",
+      "bits": 2,
+      "file": "Qwen3.5-4B-Q2_K-imml.gguf",
+      "sha256": "ae56b96b2ee81e258050093615eba7641062b74eeced0d9898c86a0faabc324a",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "gemma-4-e2b-it__Q8_0",
+      "model": "gemma-4-e2b-it",
+      "method": "gguf",
+      "variant": "Q8_0",
+      "bits": 8,
+      "file": "gemma-4-E2B-it-Q8_0.gguf",
+      "sha256": "827713f3b9a415771766fcf414cb0e1b3058bda9c0741a4a4fc2fdc4560f1065",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "qwen3.5-4b__Q8_0",
+      "model": "qwen3.5-4b",
+      "method": "gguf",
+      "variant": "Q8_0",
+      "bits": 8,
+      "file": "Qwen3.5-4B-Q8_0.gguf",
+      "sha256": "4f6c83f969bdf3fef8407cf198bd3b7d60fc013ba82c3899499afe723a545151",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    }
+  ]
+}

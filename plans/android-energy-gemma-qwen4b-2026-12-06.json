@@ -1,0 +1,58 @@
+{
+  "plan_id": "android-energy-gemma-qwen4b-2026-12-06",
+  "platform_engine_args": {
+    "android": [
+      "-c",
+      "4096",
+      "-t",
+      "8",
+      "--jinja",
+      "--cache-ram",
+      "0"
+    ],
+    "ios": [
+      "-c",
+      "4096",
+      "-ngl",
+      "99",
+      "--jinja",
+      "--cache-ram",
+      "0"
+    ]
+  },
+  "min_cooldown_s": 120,
+  "idle_baseline_s": 30,
+  "cooldown_between_items_s": 0,
+  "receiver_url": "http://192.168.8.112:8765/upload",
+  "receiver_token": "Ek22B3zcQNUio9uUfUsyuA",
+  "jobs": [
+    {
+      "job_id": "gemma-4-e2b-it__gguf-imatrix__Q4_K_M-imml",
+      "model": "gemma-4-e2b-it",
+      "method": "gguf-imatrix",
+      "variant": "Q4_K_M-imml",
+      "bits": 4,
+      "file": "gemma-4-E2B-it-Q4_K_M-imml.gguf",
+      "sha256": "69d8eb6de4d3a757a2b973345e8c37ccacd1fc330ca077751567bbdc56b029b2",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": "energy run: unplugged"
+    },
+    {
+      "job_id": "qwen3.5-4b__gguf-imatrix__Q4_K_M-imml",
+      "model": "qwen3.5-4b",
+      "method": "gguf-imatrix",
+      "variant": "Q4_K_M-imml",
+      "bits": 4,
+      "file": "Qwen3.5-4B-Q4_K_M-imml.gguf",
+      "sha256": "9d2574e61c7c2017c23ed4b4f2e60318a10c08f3630115040a9860587903c5f7",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": "energy run: unplugged"
+    }
+  ]
+}

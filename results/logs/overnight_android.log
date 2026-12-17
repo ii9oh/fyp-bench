@@ -1,0 +1,884 @@
+[01:48:23] 1. memory
+Qwen3.5-2B-Q4_K_M-imml.gguf default: VmHWM:	 2739744 kB VmRSS:	 2739744 kB RssAnon:	 1492356 kB RssFile:	 1247136 kB 
+grep: /proc//status: No such file or directory
+Qwen3.5-2B-Q4_K_M-imml.gguf --no-mmap: 
+Qwen3.5-4B-Q4_K_M.gguf default: VmHWM:	 5781288 kB VmRSS:	 5781288 kB RssAnon:	 3136524 kB RssFile:	 2644516 kB 
+grep: /proc//status: No such file or directory
+Qwen3.5-4B-Q4_K_M.gguf --no-mmap: 
+gemma-4-E2B-it-Q4_K_M.gguf default: VmHWM:	 4770852 kB VmRSS:	 4734384 kB RssAnon:	 1597280 kB RssFile:	 3136848 kB 
+grep: /proc//status: No such file or directory
+gemma-4-E2B-it-Q4_K_M.gguf --no-mmap: 
+[02:09:17] 2. speed, reverse order
+vendor/llama.cpp/build-android/bin/llama-bench: 1 file pushed, 0 skipped. 7.8 MB/s (7256 bytes in 0.001s)
+vendor/llama.cpp/build-android/bin/libggml-base.so: 1 file pushed, 0 skipped. 241.9 MB/s (7027144 bytes in 0.028s)
+vendor/llama.cpp/build-android/bin/libggml-cpu.so: 1 file pushed, 0 skipped. 131.2 MB/s (4814488 bytes in 0.035s)
+vendor/llama.cpp/build-android/bin/libggml.so: 1 file pushed, 0 skipped. 249.0 MB/s (645584 bytes in 0.002s)
+vendor/llama.cpp/build-android/bin/libllama-bench-impl.so: 1 file pushed, 0 skipped. 127.6 MB/s (4489712 bytes in 0.034s)
+vendor/llama.cpp/build-android/bin/libllama-cli-impl.so: 1 file pushed, 0 skipped. 356.3 MB/s (3226384 bytes in 0.009s)
+vendor/llama.cpp/build-android/bin/libllama-common.so: 1 file pushed, 0 skipped. 163.3 MB/s (83004864 bytes in 0.485s)
+vendor/llama.cpp/build-android/bin/libllama-server-impl.so: 1 file pushed, 0 skipped. 137.0 MB/s (52984784 bytes in 0.369s)
+vendor/llama.cpp/build-android/bin/libllama.so: 1 file pushed, 0 skipped. 132.0 MB/s (40728872 bytes in 0.294s)
+vendor/llama.cpp/build-android/bin/libmtmd.so: 1 file pushed, 0 skipped. 157.2 MB/s (21115832 bytes in 0.128s)
+10 files pushed, 0 skipped. 140.4 MB/s (218044920 bytes in 1.481s)
+# b: -p 128 -n 64 -t 8  (models models/Qwen3.5-2B-Q2_K-imml.gguf,models/Qwen3.5-2B-Q3_K_M-imml.gguf,models/Qwen3.5-2B-IQ4_NL-imml.gguf,models/Qwen3.5-2B-m-q40-hot.gguf,models/Qwen3.5-2B-Q4_0-imml.gguf,models/Qwen3.5-2B-Q4_K_M-imml.gguf,models/Qwen3.5-2B-Q4_K_M.gguf, Wed Dec  2 02:09:21 +03 2026)
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| qwen35 2B Q2_K - Medium        | 934.15 MiB |     1.94 B | CPU        |       8 |           pp128 |         12.22 ± 0.18 |
+| qwen35 2B Q2_K - Medium        | 934.15 MiB |     1.94 B | CPU        |       8 |            tg64 |          5.79 ± 0.07 |
+| qwen35 2B Q3_K - Medium        |   1.04 GiB |     1.94 B | CPU        |       8 |           pp128 |         14.38 ± 0.10 |
+| qwen35 2B Q3_K - Medium        |   1.04 GiB |     1.94 B | CPU        |       8 |            tg64 |          5.35 ± 0.01 |
+| qwen35 2B IQ4_NL - 4.5 bpw     |   1.17 GiB |     1.94 B | CPU        |       8 |           pp128 |         30.02 ± 0.39 |
+| qwen35 2B IQ4_NL - 4.5 bpw     |   1.17 GiB |     1.94 B | CPU        |       8 |            tg64 |          5.22 ± 0.07 |
+| qwen35 2B Q4_0                 |   1.23 GiB |     1.94 B | CPU        |       8 |           pp128 |         32.29 ± 0.12 |
+| qwen35 2B Q4_0                 |   1.23 GiB |     1.94 B | CPU        |       8 |            tg64 |          5.07 ± 0.07 |
+| qwen35 2B Q4_0                 |   1.14 GiB |     1.94 B | CPU        |       8 |           pp128 |         32.28 ± 0.29 |
+| qwen35 2B Q4_0                 |   1.14 GiB |     1.94 B | CPU        |       8 |            tg64 |          5.22 ± 0.02 |
+| qwen35 2B Q4_K - Medium        |   1.21 GiB |     1.94 B | CPU        |       8 |           pp128 |         26.69 ± 0.48 |
+| qwen35 2B Q4_K - Medium        |   1.21 GiB |     1.94 B | CPU        |       8 |            tg64 |          5.00 ± 0.02 |
+| qwen35 2B Q4_K - Medium        |   1.21 GiB |     1.94 B | CPU        |       8 |           pp128 |         26.07 ± 1.54 |
+| qwen35 2B Q4_K - Medium        |   1.21 GiB |     1.94 B | CPU        |       8 |            tg64 |          4.97 ± 0.13 |
+
+build: 5e03bdd (1)
+[02:17:31] 3. cross-platform, Q4_K_M-imml
+600 items to run (0 already in android-qwen3.5-2b-Q4_K_M-imml-mc.jsonl)
+[1/600   0%] mmlu-107                 correct=1 decode=5.0 tok/s item=3.2s elapsed=0.1m eta=32.1m
+[2/600   0%] mmlu-124                 correct=0 decode=4.9 tok/s item=4.1s elapsed=0.1m eta=36.5m
+[3/600   0%] mmlu-394                 correct=1 decode=5.0 tok/s item=4.1s elapsed=0.2m eta=38.0m
+[4/600   1%] mmlu-436                 correct=1 decode=4.6 tok/s item=4.4s elapsed=0.3m eta=39.5m
+[5/600   1%] mmlu-451                 correct=1 decode=5.0 tok/s item=5.1s elapsed=0.4m eta=41.7m
+[6/600   1%] mmlu-720                 correct=1 decode=4.9 tok/s item=3.7s elapsed=0.4m eta=40.8m
+[7/600   1%] mmlu-805                 correct=0 decode=4.8 tok/s item=7.3s elapsed=0.5m eta=45.3m
+[8/600   1%] mmlu-823                 correct=1 decode=2.6 tok/s item=3.8s elapsed=0.6m eta=44.3m
+[9/600   2%] mmlu-860                 correct=1 decode=3.0 tok/s item=7.0s elapsed=0.7m eta=46.9m
+[10/600   2%] mmlu-873                 correct=1 decode=4.6 tok/s item=4.0s elapsed=0.8m eta=46.1m
+[11/600   2%] mmlu-929                 correct=1 decode=4.1 tok/s item=4.7s elapsed=0.9m eta=46.0m
+[12/600   2%] mmlu-985                 correct=0 decode=3.4 tok/s item=8.3s elapsed=1.0m eta=48.9m
+[13/600   2%] mmlu-1030                correct=0 decode=4.8 tok/s item=3.6s elapsed=1.1m eta=47.8m
+[14/600   2%] mmlu-1130                correct=1 decode=4.6 tok/s item=5.8s elapsed=1.2m eta=48.3m
+[15/600   2%] mmlu-1173                correct=0 decode=5.0 tok/s item=3.9s elapsed=1.2m eta=47.5m
+[16/600   3%] mmlu-1187                correct=1 decode=4.5 tok/s item=4.7s elapsed=1.3m eta=47.4m
+[17/600   3%] mmlu-1252                correct=0 decode=4.9 tok/s item=4.8s elapsed=1.4m eta=47.2m
+[18/600   3%] mmlu-1332                correct=0 decode=5.0 tok/s item=4.4s elapsed=1.5m eta=46.9m
+[19/600   3%] mmlu-1350                correct=1 decode=5.0 tok/s item=3.3s elapsed=1.5m eta=46.1m
+[20/600   3%] mmlu-1545                correct=1 decode=4.7 tok/s item=4.3s elapsed=1.6m eta=45.8m
+[21/600   4%] mmlu-1560                correct=1 decode=4.9 tok/s item=3.7s elapsed=1.6m eta=45.2m
+[22/600   4%] mmlu-1672                correct=1 decode=4.9 tok/s item=3.8s elapsed=1.7m eta=44.8m
+[23/600   4%] mmlu-1685                correct=1 decode=5.0 tok/s item=2.9s elapsed=1.8m eta=44.0m
+[24/600   4%] mmlu-1721                correct=1 decode=4.9 tok/s item=2.6s elapsed=1.8m eta=43.1m
+[25/600   4%] mmlu-1767                correct=0 decode=5.0 tok/s item=3.1s elapsed=1.8m eta=42.5m
+[26/600   4%] mmlu-1868                correct=1 decode=5.0 tok/s item=7.1s elapsed=2.0m eta=43.4m
+[27/600   4%] mmlu-1872                correct=0 decode=4.9 tok/s item=4.2s elapsed=2.0m eta=43.2m
+[28/600   5%] mmlu-2077                correct=0 decode=4.9 tok/s item=4.1s elapsed=2.1m eta=43.0m
+[29/600   5%] mmlu-2088                correct=1 decode=5.0 tok/s item=4.0s elapsed=2.2m eta=42.7m
+[30/600   5%] mmlu-2153                correct=1 decode=5.0 tok/s item=5.8s elapsed=2.3m eta=43.1m
+[31/600   5%] mmlu-2224                correct=1 decode=4.7 tok/s item=3.0s elapsed=2.3m eta=42.6m
+[32/600   5%] mmlu-2327                correct=1 decode=4.9 tok/s item=5.0s elapsed=2.4m eta=42.6m
+[33/600   6%] mmlu-2475                correct=0 decode=4.9 tok/s item=4.6s elapsed=2.5m eta=42.6m
+[34/600   6%] mmlu-2495                correct=1 decode=5.0 tok/s item=3.8s elapsed=2.5m eta=42.3m
+[35/600   6%] mmlu-2524                correct=0 decode=2.9 tok/s item=6.5s elapsed=2.6m eta=42.8m
+[36/600   6%] mmlu-2525                correct=1 decode=4.7 tok/s item=6.5s elapsed=2.8m eta=43.2m
+[37/600   6%] mmlu-2550                correct=1 decode=5.0 tok/s item=4.2s elapsed=2.8m eta=43.0m
+[38/600   6%] mmlu-2588                correct=1 decode=5.0 tok/s item=4.3s elapsed=2.9m eta=42.8m
+[39/600   6%] mmlu-2715                correct=1 decode=5.0 tok/s item=4.0s elapsed=3.0m eta=42.6m
+[40/600   7%] mmlu-2727                correct=1 decode=4.9 tok/s item=6.6s elapsed=3.1m eta=43.0m
+[41/600   7%] mmlu-2842                correct=1 decode=4.3 tok/s item=3.6s elapsed=3.1m eta=42.7m
+[42/600   7%] mmlu-2850                correct=1 decode=3.1 tok/s item=4.8s elapsed=3.2m eta=42.7m
+[43/600   7%] mmlu-2863                correct=1 decode=4.9 tok/s item=3.7s elapsed=3.3m eta=42.4m
+[44/600   7%] mmlu-2946                correct=1 decode=4.7 tok/s item=3.7s elapsed=3.3m eta=42.2m
+[45/600   8%] mmlu-3062                correct=1 decode=2.8 tok/s item=2.8s elapsed=3.4m eta=41.8m
+[46/600   8%] mmlu-3133                correct=0 decode=5.0 tok/s item=5.1s elapsed=3.5m eta=41.8m
+[47/600   8%] mmlu-3303                correct=1 decode=4.9 tok/s item=6.7s elapsed=3.6m eta=42.1m
+[48/600   8%] mmlu-3515                correct=0 decode=4.9 tok/s item=3.2s elapsed=3.6m eta=41.8m
+[49/600   8%] mmlu-3588                correct=1 decode=3.2 tok/s item=3.1s elapsed=3.7m eta=41.4m
+[50/600   8%] mmlu-3629                correct=1 decode=3.5 tok/s item=3.0s elapsed=3.7m eta=41.1m
+[51/600   8%] mmlu-3635                correct=1 decode=4.9 tok/s item=3.4s elapsed=3.8m eta=40.8m
+[52/600   9%] mmlu-3642                correct=0 decode=4.9 tok/s item=5.0s elapsed=3.9m eta=40.9m
+[53/600   9%] mmlu-3657                correct=1 decode=4.9 tok/s item=4.7s elapsed=4.0m eta=40.8m
+[54/600   9%] mmlu-3732                correct=1 decode=3.5 tok/s item=3.3s elapsed=4.0m eta=40.5m
+[55/600   9%] mmlu-3814                correct=1 decode=4.9 tok/s item=3.3s elapsed=4.1m eta=40.3m
+[56/600   9%] mmlu-3827                correct=1 decode=4.9 tok/s item=4.2s elapsed=4.1m eta=40.2m
+[57/600  10%] mmlu-3891                correct=0 decode=4.9 tok/s item=4.1s elapsed=4.2m eta=40.0m
+[58/600  10%] mmlu-3909                correct=1 decode=5.0 tok/s item=3.0s elapsed=4.3m eta=39.7m
+[59/600  10%] mmlu-4043                correct=1 decode=5.1 tok/s item=3.4s elapsed=4.3m eta=39.5m
+[60/600  10%] mmlu-4075                correct=1 decode=4.5 tok/s item=4.5s elapsed=4.4m eta=39.4m
+[61/600  10%] mmlu-4151                correct=1 decode=5.0 tok/s item=3.7s elapsed=4.4m eta=39.3m
+[62/600  10%] mmlu-4328                correct=1 decode=3.0 tok/s item=3.6s elapsed=4.5m eta=39.1m
+[63/600  10%] mmlu-4336                correct=1 decode=4.9 tok/s item=3.7s elapsed=4.6m eta=38.9m
+[64/600  11%] mmlu-4463                correct=0 decode=4.7 tok/s item=6.4s elapsed=4.7m eta=39.1m
+[65/600  11%] mmlu-4538                correct=0 decode=4.5 tok/s item=4.2s elapsed=4.7m eta=39.0m
+[66/600  11%] mmlu-4588                correct=1 decode=4.9 tok/s item=4.0s elapsed=4.8m eta=38.9m
+[67/600  11%] mmlu-4590                correct=1 decode=2.5 tok/s item=3.9s elapsed=4.9m eta=38.8m
+[68/600  11%] mmlu-4679                correct=1 decode=5.0 tok/s item=3.7s elapsed=4.9m eta=38.6m
+[69/600  12%] mmlu-4759                correct=1 decode=4.1 tok/s item=5.8s elapsed=5.0m eta=38.7m
+[70/600  12%] mmlu-4776                correct=0 decode=4.4 tok/s item=7.1s elapsed=5.2m eta=39.0m
+[71/600  12%] mmlu-4957                correct=1 decode=4.9 tok/s item=3.5s elapsed=5.2m eta=38.8m
+[72/600  12%] mmlu-5128                correct=0 decode=4.9 tok/s item=2.9s elapsed=5.3m eta=38.5m
+[73/600  12%] mmlu-5378                correct=1 decode=4.2 tok/s item=3.7s elapsed=5.3m eta=38.4m
+[74/600  12%] mmlu-5398                correct=1 decode=4.9 tok/s item=3.0s elapsed=5.4m eta=38.2m
+[75/600  12%] mmlu-5513                correct=0 decode=4.8 tok/s item=5.6s elapsed=5.5m eta=38.2m
+[76/600  13%] mmlu-5525                correct=1 decode=4.9 tok/s item=7.6s elapsed=5.6m eta=38.5m
+[77/600  13%] mmlu-5618                correct=1 decode=2.5 tok/s item=4.6s elapsed=5.7m eta=38.5m
+[78/600  13%] mmlu-5635                correct=1 decode=5.0 tok/s item=7.7s elapsed=5.8m eta=38.8m
+[79/600  13%] mmlu-5688                correct=1 decode=4.0 tok/s item=18.8s elapsed=6.1m eta=40.3m
+[80/600  13%] mmlu-5716                correct=1 decode=5.0 tok/s item=18.6s elapsed=6.4m eta=41.7m
+[81/600  14%] mmlu-5766                correct=0 decode=4.8 tok/s item=13.1s elapsed=6.6m eta=42.5m
+[82/600  14%] mmlu-5869                correct=0 decode=3.1 tok/s item=12.9s elapsed=6.9m eta=43.3m
+[83/600  14%] mmlu-5969                correct=1 decode=3.0 tok/s item=15.5s elapsed=7.1m eta=44.3m
+[84/600  14%] mmlu-6025                correct=0 decode=4.8 tok/s item=24.4s elapsed=7.5m eta=46.2m
+[85/600  14%] mmlu-6041                correct=1 decode=4.8 tok/s item=22.4s elapsed=7.9m eta=47.8m
+[86/600  14%] mmlu-6063                correct=1 decode=4.8 tok/s item=19.9s elapsed=8.2m eta=49.1m
+[87/600  14%] mmlu-6249                correct=0 decode=4.9 tok/s item=3.9s elapsed=8.3m eta=48.9m
+[88/600  15%] mmlu-6336                correct=1 decode=5.0 tok/s item=5.3s elapsed=8.4m eta=48.7m
+[89/600  15%] mmlu-6388                correct=1 decode=4.9 tok/s item=4.3s elapsed=8.4m eta=48.5m
+[90/600  15%] mmlu-6551                correct=1 decode=4.8 tok/s item=4.4s elapsed=8.5m eta=48.3m
+[91/600  15%] mmlu-6589                correct=1 decode=4.9 tok/s item=4.3s elapsed=8.6m eta=48.1m
+[92/600  15%] mmlu-6650                correct=0 decode=4.8 tok/s item=3.8s elapsed=8.7m eta=47.8m
+[93/600  16%] mmlu-6868                correct=1 decode=3.3 tok/s item=3.8s elapsed=8.7m eta=47.5m
+[94/600  16%] mmlu-6901                correct=0 decode=4.8 tok/s item=8.0s elapsed=8.9m eta=47.6m
+[95/600  16%] mmlu-6956                correct=1 decode=4.9 tok/s item=2.9s elapsed=8.9m eta=47.3m
+[96/600  16%] mmlu-6997                correct=1 decode=4.9 tok/s item=3.8s elapsed=9.0m eta=47.1m
+[97/600  16%] mmlu-7032                correct=1 decode=5.0 tok/s item=2.7s elapsed=9.0m eta=46.7m
+[98/600  16%] mmlu-7170                correct=1 decode=4.9 tok/s item=3.2s elapsed=9.1m eta=46.4m
+[99/600  16%] mmlu-7182                correct=1 decode=5.0 tok/s item=3.5s elapsed=9.1m eta=46.1m
+[100/600  17%] mmlu-7211                correct=1 decode=5.0 tok/s item=3.3s elapsed=9.2m eta=45.9m
+[101/600  17%] mmlu-7216                correct=1 decode=4.9 tok/s item=4.1s elapsed=9.2m eta=45.7m
+[102/600  17%] mmlu-7336                correct=1 decode=4.8 tok/s item=4.2s elapsed=9.3m eta=45.5m
+[103/600  17%] mmlu-7416                correct=1 decode=4.9 tok/s item=2.6s elapsed=9.4m eta=45.1m
+[104/600  17%] mmlu-7439                correct=1 decode=5.0 tok/s item=4.0s elapsed=9.4m eta=44.9m
+[105/600  18%] mmlu-7525                correct=1 decode=5.0 tok/s item=3.4s elapsed=9.5m eta=44.7m
+[106/600  18%] mmlu-7555                correct=1 decode=5.0 tok/s item=2.7s elapsed=9.5m eta=44.4m
+[107/600  18%] mmlu-7589                correct=1 decode=5.0 tok/s item=3.9s elapsed=9.6m eta=44.2m
+[108/600  18%] mmlu-7646                correct=0 decode=4.9 tok/s item=2.7s elapsed=9.6m eta=43.9m
+[109/600  18%] mmlu-7676                correct=1 decode=4.8 tok/s item=2.7s elapsed=9.7m eta=43.6m
+[110/600  18%] mmlu-7705                correct=1 decode=4.9 tok/s item=3.5s elapsed=9.7m eta=43.4m
+[111/600  18%] mmlu-8095                correct=1 decode=3.3 tok/s item=3.3s elapsed=9.8m eta=43.1m
+[112/600  19%] mmlu-8110                correct=1 decode=3.4 tok/s item=2.7s elapsed=9.8m eta=42.9m
+[113/600  19%] mmlu-8114                correct=0 decode=2.8 tok/s item=3.0s elapsed=9.9m eta=42.6m
+[114/600  19%] mmlu-8160                correct=1 decode=4.8 tok/s item=3.3s elapsed=9.9m eta=42.4m
+[115/600  19%] mmlu-8179                correct=0 decode=4.9 tok/s item=4.4s elapsed=10.0m eta=42.2m
+[116/600  19%] mmlu-8266                correct=1 decode=4.9 tok/s item=3.8s elapsed=10.1m eta=42.0m
+[117/600  20%] mmlu-8285                correct=1 decode=2.8 tok/s item=3.9s elapsed=10.1m eta=41.9m
+[118/600  20%] mmlu-8386                correct=1 decode=5.0 tok/s item=4.6s elapsed=10.2m eta=41.7m
+[119/600  20%] mmlu-8468                correct=1 decode=5.0 tok/s item=5.6s elapsed=10.3m eta=41.7m
+[120/600  20%] mmlu-8507                correct=0 decode=4.8 tok/s item=5.9s elapsed=10.4m eta=41.6m
+[121/600  20%] mmlu-8607                correct=0 decode=5.0 tok/s item=5.7s elapsed=10.5m eta=41.6m
+[122/600  20%] mmlu-8618                correct=1 decode=4.9 tok/s item=5.7s elapsed=10.6m eta=41.5m
+[123/600  20%] mmlu-8907                correct=0 decode=5.0 tok/s item=5.5s elapsed=10.7m eta=41.5m
+[124/600  21%] mmlu-8943                correct=1 decode=3.6 tok/s item=5.7s elapsed=10.8m eta=41.4m
+[125/600  21%] mmlu-9037                correct=0 decode=3.3 tok/s item=5.7s elapsed=10.9m eta=41.4m
+[126/600  21%] mmlu-9058                correct=0 decode=3.6 tok/s item=5.5s elapsed=11.0m eta=41.3m
+[127/600  21%] mmlu-9080                correct=0 decode=5.0 tok/s item=5.1s elapsed=11.1m eta=41.2m
+[128/600  21%] mmlu-9153                correct=0 decode=5.0 tok/s item=5.8s elapsed=11.2m eta=41.1m
+[129/600  22%] mmlu-9215                correct=0 decode=4.9 tok/s item=5.5s elapsed=11.2m eta=41.1m
+[130/600  22%] mmlu-9248                correct=1 decode=4.8 tok/s item=5.7s elapsed=11.3m eta=41.0m
+[131/600  22%] mmlu-9390                correct=1 decode=5.0 tok/s item=5.5s elapsed=11.4m eta=40.9m
+[132/600  22%] mmlu-9423                correct=1 decode=3.2 tok/s item=4.7s elapsed=11.5m eta=40.8m
+[133/600  22%] mmlu-9446                correct=1 decode=4.8 tok/s item=3.4s elapsed=11.6m eta=40.6m
+[134/600  22%] mmlu-9984                correct=1 decode=4.9 tok/s item=3.0s elapsed=11.6m eta=40.4m
+[135/600  22%] mmlu-9989                correct=1 decode=4.8 tok/s item=2.9s elapsed=11.7m eta=40.2m
+[136/600  23%] mmlu-10049               correct=1 decode=4.9 tok/s item=5.1s elapsed=11.8m eta=40.1m
+[137/600  23%] mmlu-10269               correct=1 decode=4.9 tok/s item=3.1s elapsed=11.8m eta=39.9m
+[138/600  23%] mmlu-10329               correct=1 decode=4.9 tok/s item=3.9s elapsed=11.9m eta=39.7m
+[139/600  23%] mmlu-10446               correct=1 decode=4.8 tok/s item=3.2s elapsed=11.9m eta=39.5m
+[140/600  23%] mmlu-10472               correct=0 decode=4.9 tok/s item=4.3s elapsed=12.0m eta=39.4m
+[141/600  24%] mmlu-10510               correct=1 decode=4.9 tok/s item=4.2s elapsed=12.1m eta=39.3m
+[142/600  24%] mmlu-10515               correct=0 decode=4.9 tok/s item=5.8s elapsed=12.2m eta=39.2m
+[143/600  24%] mmlu-10522               correct=0 decode=4.9 tok/s item=6.9s elapsed=12.3m eta=39.2m
+[144/600  24%] mmlu-10540               correct=0 decode=2.6 tok/s item=4.9s elapsed=12.4m eta=39.1m
+[145/600  24%] mmlu-10569               correct=1 decode=3.5 tok/s item=5.2s elapsed=12.4m eta=39.1m
+[146/600  24%] mmlu-10626               correct=1 decode=3.0 tok/s item=5.9s elapsed=12.5m eta=39.0m
+[147/600  24%] mmlu-10754               correct=1 decode=3.4 tok/s item=11.0s elapsed=12.7m eta=39.2m
+[148/600  25%] mmlu-10775               correct=1 decode=5.0 tok/s item=13.4s elapsed=13.0m eta=39.6m
+[149/600  25%] mmlu-10778               correct=0 decode=4.9 tok/s item=12.4s elapsed=13.2m eta=39.8m
+[150/600  25%] mmlu-10814               correct=1 decode=4.9 tok/s item=12.6s elapsed=13.4m eta=40.1m
+[151/600  25%] mmlu-10822               correct=0 decode=5.0 tok/s item=10.3s elapsed=13.5m eta=40.3m
+[152/600  25%] mmlu-10983               correct=0 decode=3.9 tok/s item=13.5s elapsed=13.8m eta=40.6m
+[153/600  26%] mmlu-11138               correct=1 decode=4.1 tok/s item=17.6s elapsed=14.1m eta=41.1m
+[154/600  26%] mmlu-11152               correct=1 decode=3.7 tok/s item=10.1s elapsed=14.2m eta=41.2m
+[155/600  26%] mmlu-11256               correct=1 decode=4.8 tok/s item=11.4s elapsed=14.4m eta=41.4m
+[156/600  26%] mmlu-11278               correct=0 decode=4.8 tok/s item=18.9s elapsed=14.7m eta=41.9m
+[157/600  26%] mmlu-11403               correct=0 decode=3.3 tok/s item=10.2s elapsed=14.9m eta=42.0m
+[158/600  26%] mmlu-11505               correct=1 decode=4.6 tok/s item=10.3s elapsed=15.1m eta=42.2m
+[159/600  26%] mmlu-11630               correct=0 decode=4.8 tok/s item=18.4s elapsed=15.4m eta=42.7m
+[160/600  27%] mmlu-11737               correct=0 decode=5.0 tok/s item=14.5s elapsed=15.6m eta=43.0m
+[161/600  27%] mmlu-11903               correct=1 decode=4.3 tok/s item=13.0s elapsed=15.8m eta=43.2m
+[162/600  27%] mmlu-11924               correct=0 decode=4.9 tok/s item=6.0s elapsed=15.9m eta=43.1m
+[163/600  27%] mmlu-12027               correct=0 decode=3.9 tok/s item=9.0s elapsed=16.1m eta=43.1m
+[164/600  27%] mmlu-12032               correct=1 decode=4.6 tok/s item=13.7s elapsed=16.3m eta=43.4m
+[165/600  28%] mmlu-12112               correct=0 decode=5.0 tok/s item=9.6s elapsed=16.5m eta=43.4m
+[166/600  28%] mmlu-12142               correct=0 decode=4.9 tok/s item=12.6s elapsed=16.7m eta=43.6m
+[167/600  28%] mmlu-12222               correct=1 decode=5.0 tok/s item=8.8s elapsed=16.8m eta=43.6m
+[168/600  28%] mmlu-12296               correct=0 decode=3.2 tok/s item=16.1s elapsed=17.1m eta=44.0m
+[169/600  28%] mmlu-12433               correct=0 decode=5.0 tok/s item=9.1s elapsed=17.3m eta=44.0m
+[170/600  28%] mmlu-12446               correct=1 decode=3.2 tok/s item=5.1s elapsed=17.3m eta=43.9m
+[171/600  28%] mmlu-12447               correct=1 decode=4.9 tok/s item=6.1s elapsed=17.4m eta=43.8m
+[172/600  29%] mmlu-12456               correct=1 decode=2.7 tok/s item=5.2s elapsed=17.5m eta=43.6m
+[173/600  29%] mmlu-12469               correct=0 decode=4.0 tok/s item=3.9s elapsed=17.6m eta=43.4m
+[174/600  29%] mmlu-12577               correct=1 decode=5.0 tok/s item=3.9s elapsed=17.7m eta=43.2m
+[175/600  29%] mmlu-12587               correct=0 decode=5.0 tok/s item=4.1s elapsed=17.7m eta=43.0m
+[176/600  29%] mmlu-12627               correct=0 decode=4.8 tok/s item=7.5s elapsed=17.9m eta=43.0m
+[177/600  30%] mmlu-12758               correct=1 decode=4.9 tok/s item=3.8s elapsed=17.9m eta=42.8m
+[178/600  30%] mmlu-12795               correct=0 decode=4.9 tok/s item=5.5s elapsed=18.0m eta=42.7m
+[179/600  30%] mmlu-13113               correct=1 decode=4.0 tok/s item=3.5s elapsed=18.1m eta=42.5m
+[180/600  30%] mmlu-13118               correct=0 decode=4.9 tok/s item=3.6s elapsed=18.1m eta=42.3m
+[181/600  30%] mmlu-13127               correct=1 decode=2.6 tok/s item=3.7s elapsed=18.2m eta=42.1m
+[182/600  30%] mmlu-13201               correct=0 decode=3.3 tok/s item=5.4s elapsed=18.3m eta=42.0m
+[183/600  30%] mmlu-13275               correct=1 decode=4.8 tok/s item=10.8s elapsed=18.5m eta=42.1m
+[184/600  31%] mmlu-13309               correct=1 decode=4.9 tok/s item=7.5s elapsed=18.6m eta=42.0m
+[185/600  31%] mmlu-13380               correct=0 decode=4.9 tok/s item=8.4s elapsed=18.7m eta=42.0m
+[186/600  31%] mmlu-13492               correct=0 decode=5.0 tok/s item=4.0s elapsed=18.8m eta=41.8m
+[187/600  31%] mmlu-13496               correct=1 decode=5.1 tok/s item=4.4s elapsed=18.9m eta=41.7m
+[188/600  31%] mmlu-13504               correct=1 decode=2.9 tok/s item=4.9s elapsed=18.9m eta=41.5m
+[189/600  32%] mmlu-13545               correct=1 decode=3.1 tok/s item=4.1s elapsed=19.0m eta=41.3m
+[190/600  32%] mmlu-13572               correct=0 decode=4.9 tok/s item=4.5s elapsed=19.1m eta=41.2m
+[191/600  32%] mmlu-13603               correct=1 decode=4.2 tok/s item=4.1s elapsed=19.2m eta=41.0m
+[192/600  32%] mmlu-13643               correct=0 decode=5.0 tok/s item=4.7s elapsed=19.2m eta=40.9m
+[193/600  32%] mmlu-13719               correct=1 decode=4.1 tok/s item=2.8s elapsed=19.3m eta=40.7m
+[194/600  32%] mmlu-13750               correct=0 decode=4.8 tok/s item=2.9s elapsed=19.3m eta=40.5m
+[195/600  32%] mmlu-13808               correct=1 decode=3.1 tok/s item=4.5s elapsed=19.4m eta=40.3m
+[196/600  33%] mmlu-13825               correct=1 decode=5.1 tok/s item=3.6s elapsed=19.5m eta=40.1m
+[197/600  33%] mmlu-13888               correct=1 decode=4.9 tok/s item=2.8s elapsed=19.5m eta=39.9m
+[198/600  33%] mmlu-13940               correct=1 decode=3.8 tok/s item=3.2s elapsed=19.6m eta=39.7m
+[199/600  33%] mmlu-13947               correct=1 decode=3.6 tok/s item=3.0s elapsed=19.6m eta=39.5m
+[200/600  33%] mmlu-14014               correct=1 decode=5.0 tok/s item=3.2s elapsed=19.7m eta=39.3m
+[201/600  34%] arc-MCAS_2006_9_44       correct=1 decode=5.0 tok/s item=5.9s elapsed=19.8m eta=39.2m
+[202/600  34%] arc-Mercury_7166425      correct=1 decode=3.7 tok/s item=4.8s elapsed=19.8m eta=39.1m
+[203/600  34%] arc-Mercury_7186568      correct=1 decode=5.0 tok/s item=4.3s elapsed=19.9m eta=39.0m
+[204/600  34%] arc-Mercury_404894       correct=1 decode=4.9 tok/s item=3.3s elapsed=20.0m eta=38.8m
+[205/600  34%] arc-Mercury_7171605      correct=1 decode=2.5 tok/s item=4.6s elapsed=20.1m eta=38.6m
+[206/600  34%] arc-Mercury_SC_400402    correct=1 decode=3.5 tok/s item=2.6s elapsed=20.1m eta=38.4m
+[207/600  34%] arc-NYSEDREGENTS_2015_4_26 correct=1 decode=4.8 tok/s item=3.6s elapsed=20.2m eta=38.3m
+[208/600  35%] arc-NYSEDREGENTS_2008_8_34 correct=1 decode=4.8 tok/s item=4.3s elapsed=20.2m eta=38.1m
+[209/600  35%] arc-Mercury_7068513      correct=1 decode=4.9 tok/s item=3.3s elapsed=20.3m eta=37.9m
+[210/600  35%] arc-Mercury_403234       correct=1 decode=4.9 tok/s item=4.7s elapsed=20.4m eta=37.8m
+[211/600  35%] arc-MDSA_2009_8_2        correct=1 decode=5.0 tok/s item=3.4s elapsed=20.4m eta=37.6m
+[212/600  35%] arc-Mercury_7127943      correct=0 decode=4.9 tok/s item=6.3s elapsed=20.5m eta=37.6m
+[213/600  36%] arc-FCAT_2008_5_2        correct=1 decode=5.0 tok/s item=4.4s elapsed=20.6m eta=37.4m
+[214/600  36%] arc-Mercury_SC_401116    correct=1 decode=3.9 tok/s item=4.0s elapsed=20.7m eta=37.3m
+[215/600  36%] arc-Mercury_180005       correct=1 decode=4.9 tok/s item=3.2s elapsed=20.7m eta=37.1m
+[216/600  36%] arc-Mercury_SC_400057    correct=1 decode=4.9 tok/s item=4.4s elapsed=20.8m eta=37.0m
+[217/600  36%] arc-AKDE&ED_2008_8_47    correct=1 decode=3.8 tok/s item=3.5s elapsed=20.8m eta=36.8m
+[218/600  36%] arc-NYSEDREGENTS_2008_8_11 correct=1 decode=2.7 tok/s item=2.8s elapsed=20.9m eta=36.6m
+[219/600  36%] arc-NCEOGA_2013_5_20     correct=1 decode=5.1 tok/s item=2.9s elapsed=20.9m eta=36.4m
+[220/600  37%] arc-Mercury_SC_401366    correct=1 decode=5.0 tok/s item=3.0s elapsed=21.0m eta=36.3m
+[221/600  37%] arc-Mercury_7247013      correct=1 decode=5.0 tok/s item=4.3s elapsed=21.1m eta=36.1m
+[222/600  37%] arc-NYSEDREGENTS_2008_8_30 correct=1 decode=5.0 tok/s item=4.2s elapsed=21.1m eta=36.0m
+[223/600  37%] arc-Mercury_405947       correct=1 decode=4.7 tok/s item=4.2s elapsed=21.2m eta=35.8m
+[224/600  37%] arc-Mercury_400811       correct=1 decode=4.4 tok/s item=3.0s elapsed=21.3m eta=35.7m
+[225/600  38%] arc-Mercury_7142415      correct=0 decode=3.8 tok/s item=6.0s elapsed=21.4m eta=35.6m
+[226/600  38%] arc-Mercury_7212818      correct=0 decode=2.9 tok/s item=4.1s elapsed=21.4m eta=35.4m
+[227/600  38%] arc-Mercury_SC_401766    correct=1 decode=3.2 tok/s item=2.9s elapsed=21.5m eta=35.3m
+[228/600  38%] arc-Mercury_SC_402994    correct=1 decode=4.9 tok/s item=4.7s elapsed=21.5m eta=35.2m
+[229/600  38%] arc-Mercury_7056298      correct=1 decode=4.8 tok/s item=4.4s elapsed=21.6m eta=35.0m
+[230/600  38%] arc-Mercury_7093958      correct=1 decode=2.7 tok/s item=3.3s elapsed=21.7m eta=34.9m
+[231/600  38%] arc-Mercury_7137165      correct=1 decode=4.9 tok/s item=2.9s elapsed=21.7m eta=34.7m
+[232/600  39%] arc-TIMSS_2007_8_pg109   correct=1 decode=5.0 tok/s item=3.4s elapsed=21.8m eta=34.5m
+[233/600  39%] arc-Mercury_SC_413439    correct=1 decode=5.0 tok/s item=3.9s elapsed=21.8m eta=34.4m
+[234/600  39%] arc-MSA_2012_5_23        correct=1 decode=5.0 tok/s item=5.2s elapsed=21.9m eta=34.3m
+[235/600  39%] arc-Mercury_SC_415473    correct=1 decode=4.9 tok/s item=3.4s elapsed=22.0m eta=34.1m
+[236/600  39%] arc-Mercury_SC_402029    correct=1 decode=4.9 tok/s item=3.8s elapsed=22.0m eta=34.0m
+[237/600  40%] arc-MDSA_2007_8_17       correct=1 decode=2.7 tok/s item=5.2s elapsed=22.1m eta=33.9m
+[238/600  40%] arc-Mercury_7041423      correct=0 decode=5.0 tok/s item=3.3s elapsed=22.2m eta=33.8m
+[239/600  40%] arc-Mercury_7033828      correct=1 decode=5.0 tok/s item=3.0s elapsed=22.2m eta=33.6m
+[240/600  40%] arc-MDSA_2011_5_3        correct=1 decode=3.8 tok/s item=5.0s elapsed=22.3m eta=33.5m
+[241/600  40%] arc-Mercury_SC_408042    correct=1 decode=5.0 tok/s item=3.7s elapsed=22.4m eta=33.3m
+[242/600  40%] arc-TIMSS_2011_4_pg5     correct=1 decode=5.0 tok/s item=2.8s elapsed=22.4m eta=33.2m
+[243/600  40%] arc-Mercury_SC_406833    correct=1 decode=4.9 tok/s item=3.9s elapsed=22.5m eta=33.0m
+[244/600  41%] arc-Mercury_7029558      correct=1 decode=4.9 tok/s item=3.8s elapsed=22.6m eta=32.9m
+[245/600  41%] arc-Mercury_402132       correct=0 decode=5.1 tok/s item=4.4s elapsed=22.6m eta=32.8m
+[246/600  41%] arc-MCAS_2006_8_24       correct=1 decode=4.7 tok/s item=6.5s elapsed=22.7m eta=32.7m
+[247/600  41%] arc-Mercury_7128923      correct=0 decode=4.5 tok/s item=2.7s elapsed=22.8m eta=32.6m
+[248/600  41%] arc-AKDE&ED_2008_8_1     correct=1 decode=4.9 tok/s item=4.3s elapsed=22.9m eta=32.4m
+[249/600  42%] arc-Mercury_SC_415476    correct=1 decode=3.3 tok/s item=3.8s elapsed=22.9m eta=32.3m
+[250/600  42%] arc-Mercury_SC_407138    correct=1 decode=4.9 tok/s item=3.6s elapsed=23.0m eta=32.2m
+[251/600  42%] arc-MDSA_2007_5_16       correct=0 decode=4.9 tok/s item=2.9s elapsed=23.0m eta=32.0m
+[252/600  42%] arc-Mercury_7013948      correct=1 decode=4.9 tok/s item=3.9s elapsed=23.1m eta=31.9m
+[253/600  42%] arc-Mercury_SC_402164    correct=0 decode=3.3 tok/s item=3.6s elapsed=23.2m eta=31.8m
+[254/600  42%] arc-MDSA_2009_4_1        correct=1 decode=5.0 tok/s item=3.3s elapsed=23.2m eta=31.6m
+[255/600  42%] arc-Mercury_411732       correct=1 decode=4.9 tok/s item=3.8s elapsed=23.3m eta=31.5m
+[256/600  43%] arc-Mercury_402547       correct=1 decode=3.9 tok/s item=5.3s elapsed=23.4m eta=31.4m
+[257/600  43%] arc-MSA_2015_8_30        correct=1 decode=5.0 tok/s item=4.5s elapsed=23.4m eta=31.3m
+[258/600  43%] arc-NCEOGA_2013_5_9      correct=1 decode=4.8 tok/s item=2.8s elapsed=23.5m eta=31.1m
+[259/600  43%] arc-Mercury_SC_400594    correct=1 decode=4.5 tok/s item=3.8s elapsed=23.5m eta=31.0m
+[260/600  43%] arc-MCAS_2006_8_13       correct=1 decode=4.8 tok/s item=4.4s elapsed=23.6m eta=30.9m
+[261/600  44%] arc-Mercury_7158935      correct=1 decode=4.8 tok/s item=5.6s elapsed=23.7m eta=30.8m
+[262/600  44%] arc-Mercury_7081603      correct=1 decode=4.8 tok/s item=5.3s elapsed=23.8m eta=30.7m
+[263/600  44%] arc-MCAS_2005_8_2        correct=1 decode=5.0 tok/s item=4.7s elapsed=23.9m eta=30.6m
+[264/600  44%] arc-Mercury_7218628      correct=1 decode=4.9 tok/s item=5.0s elapsed=24.0m eta=30.5m
+[265/600  44%] arc-MSA_2013_5_23        correct=1 decode=2.9 tok/s item=4.0s elapsed=24.0m eta=30.4m
+[266/600  44%] arc-Mercury_189070       correct=0 decode=4.5 tok/s item=4.4s elapsed=24.1m eta=30.3m
+[267/600  44%] arc-Mercury_7103530      correct=1 decode=4.9 tok/s item=4.6s elapsed=24.2m eta=30.2m
+[268/600  45%] arc-TIMSS_2003_8_pg47    correct=1 decode=4.8 tok/s item=4.3s elapsed=24.3m eta=30.0m
+[269/600  45%] arc-Mercury_SC_401006    correct=1 decode=4.9 tok/s item=2.8s elapsed=24.3m eta=29.9m
+[270/600  45%] arc-Mercury_411224       correct=1 decode=4.9 tok/s item=6.6s elapsed=24.4m eta=29.8m
+[271/600  45%] arc-Mercury_SC_405710    correct=1 decode=5.0 tok/s item=3.1s elapsed=24.5m eta=29.7m
+[272/600  45%] arc-Mercury_SC_401375    correct=0 decode=3.0 tok/s item=4.1s elapsed=24.5m eta=29.6m
+[273/600  46%] arc-VASoL_2010_3_22      correct=0 decode=5.1 tok/s item=3.9s elapsed=24.6m eta=29.5m
+[274/600  46%] arc-Mercury_SC_400162    correct=0 decode=4.8 tok/s item=3.3s elapsed=24.6m eta=29.3m
+[275/600  46%] arc-Mercury_SC_400052    correct=1 decode=4.2 tok/s item=2.9s elapsed=24.7m eta=29.2m
+[276/600  46%] arc-Mercury_7212870      correct=0 decode=4.9 tok/s item=3.3s elapsed=24.8m eta=29.1m
+[277/600  46%] arc-Mercury_7174738      correct=1 decode=4.8 tok/s item=6.9s elapsed=24.9m eta=29.0m
+[278/600  46%] arc-Mercury_417460       correct=0 decode=5.0 tok/s item=4.5s elapsed=24.9m eta=28.9m
+[279/600  46%] arc-Mercury_7132405      correct=1 decode=4.7 tok/s item=3.7s elapsed=25.0m eta=28.8m
+[280/600  47%] arc-WASL_2005_8_12       correct=1 decode=5.0 tok/s item=6.0s elapsed=25.1m eta=28.7m
+[281/600  47%] arc-ACTAAP_2011_5_8      correct=1 decode=4.8 tok/s item=3.7s elapsed=25.2m eta=28.6m
+[282/600  47%] arc-LEAP_2002_4_10247    correct=1 decode=4.9 tok/s item=4.5s elapsed=25.2m eta=28.5m
+[283/600  47%] arc-Mercury_SC_400401    correct=1 decode=4.1 tok/s item=3.3s elapsed=25.3m eta=28.3m
+[284/600  47%] arc-Mercury_7015995      correct=1 decode=4.8 tok/s item=2.7s elapsed=25.3m eta=28.2m
+[285/600  48%] arc-Mercury_7247678      correct=0 decode=4.9 tok/s item=4.9s elapsed=25.4m eta=28.1m
+[286/600  48%] arc-AKDE&ED_2008_8_48    correct=0 decode=3.3 tok/s item=3.6s elapsed=25.5m eta=28.0m
+[287/600  48%] arc-MCAS_2005_9_21       correct=0 decode=4.9 tok/s item=4.6s elapsed=25.6m eta=27.9m
+[288/600  48%] arc-Mercury_7283430      correct=1 decode=5.0 tok/s item=4.6s elapsed=25.6m eta=27.8m
+[289/600  48%] arc-Mercury_7032620      correct=1 decode=5.0 tok/s item=4.2s elapsed=25.7m eta=27.7m
+[290/600  48%] arc-NYSEDREGENTS_2008_8_9 correct=1 decode=3.8 tok/s item=3.5s elapsed=25.8m eta=27.5m
+[291/600  48%] arc-Mercury_7057103      correct=1 decode=3.3 tok/s item=4.2s elapsed=25.8m eta=27.4m
+[292/600  49%] arc-Mercury_400884       correct=1 decode=4.9 tok/s item=3.7s elapsed=25.9m eta=27.3m
+[293/600  49%] arc-Mercury_SC_LBS10597  correct=1 decode=5.1 tok/s item=2.8s elapsed=25.9m eta=27.2m
+[294/600  49%] arc-Mercury_SC_402984    correct=1 decode=4.9 tok/s item=3.5s elapsed=26.0m eta=27.1m
+[295/600  49%] arc-MCAS_2012_8_23651    correct=1 decode=5.0 tok/s item=3.0s elapsed=26.1m eta=26.9m
+[296/600  49%] arc-Mercury_SC_410971    correct=1 decode=5.0 tok/s item=4.1s elapsed=26.1m eta=26.8m
+[297/600  50%] arc-Mercury_7188195      correct=1 decode=4.7 tok/s item=4.7s elapsed=26.2m eta=26.7m
+[298/600  50%] arc-Mercury_7107328      correct=1 decode=5.0 tok/s item=3.6s elapsed=26.3m eta=26.6m
+[299/600  50%] arc-Mercury_7206395      correct=1 decode=4.7 tok/s item=4.4s elapsed=26.3m eta=26.5m
+[300/600  50%] arc-Mercury_7082443      correct=1 decode=4.9 tok/s item=3.7s elapsed=26.4m eta=26.4m
+[301/600  50%] arc-MDSA_2009_5_25       correct=1 decode=4.9 tok/s item=4.9s elapsed=26.5m eta=26.3m
+[302/600  50%] arc-OHAT_2007_8_12       correct=1 decode=3.9 tok/s item=4.3s elapsed=26.5m eta=26.2m
+[303/600  50%] arc-Mercury_LBS10302     correct=1 decode=5.0 tok/s item=5.0s elapsed=26.6m eta=26.1m
+[304/600  51%] arc-Mercury_404820       correct=0 decode=4.9 tok/s item=4.1s elapsed=26.7m eta=26.0m
+[305/600  51%] arc-TIMSS_1995_8_K18     correct=1 decode=3.1 tok/s item=3.8s elapsed=26.8m eta=25.9m
+[306/600  51%] arc-OHAT_2008_5_34       correct=1 decode=4.4 tok/s item=4.0s elapsed=26.8m eta=25.8m
+[307/600  51%] arc-Mercury_7094133      correct=1 decode=4.9 tok/s item=3.4s elapsed=26.9m eta=25.7m
+[308/600  51%] arc-MCAS_2006_9_30       correct=1 decode=3.5 tok/s item=3.7s elapsed=26.9m eta=25.5m
+[309/600  52%] arc-Mercury_7016538      correct=1 decode=4.9 tok/s item=3.8s elapsed=27.0m eta=25.4m
+[310/600  52%] arc-Mercury_SC_401788    correct=1 decode=5.1 tok/s item=2.8s elapsed=27.1m eta=25.3m
+[311/600  52%] arc-ACTAAP_2014_7_5      correct=1 decode=4.9 tok/s item=3.6s elapsed=27.1m eta=25.2m
+[312/600  52%] arc-MCAS_2004_5_11       correct=1 decode=5.0 tok/s item=4.3s elapsed=27.2m eta=25.1m
+[313/600  52%] arc-MDSA_2007_8_30       correct=1 decode=3.5 tok/s item=3.6s elapsed=27.3m eta=25.0m
+[314/600  52%] arc-Mercury_7082758      correct=1 decode=5.1 tok/s item=3.2s elapsed=27.3m eta=24.9m
+[315/600  52%] arc-MSA_2012_5_12        correct=1 decode=4.9 tok/s item=5.2s elapsed=27.4m eta=24.8m
+[316/600  53%] arc-Mercury_SC_414274    correct=1 decode=4.7 tok/s item=4.0s elapsed=27.5m eta=24.7m
+[317/600  53%] arc-MCAS_2005_9_6        correct=1 decode=4.8 tok/s item=4.3s elapsed=27.5m eta=24.6m
+[318/600  53%] arc-Mercury_SC_400133    correct=1 decode=5.0 tok/s item=3.0s elapsed=27.6m eta=24.5m
+[319/600  53%] arc-Mercury_SC_408706    correct=1 decode=5.0 tok/s item=3.0s elapsed=27.6m eta=24.3m
+[320/600  53%] arc-Mercury_SC_LBS10932  correct=1 decode=5.0 tok/s item=4.5s elapsed=27.7m eta=24.2m
+[321/600  54%] arc-Mercury_192220       correct=1 decode=3.0 tok/s item=3.1s elapsed=27.8m eta=24.1m
+[322/600  54%] arc-Mercury_7024798      correct=0 decode=3.2 tok/s item=2.8s elapsed=27.8m eta=24.0m
+[323/600  54%] arc-Mercury_7180810      correct=1 decode=5.0 tok/s item=4.8s elapsed=27.9m eta=23.9m
+[324/600  54%] arc-Mercury_412780       correct=0 decode=4.8 tok/s item=5.6s elapsed=28.0m eta=23.8m
+[325/600  54%] arc-LEAP_2011_8_10434    correct=1 decode=5.0 tok/s item=5.5s elapsed=28.1m eta=23.7m
+[326/600  54%] arc-MCAS_1999_8_16       correct=1 decode=4.9 tok/s item=4.5s elapsed=28.1m eta=23.7m
+[327/600  55%] arc-TIMSS_2011_8_pg31    correct=1 decode=4.9 tok/s item=4.1s elapsed=28.2m eta=23.6m
+[328/600  55%] arc-Mercury_7263060      correct=0 decode=5.1 tok/s item=3.9s elapsed=28.3m eta=23.4m
+[329/600  55%] arc-LEAP__7_10352        correct=1 decode=3.7 tok/s item=5.4s elapsed=28.4m eta=23.4m
+[330/600  55%] arc-Mercury_SC_413458    correct=1 decode=5.0 tok/s item=3.0s elapsed=28.4m eta=23.2m
+[331/600  55%] arc-Mercury_7139545      correct=1 decode=5.0 tok/s item=3.0s elapsed=28.5m eta=23.1m
+[332/600  55%] arc-Mercury_7005425      correct=1 decode=3.1 tok/s item=4.8s elapsed=28.5m eta=23.0m
+[333/600  56%] arc-MDSA_2013_8_40       correct=1 decode=4.8 tok/s item=4.6s elapsed=28.6m eta=22.9m
+[334/600  56%] arc-Mercury_401684       correct=1 decode=4.4 tok/s item=3.0s elapsed=28.7m eta=22.8m
+[335/600  56%] arc-NCEOGA_2013_5_17     correct=1 decode=4.8 tok/s item=2.7s elapsed=28.7m eta=22.7m
+[336/600  56%] arc-Mercury_7106628      correct=1 decode=4.8 tok/s item=3.8s elapsed=28.8m eta=22.6m
+[337/600  56%] arc-LEAP_2007_8_10418    correct=1 decode=5.0 tok/s item=4.7s elapsed=28.9m eta=22.5m
+[338/600  56%] arc-MCAS_2009_8_17       correct=1 decode=4.5 tok/s item=3.1s elapsed=28.9m eta=22.4m
+[339/600  56%] arc-MEAP_2005_5_14       correct=0 decode=4.9 tok/s item=3.7s elapsed=29.0m eta=22.3m
+[340/600  57%] arc-Mercury_7222600      correct=1 decode=4.8 tok/s item=4.2s elapsed=29.0m eta=22.2m
+[341/600  57%] arc-MCAS_2001_5_3        correct=1 decode=4.9 tok/s item=2.8s elapsed=29.1m eta=22.1m
+[342/600  57%] arc-Mercury_7210123      correct=1 decode=5.0 tok/s item=3.9s elapsed=29.2m eta=22.0m
+[343/600  57%] arc-MCAS_2006_9_4        correct=0 decode=4.9 tok/s item=6.8s elapsed=29.3m eta=21.9m
+[344/600  57%] arc-Mercury_407019       correct=0 decode=4.8 tok/s item=4.2s elapsed=29.3m eta=21.8m
+[345/600  57%] arc-Mercury_416633       correct=0 decode=4.9 tok/s item=3.0s elapsed=29.4m eta=21.7m
+[346/600  58%] arc-Mercury_7085225      correct=1 decode=2.8 tok/s item=3.5s elapsed=29.4m eta=21.6m
+[347/600  58%] arc-Mercury_SC_401661    correct=1 decode=4.9 tok/s item=3.1s elapsed=29.5m eta=21.5m
+[348/600  58%] arc-Mercury_SC_406855    correct=1 decode=4.9 tok/s item=4.1s elapsed=29.6m eta=21.4m
+[349/600  58%] arc-AKDE&ED_2008_8_45    correct=0 decode=4.9 tok/s item=4.2s elapsed=29.6m eta=21.3m
+[350/600  58%] arc-Mercury_409317       correct=1 decode=2.7 tok/s item=5.2s elapsed=29.7m eta=21.2m
+[351/600  58%] arc-NAEP_2005_4_S14+3    correct=1 decode=5.0 tok/s item=9.0s elapsed=29.9m eta=21.2m
+[352/600  59%] arc-MCAS_2006_9_17-v1    correct=0 decode=5.0 tok/s item=5.6s elapsed=30.0m eta=21.1m
+[353/600  59%] arc-Mercury_7069020      correct=1 decode=5.1 tok/s item=2.9s elapsed=30.0m eta=21.0m
+[354/600  59%] arc-Mercury_SC_400142    correct=1 decode=5.1 tok/s item=3.7s elapsed=30.1m eta=20.9m
+[355/600  59%] arc-Mercury_7163818      correct=1 decode=4.1 tok/s item=4.0s elapsed=30.1m eta=20.8m
+[356/600  59%] arc-Mercury_412774       correct=1 decode=4.8 tok/s item=5.8s elapsed=30.2m eta=20.7m
+[357/600  60%] arc-Mercury_7018410      correct=1 decode=3.1 tok/s item=3.9s elapsed=30.3m eta=20.6m
+[358/600  60%] arc-Mercury_SC_400400    correct=1 decode=3.2 tok/s item=2.8s elapsed=30.4m eta=20.5m
+[359/600  60%] arc-Mercury_405462       correct=1 decode=4.9 tok/s item=4.6s elapsed=30.4m eta=20.4m
+[360/600  60%] arc-Mercury_409085       correct=0 decode=4.9 tok/s item=4.7s elapsed=30.5m eta=20.3m
+[361/600  60%] arc-Mercury_SC_405357    correct=1 decode=4.9 tok/s item=4.2s elapsed=30.6m eta=20.2m
+[362/600  60%] arc-VASoL_2007_3_1       correct=0 decode=4.8 tok/s item=2.9s elapsed=30.6m eta=20.1m
+[363/600  60%] arc-Mercury_7026723      correct=1 decode=3.3 tok/s item=3.1s elapsed=30.7m eta=20.0m
+[364/600  61%] arc-Mercury_402364       correct=1 decode=4.8 tok/s item=5.0s elapsed=30.8m eta=19.9m
+[365/600  61%] arc-Mercury_401865       correct=1 decode=5.0 tok/s item=6.4s elapsed=30.9m eta=19.9m
+[366/600  61%] arc-MCAS_2013_8_29435    correct=1 decode=3.6 tok/s item=3.6s elapsed=30.9m eta=19.8m
+[367/600  61%] arc-TIMSS_2007_8_pg113   correct=1 decode=4.9 tok/s item=3.7s elapsed=31.0m eta=19.7m
+[368/600  61%] arc-Mercury_7140333      correct=1 decode=4.9 tok/s item=5.7s elapsed=31.1m eta=19.6m
+[369/600  62%] arc-Mercury_184818       correct=0 decode=5.0 tok/s item=3.9s elapsed=31.2m eta=19.5m
+[370/600  62%] arc-Mercury_SC_405931    correct=1 decode=4.9 tok/s item=4.4s elapsed=31.2m eta=19.4m
+[371/600  62%] arc-Mercury_SC_416177    correct=0 decode=2.9 tok/s item=3.4s elapsed=31.3m eta=19.3m
+[372/600  62%] arc-Mercury_7138460      correct=1 decode=5.0 tok/s item=3.7s elapsed=31.3m eta=19.2m
+[373/600  62%] arc-LEAP_2000_8_2        correct=0 decode=4.9 tok/s item=5.2s elapsed=31.4m eta=19.1m
+[374/600  62%] arc-Mercury_184205       correct=0 decode=5.0 tok/s item=4.2s elapsed=31.5m eta=19.0m
+[375/600  62%] arc-Mercury_SC_401585    correct=1 decode=4.9 tok/s item=2.6s elapsed=31.5m eta=18.9m
+[376/600  63%] arc-Mercury_SC_415719    correct=1 decode=5.0 tok/s item=4.4s elapsed=31.6m eta=18.8m
+[377/600  63%] arc-ACTAAP_2008_5_10     correct=1 decode=4.9 tok/s item=4.2s elapsed=31.7m eta=18.7m
+[378/600  63%] arc-Mercury_7005880      correct=1 decode=4.9 tok/s item=4.4s elapsed=31.8m eta=18.7m
+[379/600  63%] arc-NYSEDREGENTS_2008_4_12 correct=1 decode=3.5 tok/s item=3.4s elapsed=31.8m eta=18.6m
+[380/600  63%] arc-Mercury_SC_402121    correct=1 decode=5.0 tok/s item=5.0s elapsed=31.9m eta=18.5m
+[381/600  64%] arc-Mercury_407262       correct=0 decode=5.1 tok/s item=3.7s elapsed=32.0m eta=18.4m
+[382/600  64%] arc-MCAS_2006_9_28-v1    correct=1 decode=5.0 tok/s item=5.5s elapsed=32.1m eta=18.3m
+[383/600  64%] arc-Mercury_LBS10151     correct=1 decode=4.9 tok/s item=4.0s elapsed=32.1m eta=18.2m
+[384/600  64%] arc-ACTAAP_2013_5_8      correct=1 decode=4.9 tok/s item=2.6s elapsed=32.2m eta=18.1m
+[385/600  64%] arc-Mercury_7142800      correct=0 decode=5.0 tok/s item=4.9s elapsed=32.2m eta=18.0m
+[386/600  64%] arc-Mercury_7154315      correct=0 decode=4.9 tok/s item=5.1s elapsed=32.3m eta=17.9m
+[387/600  64%] arc-Mercury_7175893      correct=1 decode=5.0 tok/s item=4.2s elapsed=32.4m eta=17.8m
+[388/600  65%] arc-OHAT_2009_8_34       correct=1 decode=4.9 tok/s item=3.9s elapsed=32.5m eta=17.7m
+[389/600  65%] arc-NYSEDREGENTS_2008_4_3 correct=1 decode=5.0 tok/s item=2.9s elapsed=32.5m eta=17.6m
+[390/600  65%] arc-NYSEDREGENTS_2010_4_30 correct=1 decode=5.0 tok/s item=5.7s elapsed=32.6m eta=17.6m
+[391/600  65%] arc-Mercury_SC_402981    correct=0 decode=3.6 tok/s item=3.4s elapsed=32.7m eta=17.5m
+[392/600  65%] arc-Mercury_7030555      correct=1 decode=5.0 tok/s item=5.1s elapsed=32.7m eta=17.4m
+[393/600  66%] arc-TAKS_2009_5_25       correct=1 decode=5.1 tok/s item=4.1s elapsed=32.8m eta=17.3m
+[394/600  66%] arc-Mercury_7212905      correct=1 decode=5.1 tok/s item=5.4s elapsed=32.9m eta=17.2m
+[395/600  66%] arc-MCAS_2010_8_12016    correct=0 decode=5.0 tok/s item=5.7s elapsed=33.0m eta=17.1m
+[396/600  66%] arc-Mercury_SC_400324    correct=1 decode=4.9 tok/s item=4.4s elapsed=33.1m eta=17.0m
+[397/600  66%] arc-Mercury_SC_401185    correct=1 decode=3.7 tok/s item=5.0s elapsed=33.2m eta=17.0m
+[398/600  66%] arc-Mercury_7283833      correct=0 decode=4.3 tok/s item=2.8s elapsed=33.2m eta=16.9m
+[399/600  66%] arc-Mercury_7165218      correct=1 decode=4.9 tok/s item=3.6s elapsed=33.3m eta=16.8m
+[400/600  67%] arc-MEA_2013_8_15        correct=1 decode=5.0 tok/s item=3.9s elapsed=33.3m eta=16.7m
+[401/600  67%] hellaswag-712            correct=1 decode=4.0 tok/s item=5.0s elapsed=33.4m eta=16.6m
+[402/600  67%] hellaswag-951            correct=1 decode=4.9 tok/s item=6.7s elapsed=33.5m eta=16.5m
+[403/600  67%] hellaswag-1085           correct=0 decode=4.9 tok/s item=5.1s elapsed=33.6m eta=16.4m
+[404/600  67%] hellaswag-1322           correct=1 decode=4.9 tok/s item=6.2s elapsed=33.7m eta=16.4m
+[405/600  68%] hellaswag-1827           correct=1 decode=5.0 tok/s item=5.2s elapsed=33.8m eta=16.3m
+[406/600  68%] hellaswag-2552           correct=0 decode=4.9 tok/s item=5.2s elapsed=33.9m eta=16.2m
+[407/600  68%] hellaswag-5403           correct=1 decode=2.9 tok/s item=5.4s elapsed=34.0m eta=16.1m
+[408/600  68%] hellaswag-5404           correct=0 decode=5.0 tok/s item=5.9s elapsed=34.1m eta=16.0m
+[409/600  68%] hellaswag-5504           correct=1 decode=4.8 tok/s item=5.7s elapsed=34.2m eta=16.0m
+[410/600  68%] hellaswag-6182           correct=1 decode=4.9 tok/s item=5.6s elapsed=34.3m eta=15.9m
+[411/600  68%] hellaswag-6857           correct=1 decode=4.9 tok/s item=5.3s elapsed=34.4m eta=15.8m
+[412/600  69%] hellaswag-7336           correct=0 decode=4.9 tok/s item=5.8s elapsed=34.4m eta=15.7m
+[413/600  69%] hellaswag-7478           correct=1 decode=5.0 tok/s item=4.1s elapsed=34.5m eta=15.6m
+[414/600  69%] hellaswag-8301           correct=0 decode=4.7 tok/s item=4.7s elapsed=34.6m eta=15.5m
+[415/600  69%] hellaswag-8844           correct=0 decode=4.9 tok/s item=5.1s elapsed=34.7m eta=15.5m
+[416/600  69%] hellaswag-8976           correct=1 decode=4.9 tok/s item=6.1s elapsed=34.8m eta=15.4m
+[417/600  70%] hellaswag-9783           correct=1 decode=3.5 tok/s item=4.3s elapsed=34.9m eta=15.3m
+[418/600  70%] hellaswag-13408          correct=1 decode=2.9 tok/s item=4.3s elapsed=34.9m eta=15.2m
+[419/600  70%] hellaswag-14156          correct=1 decode=3.2 tok/s item=4.0s elapsed=35.0m eta=15.1m
+[420/600  70%] hellaswag-14248          correct=1 decode=4.7 tok/s item=7.5s elapsed=35.1m eta=15.0m
+[421/600  70%] hellaswag-14285          correct=1 decode=4.8 tok/s item=4.1s elapsed=35.2m eta=15.0m
+[422/600  70%] hellaswag-14629          correct=1 decode=3.3 tok/s item=4.9s elapsed=35.3m eta=14.9m
+[423/600  70%] hellaswag-14948          correct=1 decode=3.9 tok/s item=6.8s elapsed=35.4m eta=14.8m
+[424/600  71%] hellaswag-15054          correct=0 decode=5.0 tok/s item=6.3s elapsed=35.5m eta=14.7m
+[425/600  71%] hellaswag-15109          correct=1 decode=5.0 tok/s item=5.2s elapsed=35.6m eta=14.6m
+[426/600  71%] hellaswag-16289          correct=0 decode=5.0 tok/s item=4.6s elapsed=35.6m eta=14.6m
+[427/600  71%] hellaswag-16955          correct=1 decode=4.8 tok/s item=6.6s elapsed=35.8m eta=14.5m
+[428/600  71%] hellaswag-18186          correct=0 decode=5.0 tok/s item=5.6s elapsed=35.9m eta=14.4m
+[429/600  72%] hellaswag-18499          correct=0 decode=4.9 tok/s item=5.5s elapsed=35.9m eta=14.3m
+[430/600  72%] hellaswag-18506          correct=0 decode=4.8 tok/s item=4.1s elapsed=36.0m eta=14.2m
+[431/600  72%] hellaswag-18655          correct=0 decode=4.9 tok/s item=6.1s elapsed=36.1m eta=14.2m
+[432/600  72%] hellaswag-19076          correct=0 decode=5.0 tok/s item=5.7s elapsed=36.2m eta=14.1m
+[433/600  72%] hellaswag-20010          correct=0 decode=4.8 tok/s item=7.5s elapsed=36.3m eta=14.0m
+[434/600  72%] hellaswag-22607          correct=0 decode=3.3 tok/s item=4.5s elapsed=36.4m eta=13.9m
+[435/600  72%] hellaswag-25840          correct=0 decode=4.9 tok/s item=4.7s elapsed=36.5m eta=13.8m
+[436/600  73%] hellaswag-25956          correct=0 decode=4.9 tok/s item=6.0s elapsed=36.6m eta=13.8m
+[437/600  73%] hellaswag-27522          correct=0 decode=4.9 tok/s item=4.8s elapsed=36.7m eta=13.7m
+[438/600  73%] hellaswag-28434          correct=0 decode=4.9 tok/s item=5.8s elapsed=36.8m eta=13.6m
+[439/600  73%] hellaswag-28612          correct=1 decode=4.9 tok/s item=5.9s elapsed=36.9m eta=13.5m
+[440/600  73%] hellaswag-30021          correct=0 decode=5.1 tok/s item=6.7s elapsed=37.0m eta=13.4m
+[441/600  74%] hellaswag-30623          correct=0 decode=2.6 tok/s item=5.3s elapsed=37.1m eta=13.4m
+[442/600  74%] hellaswag-32247          correct=0 decode=3.0 tok/s item=5.4s elapsed=37.1m eta=13.3m
+[443/600  74%] hellaswag-32527          correct=1 decode=4.9 tok/s item=7.2s elapsed=37.3m eta=13.2m
+[444/600  74%] hellaswag-34557          correct=0 decode=4.7 tok/s item=4.6s elapsed=37.3m eta=13.1m
+[445/600  74%] hellaswag-35127          correct=1 decode=4.8 tok/s item=4.3s elapsed=37.4m eta=13.0m
+[446/600  74%] hellaswag-35972          correct=1 decode=5.0 tok/s item=6.1s elapsed=37.5m eta=13.0m
+[447/600  74%] hellaswag-37395          correct=0 decode=4.7 tok/s item=4.9s elapsed=37.6m eta=12.9m
+[448/600  75%] hellaswag-39184          correct=0 decode=4.9 tok/s item=5.4s elapsed=37.7m eta=12.8m
+[449/600  75%] hellaswag-39372          correct=0 decode=4.9 tok/s item=7.6s elapsed=37.8m eta=12.7m
+[450/600  75%] hellaswag-40515          correct=0 decode=5.0 tok/s item=7.6s elapsed=37.9m eta=12.6m
+[451/600  75%] hellaswag-41975          correct=1 decode=5.0 tok/s item=6.4s elapsed=38.0m eta=12.6m
+[452/600  75%] hellaswag-42878          correct=0 decode=3.3 tok/s item=5.4s elapsed=38.1m eta=12.5m
+[453/600  76%] hellaswag-44568          correct=1 decode=3.8 tok/s item=6.6s elapsed=38.3m eta=12.4m
+[454/600  76%] hellaswag-45496          correct=1 decode=4.9 tok/s item=5.0s elapsed=38.3m eta=12.3m
+[455/600  76%] hellaswag-45703          correct=1 decode=5.1 tok/s item=4.3s elapsed=38.4m eta=12.2m
+[456/600  76%] hellaswag-45986          correct=1 decode=2.9 tok/s item=4.9s elapsed=38.5m eta=12.2m
+[457/600  76%] hellaswag-46899          correct=1 decode=4.9 tok/s item=6.9s elapsed=38.6m eta=12.1m
+[458/600  76%] hellaswag-47821          correct=0 decode=4.7 tok/s item=5.7s elapsed=38.7m eta=12.0m
+[459/600  76%] hellaswag-49641          correct=1 decode=3.6 tok/s item=5.2s elapsed=38.8m eta=11.9m
+[460/600  77%] hellaswag-1              correct=0 decode=4.9 tok/s item=11.7s elapsed=39.0m eta=11.9m
+[461/600  77%] hellaswag-18             correct=1 decode=2.8 tok/s item=11.7s elapsed=39.2m eta=11.8m
+[462/600  77%] hellaswag-236            correct=1 decode=4.0 tok/s item=12.7s elapsed=39.4m eta=11.8m
+[463/600  77%] hellaswag-294            correct=0 decode=4.6 tok/s item=12.7s elapsed=39.6m eta=11.7m
+[464/600  77%] hellaswag-327            correct=1 decode=3.8 tok/s item=9.6s elapsed=39.8m eta=11.7m
+[465/600  78%] hellaswag-479            correct=0 decode=4.9 tok/s item=8.9s elapsed=39.9m eta=11.6m
+[466/600  78%] hellaswag-589            correct=1 decode=3.1 tok/s item=11.5s elapsed=40.1m eta=11.5m
+[467/600  78%] hellaswag-1428           correct=0 decode=5.0 tok/s item=10.6s elapsed=40.3m eta=11.5m
+[468/600  78%] hellaswag-1828           correct=1 decode=4.9 tok/s item=11.9s elapsed=40.5m eta=11.4m
+[469/600  78%] hellaswag-2020           correct=1 decode=5.0 tok/s item=10.1s elapsed=40.6m eta=11.4m
+[470/600  78%] hellaswag-2098           correct=1 decode=5.0 tok/s item=9.9s elapsed=40.8m eta=11.3m
+[471/600  78%] hellaswag-2250           correct=0 decode=4.9 tok/s item=9.3s elapsed=41.0m eta=11.2m
+[472/600  79%] hellaswag-2358           correct=0 decode=4.9 tok/s item=12.4s elapsed=41.2m eta=11.2m
+[473/600  79%] hellaswag-2530           correct=0 decode=4.9 tok/s item=11.1s elapsed=41.4m eta=11.1m
+[474/600  79%] hellaswag-4731           correct=1 decode=3.0 tok/s item=12.1s elapsed=41.6m eta=11.0m
+[475/600  79%] hellaswag-4847           correct=0 decode=4.9 tok/s item=10.6s elapsed=41.7m eta=11.0m
+[476/600  79%] hellaswag-4867           correct=0 decode=3.2 tok/s item=11.5s elapsed=41.9m eta=10.9m
+[477/600  80%] hellaswag-5041           correct=0 decode=4.7 tok/s item=12.0s elapsed=42.1m eta=10.9m
+[478/600  80%] hellaswag-5066           correct=0 decode=2.5 tok/s item=12.9s elapsed=42.3m eta=10.8m
+[479/600  80%] hellaswag-5226           correct=0 decode=4.9 tok/s item=11.6s elapsed=42.5m eta=10.7m
+[480/600  80%] hellaswag-6671           correct=1 decode=4.9 tok/s item=9.7s elapsed=42.7m eta=10.7m
+[481/600  80%] hellaswag-6782           correct=0 decode=4.9 tok/s item=8.4s elapsed=42.8m eta=10.6m
+[482/600  80%] hellaswag-7210           correct=1 decode=4.9 tok/s item=10.2s elapsed=43.0m eta=10.5m
+[483/600  80%] hellaswag-7263           correct=0 decode=4.3 tok/s item=10.5s elapsed=43.2m eta=10.5m
+[484/600  81%] hellaswag-7445           correct=1 decode=4.7 tok/s item=9.5s elapsed=43.3m eta=10.4m
+[485/600  81%] hellaswag-7450           correct=0 decode=5.0 tok/s item=9.3s elapsed=43.5m eta=10.3m
+[486/600  81%] hellaswag-7796           correct=1 decode=5.0 tok/s item=9.4s elapsed=43.6m eta=10.2m
+[487/600  81%] hellaswag-7808           correct=0 decode=4.9 tok/s item=9.6s elapsed=43.8m eta=10.2m
+[488/600  81%] hellaswag-8355           correct=1 decode=4.9 tok/s item=10.4s elapsed=44.0m eta=10.1m
+[489/600  82%] hellaswag-8731           correct=0 decode=5.0 tok/s item=9.0s elapsed=44.1m eta=10.0m
+[490/600  82%] hellaswag-8994           correct=1 decode=3.2 tok/s item=11.9s elapsed=44.3m eta=10.0m
+[491/600  82%] hellaswag-9255           correct=0 decode=4.9 tok/s item=10.3s elapsed=44.5m eta=9.9m
+[492/600  82%] hellaswag-9280           correct=1 decode=3.8 tok/s item=9.6s elapsed=44.7m eta=9.8m
+[493/600  82%] hellaswag-9450           correct=0 decode=5.0 tok/s item=9.9s elapsed=44.8m eta=9.7m
+[494/600  82%] hellaswag-10174          correct=1 decode=4.9 tok/s item=9.5s elapsed=45.0m eta=9.7m
+[495/600  82%] hellaswag-10349          correct=0 decode=3.6 tok/s item=12.1s elapsed=45.2m eta=9.6m
+[496/600  83%] hellaswag-10423          correct=0 decode=5.0 tok/s item=10.5s elapsed=45.4m eta=9.5m
+[497/600  83%] hellaswag-10689          correct=1 decode=4.8 tok/s item=10.3s elapsed=45.5m eta=9.4m
+[498/600  83%] hellaswag-10967          correct=1 decode=4.9 tok/s item=12.2s elapsed=45.7m eta=9.4m
+[499/600  83%] hellaswag-11135          correct=1 decode=4.7 tok/s item=16.1s elapsed=46.0m eta=9.3m
+[500/600  83%] hellaswag-11241          correct=1 decode=5.0 tok/s item=12.2s elapsed=46.2m eta=9.2m
+[501/600  84%] hellaswag-11274          correct=1 decode=4.6 tok/s item=10.0s elapsed=46.4m eta=9.2m
+[502/600  84%] hellaswag-11563          correct=0 decode=5.0 tok/s item=10.7s elapsed=46.6m eta=9.1m
+[503/600  84%] hellaswag-11866          correct=1 decode=5.0 tok/s item=9.6s elapsed=46.7m eta=9.0m
+[504/600  84%] hellaswag-12201          correct=0 decode=5.0 tok/s item=9.5s elapsed=46.9m eta=8.9m
+[505/600  84%] hellaswag-12406          correct=0 decode=4.9 tok/s item=9.8s elapsed=47.0m eta=8.8m
+[506/600  84%] hellaswag-12524          correct=1 decode=2.6 tok/s item=9.2s elapsed=47.2m eta=8.8m
+[507/600  84%] hellaswag-12681          correct=0 decode=2.8 tok/s item=9.4s elapsed=47.3m eta=8.7m
+[508/600  85%] hellaswag-13034          correct=1 decode=5.0 tok/s item=10.0s elapsed=47.5m eta=8.6m
+[509/600  85%] hellaswag-13588          correct=0 decode=4.8 tok/s item=11.6s elapsed=47.7m eta=8.5m
+[510/600  85%] hellaswag-13992          correct=0 decode=4.9 tok/s item=10.9s elapsed=47.9m eta=8.5m
+[511/600  85%] hellaswag-14184          correct=1 decode=4.9 tok/s item=9.4s elapsed=48.0m eta=8.4m
+[512/600  85%] hellaswag-15379          correct=0 decode=5.1 tok/s item=9.8s elapsed=48.2m eta=8.3m
+[513/600  86%] hellaswag-15764          correct=1 decode=4.9 tok/s item=8.4s elapsed=48.3m eta=8.2m
+[514/600  86%] hellaswag-16621          correct=1 decode=4.8 tok/s item=10.6s elapsed=48.5m eta=8.1m
+[515/600  86%] hellaswag-18047          correct=1 decode=4.2 tok/s item=9.4s elapsed=48.7m eta=8.0m
+[516/600  86%] hellaswag-18216          correct=1 decode=3.0 tok/s item=11.1s elapsed=48.9m eta=8.0m
+[517/600  86%] hellaswag-18336          correct=0 decode=4.9 tok/s item=9.2s elapsed=49.0m eta=7.9m
+[518/600  86%] hellaswag-18559          correct=1 decode=4.8 tok/s item=9.2s elapsed=49.2m eta=7.8m
+[519/600  86%] hellaswag-18844          correct=1 decode=4.8 tok/s item=9.8s elapsed=49.3m eta=7.7m
+[520/600  87%] hellaswag-19536          correct=1 decode=3.0 tok/s item=10.3s elapsed=49.5m eta=7.6m
+[521/600  87%] hellaswag-20063          correct=0 decode=4.7 tok/s item=10.4s elapsed=49.7m eta=7.5m
+[522/600  87%] hellaswag-20214          correct=0 decode=4.8 tok/s item=10.6s elapsed=49.9m eta=7.5m
+[523/600  87%] hellaswag-20249          correct=1 decode=2.8 tok/s item=9.4s elapsed=50.0m eta=7.4m
+[524/600  87%] hellaswag-20258          correct=1 decode=4.1 tok/s item=12.1s elapsed=50.2m eta=7.3m
+[525/600  88%] hellaswag-20625          correct=0 decode=3.5 tok/s item=8.6s elapsed=50.4m eta=7.2m
+[526/600  88%] hellaswag-20776          correct=1 decode=4.8 tok/s item=11.5s elapsed=50.6m eta=7.1m
+[527/600  88%] hellaswag-20785          correct=0 decode=4.2 tok/s item=7.9s elapsed=50.7m eta=7.0m
+[528/600  88%] hellaswag-22200          correct=1 decode=5.0 tok/s item=11.7s elapsed=50.9m eta=6.9m
+[529/600  88%] hellaswag-23148          correct=1 decode=4.9 tok/s item=11.0s elapsed=51.1m eta=6.9m
+[530/600  88%] hellaswag-23649          correct=1 decode=4.6 tok/s item=8.3s elapsed=51.2m eta=6.8m
+[531/600  88%] hellaswag-24312          correct=0 decode=3.2 tok/s item=10.4s elapsed=51.4m eta=6.7m
+[532/600  89%] hellaswag-24731          correct=0 decode=2.8 tok/s item=11.1s elapsed=51.6m eta=6.6m
+[533/600  89%] hellaswag-25204          correct=1 decode=2.9 tok/s item=9.5s elapsed=51.7m eta=6.5m
+[534/600  89%] hellaswag-25370          correct=0 decode=3.3 tok/s item=9.7s elapsed=51.9m eta=6.4m
+[535/600  89%] hellaswag-25622          correct=1 decode=4.8 tok/s item=9.2s elapsed=52.0m eta=6.3m
+[536/600  89%] hellaswag-25910          correct=1 decode=5.0 tok/s item=8.9s elapsed=52.2m eta=6.2m
+[537/600  90%] hellaswag-26118          correct=1 decode=3.1 tok/s item=12.1s elapsed=52.4m eta=6.1m
+[538/600  90%] hellaswag-26179          correct=1 decode=4.7 tok/s item=9.9s elapsed=52.6m eta=6.1m
+[539/600  90%] hellaswag-26203          correct=1 decode=4.9 tok/s item=9.1s elapsed=52.7m eta=6.0m
+[540/600  90%] hellaswag-26254          correct=1 decode=3.0 tok/s item=10.1s elapsed=52.9m eta=5.9m
+[541/600  90%] hellaswag-26255          correct=0 decode=4.9 tok/s item=12.6s elapsed=53.1m eta=5.8m
+[542/600  90%] hellaswag-27248          correct=1 decode=4.6 tok/s item=12.6s elapsed=53.3m eta=5.7m
+[543/600  90%] hellaswag-27402          correct=1 decode=4.9 tok/s item=11.2s elapsed=53.5m eta=5.6m
+[544/600  91%] hellaswag-28699          correct=1 decode=5.0 tok/s item=9.3s elapsed=53.6m eta=5.5m
+[545/600  91%] hellaswag-29210          correct=1 decode=5.0 tok/s item=8.8s elapsed=53.8m eta=5.4m
+[546/600  91%] hellaswag-29231          correct=0 decode=4.5 tok/s item=10.4s elapsed=54.0m eta=5.3m
+[547/600  91%] hellaswag-30001          correct=1 decode=4.8 tok/s item=10.2s elapsed=54.1m eta=5.2m
+[548/600  91%] hellaswag-30089          correct=1 decode=5.0 tok/s item=13.8s elapsed=54.4m eta=5.2m
+[549/600  92%] hellaswag-30232          correct=1 decode=5.0 tok/s item=11.2s elapsed=54.5m eta=5.1m
+[550/600  92%] hellaswag-30504          correct=1 decode=4.8 tok/s item=11.5s elapsed=54.7m eta=5.0m
+[551/600  92%] hellaswag-30748          correct=1 decode=4.7 tok/s item=9.5s elapsed=54.9m eta=4.9m
+[552/600  92%] hellaswag-30989          correct=0 decode=4.9 tok/s item=10.2s elapsed=55.1m eta=4.8m
+[553/600  92%] hellaswag-31078          correct=0 decode=3.0 tok/s item=10.8s elapsed=55.2m eta=4.7m
+[554/600  92%] hellaswag-31108          correct=0 decode=4.9 tok/s item=10.6s elapsed=55.4m eta=4.6m
+[555/600  92%] hellaswag-31410          correct=0 decode=4.9 tok/s item=9.2s elapsed=55.6m eta=4.5m
+[556/600  93%] hellaswag-31450          correct=1 decode=4.8 tok/s item=11.1s elapsed=55.8m eta=4.4m
+[557/600  93%] hellaswag-31553          correct=1 decode=2.6 tok/s item=11.7s elapsed=55.9m eta=4.3m
+[558/600  93%] hellaswag-31828          correct=0 decode=5.0 tok/s item=9.1s elapsed=56.1m eta=4.2m
+[559/600  93%] hellaswag-31969          correct=1 decode=4.8 tok/s item=11.5s elapsed=56.3m eta=4.1m
+[560/600  93%] hellaswag-32143          correct=1 decode=5.0 tok/s item=9.9s elapsed=56.5m eta=4.0m
+[561/600  94%] hellaswag-32162          correct=1 decode=3.4 tok/s item=11.8s elapsed=56.7m eta=3.9m
+[562/600  94%] hellaswag-32492          correct=1 decode=4.9 tok/s item=9.2s elapsed=56.8m eta=3.8m
+[563/600  94%] hellaswag-33076          correct=0 decode=4.9 tok/s item=13.2s elapsed=57.0m eta=3.7m
+[564/600  94%] hellaswag-33256          correct=1 decode=4.9 tok/s item=9.9s elapsed=57.2m eta=3.7m
+[565/600  94%] hellaswag-34446          correct=1 decode=4.9 tok/s item=11.2s elapsed=57.4m eta=3.6m
+[566/600  94%] hellaswag-35360          correct=0 decode=4.9 tok/s item=9.6s elapsed=57.5m eta=3.5m
+[567/600  94%] hellaswag-35833          correct=1 decode=3.1 tok/s item=9.1s elapsed=57.7m eta=3.4m
+[568/600  95%] hellaswag-35853          correct=0 decode=5.0 tok/s item=9.3s elapsed=57.8m eta=3.3m
+[569/600  95%] hellaswag-36440          correct=1 decode=5.0 tok/s item=9.4s elapsed=58.0m eta=3.2m
+[570/600  95%] hellaswag-37283          correct=1 decode=4.8 tok/s item=11.9s elapsed=58.2m eta=3.1m
+[571/600  95%] hellaswag-38439          correct=0 decode=4.3 tok/s item=10.3s elapsed=58.4m eta=3.0m
+[572/600  95%] hellaswag-38521          correct=1 decode=4.4 tok/s item=11.1s elapsed=58.6m eta=2.9m
+[573/600  96%] hellaswag-39039          correct=1 decode=4.7 tok/s item=12.3s elapsed=58.8m eta=2.8m
+[574/600  96%] hellaswag-39149          correct=0 decode=4.9 tok/s item=9.3s elapsed=58.9m eta=2.7m
+[575/600  96%] hellaswag-39404          correct=0 decode=3.8 tok/s item=10.4s elapsed=59.1m eta=2.6m
+[576/600  96%] hellaswag-40347          correct=0 decode=5.0 tok/s item=9.0s elapsed=59.2m eta=2.5m
+[577/600  96%] hellaswag-41100          correct=0 decode=5.0 tok/s item=10.0s elapsed=59.4m eta=2.4m
+[578/600  96%] hellaswag-41124          correct=1 decode=4.9 tok/s item=13.1s elapsed=59.6m eta=2.3m
+[579/600  96%] hellaswag-41580          correct=1 decode=5.0 tok/s item=11.3s elapsed=59.8m eta=2.2m
+[580/600  97%] hellaswag-41827          correct=1 decode=5.0 tok/s item=9.7s elapsed=60.0m eta=2.1m
+[581/600  97%] hellaswag-42336          correct=1 decode=4.0 tok/s item=10.3s elapsed=60.1m eta=2.0m
+[582/600  97%] hellaswag-43044          correct=1 decode=4.0 tok/s item=9.4s elapsed=60.3m eta=1.9m
+[583/600  97%] hellaswag-43085          correct=0 decode=4.5 tok/s item=10.9s elapsed=60.5m eta=1.8m
+[584/600  97%] hellaswag-44254          correct=0 decode=2.4 tok/s item=9.9s elapsed=60.6m eta=1.7m
+[585/600  98%] hellaswag-44351          correct=1 decode=4.5 tok/s item=9.4s elapsed=60.8m eta=1.6m
+[586/600  98%] hellaswag-44408          correct=1 decode=5.0 tok/s item=11.6s elapsed=61.0m eta=1.5m
+[587/600  98%] hellaswag-45909          correct=1 decode=4.9 tok/s item=10.3s elapsed=61.2m eta=1.4m
+[588/600  98%] hellaswag-46050          correct=1 decode=4.9 tok/s item=11.7s elapsed=61.4m eta=1.3m
+[589/600  98%] hellaswag-46405          correct=1 decode=3.1 tok/s item=11.8s elapsed=61.6m eta=1.1m
+[590/600  98%] hellaswag-46647          correct=1 decode=4.8 tok/s item=10.2s elapsed=61.7m eta=1.0m
+[591/600  98%] hellaswag-47277          correct=1 decode=5.0 tok/s item=11.1s elapsed=61.9m eta=0.9m
+[592/600  99%] hellaswag-47830          correct=1 decode=3.7 tok/s item=12.0s elapsed=62.1m eta=0.8m
+[593/600  99%] hellaswag-47836          correct=1 decode=4.9 tok/s item=11.8s elapsed=62.3m eta=0.7m
+[594/600  99%] hellaswag-48885          correct=1 decode=4.8 tok/s item=11.5s elapsed=62.5m eta=0.6m
+[595/600  99%] hellaswag-48898          correct=0 decode=4.9 tok/s item=12.2s elapsed=62.7m eta=0.5m
+[596/600  99%] hellaswag-48932          correct=0 decode=4.8 tok/s item=9.2s elapsed=62.9m eta=0.4m
+[597/600 100%] hellaswag-49050          correct=1 decode=5.0 tok/s item=10.3s elapsed=63.0m eta=0.3m
+[598/600 100%] hellaswag-50050          correct=0 decode=3.9 tok/s item=8.5s elapsed=63.2m eta=0.2m
+[599/600 100%] hellaswag-50515          correct=1 decode=5.0 tok/s item=8.9s elapsed=63.3m eta=0.1m
+[600/600 100%] hellaswag-50634          correct=0 decode=4.8 tok/s item=12.0s elapsed=63.5m eta=0.0m
+results -> results/quant/acc/android-qwen3.5-2b-Q4_K_M-imml-mc.jsonl
+210 items to run (0 already in android-qwen3.5-2b-Q4_K_M-imml-math30.jsonl)
+[1/210   0%] gsm8k-263                correct=1 decode=4.4 tok/s item=74.9s elapsed=1.2m eta=260.9m
+[2/210   1%] gsm8k-265                correct=1 decode=4.4 tok/s item=83.7s elapsed=2.6m eta=275.0m
+[3/210   1%] gsm8k-284                correct=1 decode=4.4 tok/s item=104.7s elapsed=4.4m eta=302.8m
+[4/210   2%] gsm8k-285                correct=1 decode=4.4 tok/s item=50.4s elapsed=5.2m eta=269.3m
+[5/210   2%] gsm8k-286                correct=1 decode=4.4 tok/s item=57.5s elapsed=6.2m eta=253.7m
+[6/210   3%] gsm8k-292                correct=1 decode=4.4 tok/s item=109.9s elapsed=8.0m eta=272.6m
+[7/210   3%] gsm8k-295                correct=1 decode=4.4 tok/s item=88.1s elapsed=9.5m eta=275.1m
+[8/210   4%] gsm8k-297                correct=1 decode=4.4 tok/s item=80.6s elapsed=10.8m eta=273.5m
+[9/210   4%] gsm8k-300                correct=0 decode=4.4 tok/s item=120.2s elapsed=12.8m eta=286.6m
+[10/210   5%] gsm8k-324                correct=0 decode=4.4 tok/s item=120.1s elapsed=14.8m eta=296.7m
+[11/210   5%] gsm8k-331                correct=0 decode=4.4 tok/s item=123.1s elapsed=16.9m eta=305.5m
+[12/210   6%] gsm8k-334                correct=1 decode=4.4 tok/s item=67.5s elapsed=18.0m eta=297.2m
+[13/210   6%] gsm8k-337                correct=1 decode=4.4 tok/s item=59.2s elapsed=19.0m eta=287.9m
+[14/210   7%] gsm8k-339                correct=1 decode=4.4 tok/s item=105.9s elapsed=20.8m eta=290.7m
+[15/210   7%] gsm8k-347                correct=1 decode=4.4 tok/s item=73.2s elapsed=22.0m eta=285.8m
+[16/210   8%] gsm8k-357                correct=0 decode=4.4 tok/s item=90.2s elapsed=23.5m eta=284.8m
+[17/210   8%] gsm8k-358                correct=1 decode=4.4 tok/s item=108.3s elapsed=25.3m eta=287.1m
+[18/210   9%] gsm8k-363                correct=1 decode=4.4 tok/s item=94.9s elapsed=26.9m eta=286.6m
+[19/210   9%] gsm8k-382                correct=1 decode=4.4 tok/s item=89.6s elapsed=28.4m eta=285.1m
+[20/210  10%] gsm8k-383                correct=0 decode=4.4 tok/s item=78.9s elapsed=29.7m eta=282.0m
+[21/210  10%] gsm8k-390                correct=1 decode=4.4 tok/s item=92.8s elapsed=31.2m eta=281.1m
+[22/210  10%] gsm8k-394                correct=1 decode=4.4 tok/s item=76.7s elapsed=32.5m eta=277.8m
+[23/210  11%] gsm8k-399                correct=1 decode=4.4 tok/s item=84.1s elapsed=33.9m eta=275.7m
+[24/210  11%] gsm8k-403                correct=0 decode=4.4 tok/s item=96.9s elapsed=35.5m eta=275.3m
+[25/210  12%] gsm8k-412                correct=1 decode=4.4 tok/s item=68.7s elapsed=36.7m eta=271.3m
+[26/210  12%] gsm8k-420                correct=1 decode=4.4 tok/s item=83.7s elapsed=38.1m eta=269.4m
+[27/210  13%] gsm8k-431                correct=1 decode=4.4 tok/s item=62.9s elapsed=39.1m eta=265.1m
+[28/210  13%] gsm8k-449                correct=1 decode=4.4 tok/s item=103.1s elapsed=40.8m eta=265.4m
+[29/210  14%] gsm8k-455                correct=1 decode=4.4 tok/s item=118.0s elapsed=42.8m eta=267.1m
+[30/210  14%] gsm8k-456                correct=1 decode=4.4 tok/s item=98.0s elapsed=44.4m eta=266.6m
+[31/210  15%] mgsm-en-0                correct=1 decode=4.4 tok/s item=72.2s elapsed=45.6m eta=263.5m
+[32/210  15%] mgsm-en-11               correct=1 decode=4.4 tok/s item=119.8s elapsed=47.6m eta=265.0m
+[33/210  16%] mgsm-en-20               correct=0 decode=4.4 tok/s item=122.5s elapsed=49.7m eta=266.4m
+[34/210  16%] mgsm-en-39               correct=1 decode=4.4 tok/s item=121.5s elapsed=51.7m eta=267.6m
+[35/210  17%] mgsm-en-43               correct=0 decode=4.4 tok/s item=89.8s elapsed=53.2m eta=266.0m
+[36/210  17%] mgsm-en-51               correct=1 decode=4.4 tok/s item=87.3s elapsed=54.6m eta=264.1m
+[37/210  18%] mgsm-en-60               correct=1 decode=4.4 tok/s item=99.0s elapsed=56.3m eta=263.2m
+[38/210  18%] mgsm-en-61               correct=1 decode=4.4 tok/s item=63.2s elapsed=57.4m eta=259.6m
+[39/210  19%] mgsm-en-63               correct=1 decode=4.3 tok/s item=118.8s elapsed=59.3m eta=260.2m
+[40/210  19%] mgsm-en-65               correct=0 decode=4.4 tok/s item=122.1s elapsed=61.4m eta=260.8m
+[41/210  20%] mgsm-en-66               correct=1 decode=4.4 tok/s item=73.6s elapsed=62.6m eta=258.0m
+[42/210  20%] mgsm-en-74               correct=0 decode=4.4 tok/s item=116.3s elapsed=64.5m eta=258.1m
+[43/210  20%] mgsm-en-84               correct=0 decode=4.4 tok/s item=120.7s elapsed=66.5m eta=258.4m
+[44/210  21%] mgsm-en-85               correct=1 decode=4.4 tok/s item=94.1s elapsed=68.1m eta=257.0m
+[45/210  21%] mgsm-en-88               correct=1 decode=4.4 tok/s item=53.6s elapsed=69.0m eta=253.0m
+[46/210  22%] mgsm-en-92               correct=1 decode=4.4 tok/s item=81.7s elapsed=70.4m eta=250.9m
+[47/210  22%] mgsm-en-96               correct=1 decode=4.4 tok/s item=77.3s elapsed=71.7m eta=248.5m
+[48/210  23%] mgsm-en-98               correct=0 decode=4.4 tok/s item=123.3s elapsed=73.7m eta=248.8m
+[49/210  23%] mgsm-en-107              correct=0 decode=4.1 tok/s item=109.0s elapsed=75.5m eta=248.2m
+[50/210  24%] mgsm-en-115              correct=0 decode=4.4 tok/s item=114.7s elapsed=77.4m eta=247.8m
+[51/210  24%] mgsm-en-124              correct=0 decode=4.4 tok/s item=103.7s elapsed=79.2m eta=246.8m
+[52/210  25%] mgsm-en-128              correct=1 decode=4.3 tok/s item=124.8s elapsed=81.3m eta=246.9m
+[53/210  25%] mgsm-en-141              correct=0 decode=4.4 tok/s item=120.9s elapsed=83.3m eta=246.7m
+[54/210  26%] mgsm-en-151              correct=0 decode=4.4 tok/s item=89.1s elapsed=84.8m eta=244.8m
+[55/210  26%] mgsm-en-153              correct=0 decode=4.4 tok/s item=123.2s elapsed=86.8m eta=244.6m
+[56/210  27%] mgsm-en-160              correct=1 decode=4.4 tok/s item=65.5s elapsed=87.9m eta=241.7m
+[57/210  27%] mgsm-en-162              correct=0 decode=4.4 tok/s item=121.3s elapsed=89.9m eta=241.4m
+[58/210  28%] mgsm-en-170              correct=1 decode=4.4 tok/s item=80.5s elapsed=91.3m eta=239.2m
+[59/210  28%] mgsm-en-174              correct=0 decode=4.4 tok/s item=123.8s elapsed=93.3m eta=238.8m
+[60/210  29%] mgsm-en-179              correct=1 decode=4.4 tok/s item=75.3s elapsed=94.6m eta=236.4m
+[61/210  29%] mgsm-zh-0                correct=1 decode=4.4 tok/s item=61.1s elapsed=95.6m eta=233.5m
+[62/210  30%] mgsm-zh-11               correct=0 decode=4.4 tok/s item=121.4s elapsed=97.6m eta=233.0m
+[63/210  30%] mgsm-zh-20               correct=0 decode=4.4 tok/s item=122.7s elapsed=99.7m eta=232.5m
+[64/210  30%] mgsm-zh-39               correct=0 decode=4.4 tok/s item=121.1s elapsed=101.7m eta=232.0m
+[65/210  31%] mgsm-zh-43               correct=0 decode=4.3 tok/s item=123.4s elapsed=103.7m eta=231.4m
+[66/210  31%] mgsm-zh-51               correct=0 decode=4.4 tok/s item=68.8s elapsed=104.9m eta=228.8m
+[67/210  32%] mgsm-zh-60               correct=0 decode=4.4 tok/s item=121.3s elapsed=106.9m eta=228.2m
+[68/210  32%] mgsm-zh-61               correct=1 decode=4.4 tok/s item=70.3s elapsed=108.1m eta=225.7m
+[69/210  33%] mgsm-zh-63               correct=0 decode=4.4 tok/s item=80.7s elapsed=109.4m eta=223.6m
+[70/210  33%] mgsm-zh-65               correct=1 decode=4.4 tok/s item=55.7s elapsed=110.4m eta=220.7m
+[71/210  34%] mgsm-zh-66               correct=0 decode=4.4 tok/s item=61.0s elapsed=111.4m eta=218.0m
+[72/210  34%] mgsm-zh-74               correct=0 decode=4.4 tok/s item=124.5s elapsed=113.4m eta=217.4m
+[73/210  35%] mgsm-zh-84               correct=1 decode=4.4 tok/s item=78.7s elapsed=114.8m eta=215.4m
+[74/210  35%] mgsm-zh-85               correct=1 decode=4.4 tok/s item=105.7s elapsed=116.5m eta=214.1m
+[75/210  36%] mgsm-zh-88               correct=1 decode=4.4 tok/s item=85.2s elapsed=117.9m eta=212.3m
+[76/210  36%] mgsm-zh-92               correct=0 decode=4.4 tok/s item=121.3s elapsed=120.0m eta=211.5m
+[77/210  37%] mgsm-zh-96               correct=1 decode=4.4 tok/s item=44.0s elapsed=120.7m eta=208.5m
+[78/210  37%] mgsm-zh-98               correct=0 decode=4.4 tok/s item=122.9s elapsed=122.7m eta=207.7m
+[79/210  38%] mgsm-zh-107              correct=1 decode=4.4 tok/s item=112.3s elapsed=124.6m eta=206.6m
+[80/210  38%] mgsm-zh-115              correct=1 decode=4.4 tok/s item=123.3s elapsed=126.7m eta=205.8m
+[81/210  39%] mgsm-zh-124              correct=0 decode=4.4 tok/s item=122.0s elapsed=128.7m eta=205.0m
+[82/210  39%] mgsm-zh-128              correct=0 decode=4.4 tok/s item=122.7s elapsed=130.7m eta=204.1m
+[83/210  40%] mgsm-zh-141              correct=1 decode=4.4 tok/s item=113.0s elapsed=132.6m eta=202.9m
+[84/210  40%] mgsm-zh-151              correct=0 decode=4.4 tok/s item=122.8s elapsed=134.7m eta=202.0m
+[85/210  40%] mgsm-zh-153              correct=0 decode=4.3 tok/s item=125.7s elapsed=136.8m eta=201.1m
+[86/210  41%] mgsm-zh-160              correct=1 decode=4.4 tok/s item=82.2s elapsed=138.1m eta=199.2m
+[87/210  41%] mgsm-zh-162              correct=0 decode=4.4 tok/s item=121.2s elapsed=140.2m eta=198.2m
+[88/210  42%] mgsm-zh-170              correct=1 decode=4.3 tok/s item=77.0s elapsed=141.4m eta=196.1m
+[89/210  42%] mgsm-zh-174              correct=0 decode=4.4 tok/s item=123.6s elapsed=143.5m eta=195.1m
+[90/210  43%] mgsm-zh-179              correct=1 decode=4.4 tok/s item=51.5s elapsed=144.4m eta=192.5m
+[91/210  43%] mgsm-ja-0                correct=1 decode=4.3 tok/s item=45.4s elapsed=145.1m eta=189.8m
+[92/210  44%] mgsm-ja-11               correct=0 decode=4.4 tok/s item=122.9s elapsed=147.2m eta=188.8m
+[93/210  44%] mgsm-ja-20               correct=0 decode=4.4 tok/s item=120.3s elapsed=149.2m eta=187.7m
+[94/210  45%] mgsm-ja-39               correct=0 decode=4.4 tok/s item=122.1s elapsed=151.2m eta=186.6m
+[95/210  45%] mgsm-ja-43               correct=0 decode=4.4 tok/s item=122.8s elapsed=153.3m eta=185.5m
+[96/210  46%] mgsm-ja-51               correct=0 decode=4.4 tok/s item=59.4s elapsed=154.2m eta=183.2m
+[97/210  46%] mgsm-ja-60               correct=0 decode=4.4 tok/s item=55.2s elapsed=155.2m eta=180.8m
+[98/210  47%] mgsm-ja-61               correct=1 decode=4.4 tok/s item=66.5s elapsed=156.3m eta=178.6m
+[99/210  47%] mgsm-ja-63               correct=0 decode=4.4 tok/s item=89.1s elapsed=157.8m eta=176.9m
+[100/210  48%] mgsm-ja-65               correct=0 decode=4.4 tok/s item=56.6s elapsed=158.7m eta=174.6m
+[101/210  48%] mgsm-ja-66               correct=0 decode=4.4 tok/s item=63.7s elapsed=159.8m eta=172.4m
+[102/210  49%] mgsm-ja-74               correct=0 decode=4.4 tok/s item=105.3s elapsed=161.5m eta=171.0m
+[103/210  49%] mgsm-ja-84               correct=1 decode=4.4 tok/s item=91.7s elapsed=163.0m eta=169.4m
+[104/210  50%] mgsm-ja-85               correct=0 decode=4.4 tok/s item=123.0s elapsed=165.1m eta=168.3m
+[105/210  50%] mgsm-ja-88               correct=1 decode=4.4 tok/s item=70.2s elapsed=166.3m eta=166.3m
+[106/210  50%] mgsm-ja-92               correct=1 decode=4.4 tok/s item=122.2s elapsed=168.3m eta=165.1m
+[107/210  51%] mgsm-ja-96               correct=1 decode=4.4 tok/s item=50.1s elapsed=169.1m eta=162.8m
+[108/210  51%] mgsm-ja-98               correct=0 decode=4.4 tok/s item=123.8s elapsed=171.2m eta=161.7m
+[109/210  52%] mgsm-ja-107              correct=1 decode=4.4 tok/s item=115.6s elapsed=173.1m eta=160.4m
+[110/210  52%] mgsm-ja-115              correct=1 decode=4.4 tok/s item=123.1s elapsed=175.2m eta=159.3m
+[111/210  53%] mgsm-ja-124              correct=0 decode=4.3 tok/s item=108.9s elapsed=177.0m eta=157.9m
+[112/210  53%] mgsm-ja-128              correct=1 decode=4.4 tok/s item=121.6s elapsed=179.0m eta=156.6m
+[113/210  54%] mgsm-ja-141              correct=0 decode=4.4 tok/s item=121.1s elapsed=181.0m eta=155.4m
+[114/210  54%] mgsm-ja-151              correct=0 decode=4.4 tok/s item=123.4s elapsed=183.1m eta=154.2m
+[115/210  55%] mgsm-ja-153              correct=0 decode=4.4 tok/s item=125.6s elapsed=185.2m eta=153.0m
+[116/210  55%] mgsm-ja-160              correct=0 decode=4.4 tok/s item=121.8s elapsed=187.2m eta=151.7m
+[117/210  56%] mgsm-ja-162              correct=0 decode=4.4 tok/s item=121.6s elapsed=189.3m eta=150.4m
+[118/210  56%] mgsm-ja-170              correct=1 decode=4.4 tok/s item=84.8s elapsed=190.7m eta=148.7m
+[119/210  57%] mgsm-ja-174              correct=0 decode=4.4 tok/s item=124.2s elapsed=192.7m eta=147.4m
+[120/210  57%] mgsm-ja-179              correct=1 decode=4.4 tok/s item=43.2s elapsed=193.5m eta=145.1m
+[121/210  58%] mgsm-th-0                correct=1 decode=4.4 tok/s item=56.7s elapsed=194.4m eta=143.0m
+[122/210  58%] mgsm-th-11               correct=1 decode=4.4 tok/s item=95.6s elapsed=196.0m eta=141.4m
+[123/210  59%] mgsm-th-20               correct=0 decode=4.4 tok/s item=122.2s elapsed=198.0m eta=140.1m
+[124/210  59%] mgsm-th-39               correct=0 decode=4.4 tok/s item=122.1s elapsed=200.1m eta=138.8m
+[125/210  60%] mgsm-th-43               correct=0 decode=4.3 tok/s item=113.4s elapsed=202.0m eta=137.3m
+[126/210  60%] mgsm-th-51               correct=1 decode=4.4 tok/s item=92.8s elapsed=203.5m eta=135.7m
+[127/210  60%] mgsm-th-60               correct=1 decode=4.4 tok/s item=99.9s elapsed=205.2m eta=134.1m
+[128/210  61%] mgsm-th-61               correct=1 decode=4.4 tok/s item=55.6s elapsed=206.1m eta=132.0m
+[129/210  61%] mgsm-th-63               correct=0 decode=4.4 tok/s item=121.6s elapsed=208.1m eta=130.7m
+[130/210  62%] mgsm-th-65               correct=0 decode=4.4 tok/s item=69.8s elapsed=209.3m eta=128.8m
+[131/210  62%] mgsm-th-66               correct=0 decode=4.4 tok/s item=95.4s elapsed=210.9m eta=127.2m
+[132/210  63%] mgsm-th-74               correct=0 decode=4.4 tok/s item=124.8s elapsed=213.0m eta=125.8m
+[133/210  63%] mgsm-th-84               correct=1 decode=4.4 tok/s item=65.1s elapsed=214.0m eta=123.9m
+[134/210  64%] mgsm-th-85               correct=0 decode=4.3 tok/s item=93.3s elapsed=215.6m eta=122.3m
+[135/210  64%] mgsm-th-88               correct=0 decode=4.4 tok/s item=76.6s elapsed=216.9m eta=120.5m
+[136/210  65%] mgsm-th-92               correct=1 decode=4.4 tok/s item=81.4s elapsed=218.2m eta=118.7m
+[137/210  65%] mgsm-th-96               correct=1 decode=4.4 tok/s item=44.4s elapsed=219.0m eta=116.7m
+[138/210  66%] mgsm-th-98               correct=1 decode=4.4 tok/s item=75.7s elapsed=220.2m eta=114.9m
+[139/210  66%] mgsm-th-107              correct=0 decode=4.3 tok/s item=126.6s elapsed=222.3m eta=113.6m
+[140/210  67%] mgsm-th-115              correct=1 decode=4.4 tok/s item=124.1s elapsed=224.4m eta=112.2m
+[141/210  67%] mgsm-th-124              correct=0 decode=4.4 tok/s item=95.8s elapsed=226.0m eta=110.6m
+[142/210  68%] mgsm-th-128              correct=0 decode=4.4 tok/s item=98.9s elapsed=227.7m eta=109.0m
+[143/210  68%] mgsm-th-141              correct=0 decode=4.4 tok/s item=65.8s elapsed=228.8m eta=107.2m
+[144/210  69%] mgsm-th-151              correct=0 decode=4.3 tok/s item=105.7s elapsed=230.5m eta=105.7m
+[145/210  69%] mgsm-th-153              correct=0 decode=4.4 tok/s item=126.5s elapsed=232.6m eta=104.3m
+[146/210  70%] mgsm-th-160              correct=1 decode=4.4 tok/s item=45.7s elapsed=233.4m eta=102.3m
+[147/210  70%] mgsm-th-162              correct=0 decode=4.4 tok/s item=120.8s elapsed=235.4m eta=100.9m
+[148/210  70%] mgsm-th-170              correct=1 decode=4.4 tok/s item=121.8s elapsed=237.4m eta=99.5m
+Traceback (most recent call last):
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 1430, in getresponse
+    response.begin()
+  File "/usr/local/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 300, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/requests/adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/util/retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/util/util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/urllib3/connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 1430, in getresponse
+    response.begin()
+  File "/usr/local/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 300, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+urllib3.exceptions.ProtocolError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/sohaib/Desktop/APU/Semester 2/RMCE/final assignment/fyp-bench/bench/runner.py", line 194, in <module>
+    main()
+  File "/Users/sohaib/Desktop/APU/Semester 2/RMCE/final assignment/fyp-bench/bench/runner.py", line 137, in main
+    data, t0, t1 = query(args.base_url, item, gen_cfg, template_kwargs, args.timeout)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/Desktop/APU/Semester 2/RMCE/final assignment/fyp-bench/bench/runner.py", line 77, in query
+    resp = requests.post(f"{base_url}/v1/chat/completions", json=body, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/requests/api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/myenv/lib/python3.12/site-packages/requests/adapters.py", line 659, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+adb: no devices/emulators found
+[07:19:14] 4. cross-platform, Q2_K-imml
+210 items to run (0 already in android-qwen3.5-2b-Q2_K-imml-math30.jsonl)
+[1/210   0%] gsm8k-263                correct=0 decode=5.0 tok/s item=110.7s elapsed=1.8m eta=385.7m
+[2/210   1%] gsm8k-265                correct=0 decode=5.0 tok/s item=114.5s elapsed=3.8m eta=390.4m
+[3/210   1%] gsm8k-284                correct=0 decode=4.9 tok/s item=117.4s elapsed=5.7m eta=394.0m
+[4/210   2%] gsm8k-285                correct=1 decode=5.1 tok/s item=107.0s elapsed=7.5m eta=385.9m
+[5/210   2%] gsm8k-286                correct=1 decode=5.1 tok/s item=107.9s elapsed=9.3m eta=381.0m
+[6/210   3%] gsm8k-292                correct=0 decode=5.1 tok/s item=60.6s elapsed=10.3m eta=350.3m
+[7/210   3%] gsm8k-295                correct=0 decode=5.1 tok/s item=112.6s elapsed=12.2m eta=353.2m
+[8/210   4%] gsm8k-297                correct=0 decode=5.0 tok/s item=113.1s elapsed=14.1m eta=355.1m
+[9/210   4%] gsm8k-300                correct=1 decode=5.1 tok/s item=110.2s elapsed=15.9m eta=355.1m

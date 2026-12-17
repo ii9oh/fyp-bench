@@ -1,0 +1,10 @@
+103 items to run (107 already in mac-qwen3.5-4b-Q8_0-cpu-math30.jsonl)
+[1/103   1%] mgsm-ja-98               correct=1 decode=0.1 tok/s item=2942.8s elapsed=49.0m eta=5002.9m
+[2/103   2%] mgsm-ja-107              correct=0 decode=0.1 tok/s item=3549.1s elapsed=108.2m eta=5464.1m
+[3/103   3%] mgsm-ja-115              correct=1 decode=0.1 tok/s item=2936.3s elapsed=157.1m eta=5237.9m
+[4/103   4%] mgsm-ja-124              correct=0 decode=0.1 tok/s item=3589.1s elapsed=217.0m eta=5369.7m
+[5/103   5%] mgsm-ja-128              correct=1 decode=0.1 tok/s item=2437.0s elapsed=257.6m eta=5048.4m
+[6/103   6%] mgsm-ja-141              correct=0 decode=0.1 tok/s item=3579.0s elapsed=317.2m eta=5128.4m
+[7/103   7%] mgsm-ja-151              correct=1 decode=0.1 tok/s item=2166.2s elapsed=353.3m eta=4845.6m
+[8/103   8%] mgsm-ja-153              correct=0 decode=0.1 tok/s item=3565.4s elapsed=412.7m eta=4901.4m
+[9/103   9%] mgsm-ja-160              correct=1 decode=0.1 tok/s item=1671.8s elapsed=440.6m eta=4602.0m

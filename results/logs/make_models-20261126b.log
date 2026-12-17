@@ -1,0 +1,41 @@
+== download google/gemma-4-E2B-it @ 4adf15748de9e1a0097b6274cee9c15836c41c37
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 756.17it/s]
+== convert to F16
+== quantize Q4_K_M
+bdf11791220f39d71edc032903b726af956ccdf066363f6389fbfd1fa83469a3  models/gguf/gemma-4-E2B-it-Q4_K_M.gguf
+== done (google/gemma-4-E2B-it @ 4adf15748de9e1a0097b6274cee9c15836c41c37)
+== download Qwen/Qwen3.5-4B @ 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Still waiting to acquire lock on models/hf/Qwen3.5-4B/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Downloading 'model.safetensors-00001-of-00002.safetensors' to 'models/hf/Qwen3.5-4B/.cache/huggingface/download/Vg0r-HGs-XeIqGoWWB0Tf2UDIis=.26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61.incomplete'
+Downloading 'chat_template.jinja' to 'models/hf/Qwen3.5-4B/.cache/huggingface/download/yIUQ6Jg7XpBWXEkozaEkS2ih05g=.a585dec894e63da457d9440ec6aa7caa16d20860.incomplete'
+Downloading 'LICENSE' to 'models/hf/Qwen3.5-4B/.cache/huggingface/download/DhCjcNQuMpl4FL346qr3tvNUCgY=.f938136e3adacfd92be087f6e113b5d6d97f678f.incomplete'
+Downloading 'merges.txt' to 'models/hf/Qwen3.5-4B/.cache/huggingface/download/PtHk0z_I45atnj23IIRhTExwT3w=.a494e019ca1502219fd0128658b979e5f05ae8e8.incomplete'
+Downloading 'model.safetensors-00002-of-00002.safetensors' to 'models/hf/Qwen3.5-4B/.cache/huggingface/download/0-N_5WjT3Pzx0lL2Zs2tlbIg3Ok=.cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188.incomplete'
+Downloading '.gitattributes' to 'models/hf/Qwen3.5-4B/.cache/huggingface/download/wPaCkH-WbT7GsmxMKKrNZTV4nSM=.52373fe24473b1aa44333d318f578ae6bf04b49b.incomplete'
+Download complete. Moving file to models/hf/Qwen3.5-4B/chat_template.jinja
+Download complete. Moving file to models/hf/Qwen3.5-4B/LICENSE
+Downloading 'README.md' to 'models/hf/Qwen3.5-4B/.cache/huggingface/download/Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.7950a3aadf378cd13758097bc52f0ed849a59007.incomplete'
+Downloading 'config.json' to 'models/hf/Qwen3.5-4B/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.557d961b205319c6a7da5f757f565b69b3967b7d.incomplete'
+Download complete. Moving file to models/hf/Qwen3.5-4B/README.md
+Download complete. Moving file to models/hf/Qwen3.5-4B/config.json
+Download complete. Moving file to models/hf/Qwen3.5-4B/merges.txt
+Download complete. Moving file to models/hf/Qwen3.5-4B/.gitattributes
+Downloading 'tokenizer.json' to 'models/hf/Qwen3.5-4B/.cache/huggingface/download/HgM_lKo9sdSCfRtVg7MMFS7EKqo=.5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42.incomplete'
+Downloading 'model.safetensors.index.json' to 'models/hf/Qwen3.5-4B/.cache/huggingface/download/yVzAsSxRSINSz-tQbpx-TLpfkLU=.fddda6039f7c1d17260c9e923b8a72fd025d9a86.incomplete'
+Downloading 'preprocessor_config.json' to 'models/hf/Qwen3.5-4B/.cache/huggingface/download/PYH5dHjks7Ei0Yd3X0Z8xIwsCNQ=.2ea84a437d448ff71b08df68fdd949d5cc4ebb64.incomplete'
+Downloading 'video_preprocessor_config.json' to 'models/hf/Qwen3.5-4B/.cache/huggingface/download/7uK9jxGLvsg8Gxgsd_3Bi0MthgM=.3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe.incomplete'
+Download complete. Moving file to models/hf/Qwen3.5-4B/model.safetensors.index.json
+Download complete. Moving file to models/hf/Qwen3.5-4B/preprocessor_config.json
+Fetching 14 files:  57%|█████▋    | 8/14 [00:01<00:01,  5.59it/s]Download complete. Moving file to models/hf/Qwen3.5-4B/video_preprocessor_config.json
+Downloading 'tokenizer_config.json' to 'models/hf/Qwen3.5-4B/.cache/huggingface/download/vzaExXFZNBay89bvlQv-ZcI6BTg=.eda48d3e75a8e59a8479ee4ec8b37f76e711d9c1.incomplete'
+Downloading 'vocab.json' to 'models/hf/Qwen3.5-4B/.cache/huggingface/download/j3m-Hy6QvBddw8RXA1uSWl1AJ0c=.0aa0ce0658d60ac4a5d609f4eadb0e8e43514176.incomplete'
+Download complete. Moving file to models/hf/Qwen3.5-4B/tokenizer_config.json
+Download complete. Moving file to models/hf/Qwen3.5-4B/vocab.json
+Fetching 14 files:  79%|███████▊  | 11/14 [00:20<00:05,  1.82s/it]Download complete. Moving file to models/hf/Qwen3.5-4B/tokenizer.json
+Fetching 14 files:  86%|████████▌ | 12/14 [00:33<00:05,  2.83s/it]Download complete. Moving file to models/hf/Qwen3.5-4B/model.safetensors-00002-of-00002.safetensors
+Fetching 14 files:  93%|█████████▎| 13/14 [07:45<00:35, 35.79s/it]Download complete. Moving file to models/hf/Qwen3.5-4B/model.safetensors-00001-of-00002.safetensors
+Fetching 14 files: 100%|██████████| 14/14 [09:13<00:00, 39.53s/it]Fetching 14 files: 100%|██████████| 14/14 [09:13<00:00, 39.53s/it]
+== convert to F16
+== quantize Q4_K_M
+9ab03d05c8a23837fd47ed3c351745751c8babe6e81dc4f148242f447c103daf  models/gguf/Qwen3.5-4B-Q4_K_M.gguf
+== done (Qwen/Qwen3.5-4B @ 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a)

@@ -1,0 +1,28 @@
+IQ4_NL	IQ4_NL	-	
+Q2_K	Q2_K	-	
+Q4_K_M-imen	Q4_K_M	models/recipes/imatrix-en.gguf	
+Q4_0-imen	Q4_0	models/recipes/imatrix-en.gguf	
+IQ4_NL-imen	IQ4_NL	models/recipes/imatrix-en.gguf	
+Q3_K_M-imen	Q3_K_M	models/recipes/imatrix-en.gguf	
+Q2_K-imen	Q2_K	models/recipes/imatrix-en.gguf	
+Q4_K_M-imml	Q4_K_M	models/recipes/imatrix-ml.gguf	
+Q4_0-imml	Q4_0	models/recipes/imatrix-ml.gguf	
+IQ4_NL-imml	IQ4_NL	models/recipes/imatrix-ml.gguf	
+Q3_K_M-imml	Q3_K_M	models/recipes/imatrix-ml.gguf	
+Q2_K-imml	Q2_K	models/recipes/imatrix-ml.gguf	
+s-q8-embd	Q4_0	-	--token-embedding-type q8_0
+s-q8-down	Q4_0	-	--tensor-type ffn_down=q8_0
+s-q8-gate	Q4_0	-	--tensor-type ffn_gate=q8_0
+s-q8-up	Q4_0	-	--tensor-type ffn_up=q8_0
+s-q8-dnqkv	Q4_0	-	--tensor-type attn_qkv=q8_0
+s-q8-dngate	Q4_0	-	--tensor-type attn_gate=q8_0
+s-q8-dnout	Q4_0	-	--tensor-type ssm_out=q8_0
+s-q8-attn	Q4_0	-	--tensor-type attn_(q|k|v|output)\.=q8_0
+s-q8-edges	Q4_0	-	--tensor-type blk\.(0|1|22|23)\.=q8_0
+m-q40-hot	Q4_0	models/recipes/imatrix-ml.gguf	--tensor-type ssm_out=q8_0 --tensor-type attn_(q|k|v|output)\.=q8_0
+m-q40-hot-e40	Q4_0	models/recipes/imatrix-ml.gguf	--tensor-type ssm_out=q8_0 --tensor-type attn_(q|k|v|output)\.=q8_0 --token-embedding-type q4_0
+m-q40-hot-edge-e40	Q4_0	models/recipes/imatrix-ml.gguf	--tensor-type ssm_out=q8_0 --tensor-type attn_(q|k|v|output)\.=q8_0 --tensor-type blk\.(0|1|22|23)\.=q8_0 --token-embedding-type q4_0
+m-q4km-e4k	Q4_K_M	models/recipes/imatrix-ml.gguf	--token-embedding-type q4_k
+m-iq4-hot-eiq4	IQ4_NL	models/recipes/imatrix-ml.gguf	--tensor-type ssm_out=q8_0 --tensor-type attn_(q|k|v|output)\.=q8_0 --token-embedding-type iq4_nl
+Q4_K_M-imkn	Q4_K_M	models/recipes/imatrix-know.gguf	
+Q2_K-imkn	Q2_K	models/recipes/imatrix-know.gguf	

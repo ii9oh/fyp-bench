@@ -1,0 +1,160 @@
+{
+  "plan_id": "ios-ladder-qwen2b-phi-2026-12-04",
+  "platform_engine_args": {
+    "android": [
+      "-c",
+      "4096",
+      "-t",
+      "8",
+      "--jinja",
+      "--cache-ram",
+      "0"
+    ],
+    "ios": [
+      "-c",
+      "4096",
+      "-ngl",
+      "99",
+      "--jinja",
+      "--cache-ram",
+      "0"
+    ]
+  },
+  "min_cooldown_s": 120,
+  "idle_baseline_s": 30,
+  "cooldown_between_items_s": 0,
+  "receiver_url": "http://192.168.8.112:8765/upload",
+  "receiver_token": "WRW30Hp1fb18WG-XQksLdw",
+  "jobs": [
+    {
+      "job_id": "qwen3.5-2b__Q8_0",
+      "model": "qwen3.5-2b",
+      "method": "gguf",
+      "variant": "Q8_0",
+      "bits": 8,
+      "file": "Qwen3.5-2B-Q8_0.gguf",
+      "sha256": "8ed341e28323999463669ebc49982803dddcef0945c18b063db237885a7d1a42",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "qwen3.5-2b__Q4_K_M",
+      "model": "qwen3.5-2b",
+      "method": "gguf",
+      "variant": "Q4_K_M",
+      "bits": 4,
+      "file": "Qwen3.5-2B-Q4_K_M.gguf",
+      "sha256": "33f15bd8a3888fa1ef88ad0d58bde92af5e0e128c80dabc3b2488d679dc61499",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "qwen3.5-2b__gguf-imatrix__Q4_K_M-imml",
+      "model": "qwen3.5-2b",
+      "method": "gguf-imatrix",
+      "variant": "Q4_K_M-imml",
+      "bits": 4,
+      "file": "Qwen3.5-2B-Q4_K_M-imml.gguf",
+      "sha256": "0f8c01e36b0a379fde74720e0cbfeb2acaa1e0c7d7b6019d3cceca2bf9cb3e7f",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "qwen3.5-2b__gguf-imatrix__Q3_K_M-imml",
+      "model": "qwen3.5-2b",
+      "method": "gguf-imatrix",
+      "variant": "Q3_K_M-imml",
+      "bits": 3,
+      "file": "Qwen3.5-2B-Q3_K_M-imml.gguf",
+      "sha256": "7ca9d3b18f3ca735da1dc62d52753db38e0e20df1c9e7df147e755fb10244794",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "qwen3.5-2b__gguf-imatrix__Q2_K-imml",
+      "model": "qwen3.5-2b",
+      "method": "gguf-imatrix",
+      "variant": "Q2_K-imml",
+      "bits": 2,
+      "file": "Qwen3.5-2B-Q2_K-imml.gguf",
+      "sha256": "d347589641e7d81381bb335af60666bea9688c2c03d94306a623ce88f0aa171f",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "phi-4-mini-instruct__Q8_0",
+      "model": "phi-4-mini-instruct",
+      "method": "gguf",
+      "variant": "Q8_0",
+      "bits": 8,
+      "file": "Phi-4-mini-instruct-Q8_0.gguf",
+      "sha256": "85f3992305494d7d61267924a357f6d0f9e68035a38aa589cff386c09ee52bc9",
+      "requests": "smoke30.jsonl",
+      "chat_template_kwargs": {},
+      "notes": ""
+    },
+    {
+      "job_id": "phi-4-mini-instruct__Q4_K_M",
+      "model": "phi-4-mini-instruct",
+      "method": "gguf",
+      "variant": "Q4_K_M",
+      "bits": 4,
+      "file": "Phi-4-mini-instruct-Q4_K_M.gguf",
+      "sha256": "108a89b553455167bd0bcb502163e03710b918968585f1aeb2bce51b0f2b3379",
+      "requests": "smoke30.jsonl",
+      "chat_template_kwargs": {},
+      "notes": ""
+    },
+    {
+      "job_id": "phi-4-mini-instruct__gguf-imatrix__Q4_K_M-imml",
+      "model": "phi-4-mini-instruct",
+      "method": "gguf-imatrix",
+      "variant": "Q4_K_M-imml",
+      "bits": 4,
+      "file": "Phi-4-mini-instruct-Q4_K_M-imml.gguf",
+      "sha256": "c71a8778063a1f574ca9d46a7c72fd0168d53925912dec9bc4f3f46ecc5766c7",
+      "requests": "smoke30.jsonl",
+      "chat_template_kwargs": {},
+      "notes": ""
+    },
+    {
+      "job_id": "phi-4-mini-instruct__gguf-imatrix__Q3_K_M-imml",
+      "model": "phi-4-mini-instruct",
+      "method": "gguf-imatrix",
+      "variant": "Q3_K_M-imml",
+      "bits": 3,
+      "file": "Phi-4-mini-instruct-Q3_K_M-imml.gguf",
+      "sha256": "9eb560d52ddf07a7833a898cb06c06f243f2196ac4de0b478d21a00e5dfae460",
+      "requests": "smoke30.jsonl",
+      "chat_template_kwargs": {},
+      "notes": ""
+    },
+    {
+      "job_id": "phi-4-mini-instruct__gguf-imatrix__Q2_K-imml",
+      "model": "phi-4-mini-instruct",
+      "method": "gguf-imatrix",
+      "variant": "Q2_K-imml",
+      "bits": 2,
+      "file": "Phi-4-mini-instruct-Q2_K-imml.gguf",
+      "sha256": "c7b122ee01e7fed2d93ca66946c348327ea434ad76af4b296da8cce0dfe0f288",
+      "requests": "smoke30.jsonl",
+      "chat_template_kwargs": {},
+      "notes": ""
+    }
+  ]
+}

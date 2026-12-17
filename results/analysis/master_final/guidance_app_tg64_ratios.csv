@@ -1,0 +1,10 @@
+run_id,model,version,power_mode,app_decode_agg_tps,llama_bench_tg64_tps,app_over_tg64,app_source,tg64_source
+20261128-074738-android-qwen3.5-2b-Q4_K_M-imml,qwen3.5-2b,Q4_K_M-imml,test,4.653,4.9,0.9495,results/raw/20261128-074738-android-qwen3.5-2b-Q4_K_M-imml.jsonl,results/speed/20261205-152925-b.md
+20261130-124756-android-qwen3.5-4b-Q4_K_M,qwen3.5-4b,Q4_K_M,test,2.159,2.33,0.9264,results/raw/20261130-124756-android-qwen3.5-4b-Q4_K_M.jsonl,results/speed/20261206-142305-b.md
+20261201-111732-android-gemma-4-e2b-it-Q4_K_M,gemma-4-e2b-it,Q4_K_M,test,3.471,4.05,0.857,results/raw/20261201-111732-android-gemma-4-e2b-it-Q4_K_M.jsonl,results/speed/20261206-141210-b.md
+20261201-204448-android-phi-4-mini-instruct-Q4_K_M,phi-4-mini-instruct,Q4_K_M,test,2.275,2.92,0.7792,results/raw/20261201-204448-android-phi-4-mini-instruct-Q4_K_M.jsonl,results/speed/20261205-153642-b.md
+20261202-120320-android-qwen3.5-2b-Q4_K_M-imml,qwen3.5-2b,Q4_K_M-imml,unplugged,4.386,4.9,0.8952,results/raw/20261202-120320-android-qwen3.5-2b-Q4_K_M-imml.jsonl,results/speed/20261205-152925-b.md
+20261205-131444-android-phi-4-mini-instruct-Q4_K_M-imml,phi-4-mini-instruct,Q4_K_M-imml,unplugged,2.116,2.97,0.7123,results/raw/20261205-131444-android-phi-4-mini-instruct-Q4_K_M-imml.jsonl,results/speed/20261205-153642-b.md
+20261205-193403-android-llama-3.2-1b-instruct-Q4_K_M-imml,llama-3.2-1b-instruct,Q4_K_M-imml,unplugged,7.448,9.02,0.8257,results/raw/20261205-193403-android-llama-3.2-1b-instruct-Q4_K_M-imml.jsonl,results/speed/20261205-222015-b.md
+20261206-120435-android-gemma-4-e2b-it-Q4_K_M-imml,gemma-4-e2b-it,Q4_K_M-imml,unplugged,3.412,4.03,0.8466,results/raw/20261206-120435-android-gemma-4-e2b-it-Q4_K_M-imml.jsonl,results/speed/20261206-141210-b.md
+20261206-130424-android-qwen3.5-4b-Q4_K_M-imml,qwen3.5-4b,Q4_K_M-imml,unplugged,2.026,2.23,0.9086,results/raw/20261206-130424-android-qwen3.5-4b-Q4_K_M-imml.jsonl,results/speed/20261206-142305-b.md

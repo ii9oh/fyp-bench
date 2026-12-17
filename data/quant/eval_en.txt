@@ -1,0 +1,47 @@
+Question: During her first year playing soccer, Tara's dad attended 90% of the games she played.  In her second year playing soccer, Tara's dad attended 4 fewer games than he did in the previous year.  If Tara played 20 games each year, how many games did Tara's dad attend in her second year playing soccer?
+Answer: In her first year, Tara's dad attended 20*0.9 = 18 games.
+Then, in her second year, Tara's dad attended 18 - 4 = 14 games.
+The answer is 14.
+
+Question: Mary wants to bake 10 apple pies for a charity event. Each pie needs 8 apples and she already harvested 50 apples from the trees in her garden. How many more apples does she need to buy to make all 10 pies?
+Answer: She needs 10*8=80 apples to make the pies
+So she has to buy 80-50=30 more apples
+The answer is 30.
+
+Question: Ivory and Brayan are doing school projects with a tight deadline and have to stay up late to complete everything. They prepare coffee to help them stay focused. If Brayan drinks twice as much coffee as Ivory, and Brayan drinks 4 cups of coffee in an hour, calculate the total number of cups of coffee they drink together in 5 hours.
+Answer: If Brayan drinks 4 cups of coffee in an hour, twice what Ivory drinks, then Ivory drinks 4/2 = 2 cups of coffee in an hour.
+Together, they drink 4+2 = 6 cups of coffee in an hour.
+After 5 hours, they will drink 5*6 = 30 cups of coffee together.
+The answer is 30.
+
+Question: Carla is dividing up chores for her two kids, Anna and Billy. She wants each of them to spend the same number of minutes working. Sweeping takes 3 minutes per room, washing the dishes takes 2 minutes per dish, and doing laundry takes 9 minutes per load. If Anna does the sweeping for 10 rooms and Billy does two loads of laundry, how many dishes should Billy wash so they spend the same amount of time doing chores?
+Answer: First find the total time Billy spends on laundry: 2 loads * 9 minutes/load = 18 minutes
+Then find the total time Anna spends sweeping: 3 minutes/room * 10 rooms = 30 minutes
+Then find how much longer Anna has already worked than Billy: 30 minutes - 18 minutes = 12 minutes
+Then divide the difference in work time by the time to wash one dish to find the number of dishes Billy has to wash to work the same amount of time as Anna: 12 minutes / 2 minutes/dish = 6 dishes
+The answer is 6.
+
+Question: In a classroom, there are blue chairs, green chairs, and white chairs. There are 10 blue chairs. The green chairs are 3 times as many as the blue chairs, and there are 13 fewer white chairs than the green and blue chairs combined. How many chairs are there in a classroom?
+Answer: There are 10 x 3 = 30 green chairs.
+The total number of blue and green chairs is 10 + 30 = 40.
+So, there are 40 - 13 = 27 white chairs.
+Therefore, there are 40 +27 = 67 chairs in a classroom.
+The answer is 67.
+
+Question: Donald drinks 3 more than twice the number of juice bottles Paul drinks in one day. If Paul drinks 3 bottles of juice per day, how many bottles does Donald drink per day?
+Answer: Twice the number of bottles Paul drinks in one day is 3 * 2 = 6 bottles.
+So, the number of bottles that Donald drinks in one day is 6 + 3 = 9 bottles.
+The answer is 9.
+
+Question: In order to train for his fights Rocky would run 4 miles on day one of training.  Rocky would double the miles for day 2, and triple the miles from day 2 for day 3.  How many miles did Rocky run in the first three days of training?
+Answer: Day 1:4
+Day 2:2(4)=8
+Day 3:8(3)=24
+Total:4+8+24=36 miles
+The answer is 36.
+
+Question: Apollo pulls the sun across the sky every night. Once a month, his fiery chariot’s wheels need to be replaced. He trades golden apples to Hephaestus the blacksmith to get Hephaestus to make him new wheels. Hephaestus raised his rates halfway through the year and now demands twice as many golden apples as before. He charged three golden apples for the first six months. How many golden apples does Apollo have to pay for the entire year of chariot wheels?
+Answer: Apollo had to pay 3 * 6 = 18 golden apples for the first six months.
+For the second six months, he had to pay twice that amount, or 18 * 2 = 36 golden apples.
+Thus, Apollo had to pay 18 + 36 = 54 golden apples for a year of chariot wheels.
+The answer is 54.

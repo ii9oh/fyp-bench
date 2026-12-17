@@ -1,0 +1,13 @@
+kind,model_or_file,value,evidence
+source,phi-4-mini-instruct,Q8_0,results/logs/final_mac.log L1714
+source,llama-3.2-1b-instruct,F16,results/logs/final_mac3.log L396
+source,gemma-4-e2b-it,Q4_K_M,results/logs/final_mac3.log L414
+source,qwen3.5-4b,Q4_K_M,results/logs/final_mac3.log L434
+source,qwen3.5-2b,F16,scripts/quant/run_mac.sh L40
+metadata,models/ladder/Llama-3.2-1B-Instruct-imatrix-ml.gguf,datasets=data/quant/calib_ml.txt; chunks=64 x 512,GGUF header
+metadata,models/ladder/Phi-4-mini-instruct-imatrix-ml.gguf,datasets=data/quant/calib_ml.txt; chunks=64 x 512,GGUF header
+metadata,models/ladder/Qwen3.5-4B-imatrix-ml.gguf,datasets=data/quant/calib_ml.txt; chunks=64 x 512,GGUF header
+metadata,models/ladder/gemma-4-E2B-it-imatrix-ml.gguf,datasets=data/quant/calib_ml.txt; chunks=64 x 512,GGUF header
+metadata,models/recipes/imatrix-en.gguf,datasets=data/quant/calib_en.txt; chunks=64 x 512,GGUF header
+metadata,models/recipes/imatrix-know.gguf,datasets=data/quant/calib_know.txt; chunks=64 x 512,GGUF header
+metadata,models/recipes/imatrix-ml.gguf,datasets=data/quant/calib_ml.txt; chunks=64 x 512,GGUF header

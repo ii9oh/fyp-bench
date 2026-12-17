@@ -1,0 +1,23 @@
+model,version,bpw,printed_size,pp128,pp128_sd,pp_ratio_vs_Q4_K_M-imml,tg64,tg64_sd,tg_ratio_vs_Q4_K_M-imml,source
+llama-3.2-1b-instruct,Q8_0,8.5013,1.22 GiB,34.76,1.21,0.6904,5.78,0.0,0.6408,results/speed/20261205-222015-b.md
+llama-3.2-1b-instruct,Q4_K_M,5.1779,762.81 MiB,50.42,0.37,1.0014,8.62,0.6,0.9557,results/speed/20261205-222015-b.md
+llama-3.2-1b-instruct,Q4_K_M-imml,5.1779,762.81 MiB,50.35,0.09,1.0000,9.02,0.06,1.0000,results/speed/20261205-222015-b.md
+llama-3.2-1b-instruct,Q3_K_M-imml,4.4214,651.37 MiB,21.99,0.22,0.4367,9.37,0.23,1.0388,results/speed/20261205-222015-b.md
+llama-3.2-1b-instruct,Q2_K-imml,3.7096,546.50 MiB,18.82,0.05,0.3738,10.33,0.21,1.1452,results/speed/20261205-222015-b.md
+qwen3.5-2b,Q8_0,8.4898,1.92 GiB,24.26,0.34,0.9120,3.5,0.03,0.7143,results/speed/20261205-152925-b.md
+qwen3.5-2b,Q4_K_M,5.3585,1.21 GiB,27.81,0.57,1.0455,5.14,0.0,1.0490,results/speed/20261205-152925-b.md
+qwen3.5-2b,Q4_K_M-imml,5.3584,1.21 GiB,26.6,0.38,1.0000,4.9,0.05,1.0000,results/speed/20261205-152925-b.md
+qwen3.5-2b,Q3_K_M-imml,4.5992,1.04 GiB,14.45,0.08,0.5432,5.39,0.02,1.1000,results/speed/20261205-152925-b.md
+qwen3.5-2b,Q2_K-imml,4.0338,934.15 MiB,12.98,0.06,0.4880,5.85,0.04,1.1939,results/speed/20261205-152925-b.md
+gemma-4-e2b-it,Q4_K_M,5.8734,3.18 GiB,19.68,0.71,0.9609,4.05,0.07,1.0050,results/speed/20261206-141210-b.md
+gemma-4-e2b-it,Q4_K_M-imml,5.8734,3.18 GiB,20.48,1.13,1.0000,4.03,0.14,1.0000,results/speed/20261206-141210-b.md
+gemma-4-e2b-it,Q3_K_M-imml,5.4835,2.97 GiB,10.41,0.01,0.5083,4.3,0.06,1.0670,results/speed/20261206-141210-b.md
+gemma-4-e2b-it,Q2_K-imml,5.1181,2.77 GiB,8.41,0.11,0.4106,4.15,0.07,1.0298,results/speed/20261206-141210-b.md
+phi-4-mini-instruct,Q4_K_M,5.1837,2.31 GiB,13.62,0.3,0.9963,2.92,0.08,0.9832,results/speed/20261205-153642-b.md
+phi-4-mini-instruct,Q4_K_M-imml,5.1837,2.31 GiB,13.67,0.43,1.0000,2.97,0.02,1.0000,results/speed/20261205-153642-b.md
+phi-4-mini-instruct,Q3_K_M-imml,4.4071,1.97 GiB,7.39,0.31,0.5406,3.1,0.1,1.0438,results/speed/20261205-153642-b.md
+phi-4-mini-instruct,Q2_K-imml,3.5985,1.61 GiB,5.38,0.01,0.3936,3.44,0.01,1.1582,results/speed/20261205-153642-b.md
+qwen3.5-4b,Q4_K_M,5.1267,2.58 GiB,8.17,1.42,0.7715,2.33,0.04,1.0448,results/speed/20261206-142305-b.md
+qwen3.5-4b,Q4_K_M-imml,5.1267,2.58 GiB,10.59,0.17,1.0000,2.23,0.06,1.0000,results/speed/20261206-142305-b.md
+qwen3.5-4b,Q3_K_M-imml,4.2675,2.15 GiB,5.61,0.01,0.5297,2.46,0.05,1.1031,results/speed/20261206-142305-b.md
+qwen3.5-4b,Q2_K-imml,3.6025,1.81 GiB,5.05,0.01,0.4769,2.7,0.01,1.2108,results/speed/20261206-142305-b.md

@@ -1,0 +1,42 @@
+{
+  "plan_id": "android-energy-phi4mini-2026-12-05",
+  "platform_engine_args": {
+    "android": [
+      "-c",
+      "4096",
+      "-t",
+      "8",
+      "--jinja",
+      "--cache-ram",
+      "0"
+    ],
+    "ios": [
+      "-c",
+      "4096",
+      "-ngl",
+      "99",
+      "--jinja",
+      "--cache-ram",
+      "0"
+    ]
+  },
+  "min_cooldown_s": 120,
+  "idle_baseline_s": 30,
+  "cooldown_between_items_s": 0,
+  "receiver_url": "http://192.168.8.112:8765/upload",
+  "receiver_token": "zg-g_p4vXnfDMqeMHwVUhQ",
+  "jobs": [
+    {
+      "job_id": "phi-4-mini-instruct__gguf-imatrix__Q4_K_M-imml",
+      "model": "phi-4-mini-instruct",
+      "method": "gguf-imatrix",
+      "variant": "Q4_K_M-imml",
+      "bits": 4,
+      "file": "Phi-4-mini-instruct-Q4_K_M-imml.gguf",
+      "sha256": "c71a8778063a1f574ca9d46a7c72fd0168d53925912dec9bc4f3f46ecc5766c7",
+      "requests": "smoke30.jsonl",
+      "chat_template_kwargs": {},
+      "notes": "energy run: unplugged, current integral + battery %"
+    }
+  ]
+}

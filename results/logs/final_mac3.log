@@ -1,0 +1,451 @@
+skip Q8_0-mc
+skip Q4_K_M-mc
+skip Q4_K_M-imml-mc
+skip Q3_K_M-imml-mc
+skip Q2_K-imml-mc
+Q8_0-math30:      210 rows
+Q4_K_M-math30:      210 rows
+Q4_K_M-imml-math30:      210 rows
+Q3_K_M-imml-math30:      210 rows
+Q2_K-imml-math30:      210 rows
+[12-05 17:10] llama download + convert
+== download unsloth/Llama-3.2-1B-Instruct @ 5a8abab4a5d6f164389b1079fb721cfab8d7126c
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Still waiting to acquire lock on models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Still waiting to acquire lock on models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Still waiting to acquire lock on models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Still waiting to acquire lock on models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Downloading 'tokenizer.json' to 'models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/download/HgM_lKo9sdSCfRtVg7MMFS7EKqo=.6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b.incomplete'
+Downloading 'model.safetensors' to 'models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/download/xGOKKLRSlIhH692hSVvI1-gpoa8=.1ff795ff6a07e6a68085d206fb84417da2f083f68391c2843cd2b8ac6df8538f.incomplete'
+Downloading 'config.json' to 'models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.efa30582955bb5e3a626981b1b74c6ebb107c02c.incomplete'
+Downloading '.gitattributes' to 'models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/download/wPaCkH-WbT7GsmxMKKrNZTV4nSM=.52373fe24473b1aa44333d318f578ae6bf04b49b.incomplete'
+Downloading 'README.md' to 'models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/download/Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.0d01bf250f2f0ee855c4a1df6a1581ff937f81fa.incomplete'
+Downloading 'chat_template.jinja' to 'models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/download/yIUQ6Jg7XpBWXEkozaEkS2ih05g=.1bad6a0f648dccdbec523ca79ba90fbcfc806af0.incomplete'
+Downloading 'special_tokens_map.json' to 'models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/download/ahkChHUJFxEmOdq5GDFEmerRzCY=.3c1d04911c269b925af977a3151c9704e990e4d0.incomplete'
+Downloading 'generation_config.json' to 'models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/download/3EVKVggOldJcKSsGjSdoUCN1AyQ=.d3af262e14cd9f678b04201e6a04ca36ba4ebb48.incomplete'
+Download complete. Moving file to models/hf/Llama-3.2-1B-Instruct/config.json
+Download complete. Moving file to models/hf/Llama-3.2-1B-Instruct/.gitattributes
+Download complete. Moving file to models/hf/Llama-3.2-1B-Instruct/generation_config.json
+Download complete. Moving file to models/hf/Llama-3.2-1B-Instruct/special_tokens_map.json
+Download complete. Moving file to models/hf/Llama-3.2-1B-Instruct/README.md
+Download complete. Moving file to models/hf/Llama-3.2-1B-Instruct/chat_template.jinja
+Downloading 'tokenizer_config.json' to 'models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/download/vzaExXFZNBay89bvlQv-ZcI6BTg=.3dc1faa6025cdb195c0889dd8d3d13ca26af9225.incomplete'
+Download complete. Moving file to models/hf/Llama-3.2-1B-Instruct/tokenizer_config.json
+Fetching 9 files:  78%|███████▊  | 7/9 [00:10<00:02,  1.43s/it]Download complete. Moving file to models/hf/Llama-3.2-1B-Instruct/tokenizer.json
+Fetching 9 files:  89%|████████▉ | 8/9 [01:38<00:12, 12.34s/it]Fetching 9 files: 100%|██████████| 9/9 [23:43<00:00, 158.13s/it]Fetching 9 files: 100%|██████████| 9/9 [23:43<00:00, 158.13s/it]
+Traceback (most recent call last):
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 929, in _error_catcher
+    yield
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 1067, in _raw_read
+    raise IncompleteRead(self._fp_bytes_read, self.length_remaining)
+urllib3.exceptions.IncompleteRead: IncompleteRead(470836635 bytes read, 2000808973 more expected)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/requests/models.py", line 937, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 1291, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 1179, in read
+    data = self._raw_read(amt)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 1045, in _raw_read
+    with self._error_catcher():
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 949, in _error_catcher
+    raise ProtocolError(arg, e) from e
+urllib3.exceptions.ProtocolError: ('Connection broken: IncompleteRead(470836635 bytes read, 2000808973 more expected)', IncompleteRead(470836635 bytes read, 2000808973 more expected))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/sohaib/venvs/llama-convert/bin/hf", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/cli/hf.py", line 59, in main
+    service.run()
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/cli/download.py", line 136, in run
+    print(self._download())  # Print path to downloaded files
+          ^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/cli/download.py", line 169, in _download
+    return snapshot_download(
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/_snapshot_download.py", line 332, in snapshot_download
+    thread_map(
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/tqdm/contrib/concurrent.py", line 191, in thread_map
+    return _executor_map(ThreadPoolExecutor, fn, *iterables, **tqdm_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/tqdm/contrib/concurrent.py", line 163, in _executor_map
+    return list(ex.map(
+           ^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/_snapshot_download.py", line 306, in _inner_hf_hub_download
+    return hf_hub_download(
+           ^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 994, in hf_hub_download
+    return _hf_hub_download_to_local_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1304, in _hf_hub_download_to_local_dir
+    _download_to_tmp_and_move(
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1742, in _download_to_tmp_and_move
+    http_get(
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 500, in http_get
+    for chunk in r.iter_content(chunk_size=constants.DOWNLOAD_CHUNK_SIZE):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/requests/models.py", line 939, in generate
+    raise ChunkedEncodingError(e)
+requests.exceptions.ChunkedEncodingError: ('Connection broken: IncompleteRead(470836635 bytes read, 2000808973 more expected)', IncompleteRead(470836635 bytes read, 2000808973 more expected))
+download attempt 1 failed; retrying in 30 s
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Downloading 'model.safetensors' to 'models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/download/xGOKKLRSlIhH692hSVvI1-gpoa8=.1ff795ff6a07e6a68085d206fb84417da2f083f68391c2843cd2b8ac6df8538f.incomplete' (resume from 461373440/2471645608)
+Fetching 9 files:  89%|████████▉ | 8/9 [00:10<00:01,  1.25s/it]Fetching 9 files: 100%|██████████| 9/9 [03:01<00:00, 20.13s/it]Fetching 9 files: 100%|██████████| 9/9 [03:01<00:00, 20.13s/it]
+Traceback (most recent call last):
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 929, in _error_catcher
+    yield
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 1067, in _raw_read
+    raise IncompleteRead(self._fp_bytes_read, self.length_remaining)
+urllib3.exceptions.IncompleteRead: IncompleteRead(112716103 bytes read, 1897556065 more expected)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/requests/models.py", line 937, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 1291, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 1179, in read
+    data = self._raw_read(amt)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 1045, in _raw_read
+    with self._error_catcher():
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 949, in _error_catcher
+    raise ProtocolError(arg, e) from e
+urllib3.exceptions.ProtocolError: ('Connection broken: IncompleteRead(112716103 bytes read, 1897556065 more expected)', IncompleteRead(112716103 bytes read, 1897556065 more expected))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/sohaib/venvs/llama-convert/bin/hf", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/cli/hf.py", line 59, in main
+    service.run()
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/cli/download.py", line 136, in run
+    print(self._download())  # Print path to downloaded files
+          ^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/cli/download.py", line 169, in _download
+    return snapshot_download(
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/_snapshot_download.py", line 332, in snapshot_download
+    thread_map(
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/tqdm/contrib/concurrent.py", line 191, in thread_map
+    return _executor_map(ThreadPoolExecutor, fn, *iterables, **tqdm_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/tqdm/contrib/concurrent.py", line 163, in _executor_map
+    return list(ex.map(
+           ^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/_snapshot_download.py", line 306, in _inner_hf_hub_download
+    return hf_hub_download(
+           ^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 994, in hf_hub_download
+    return _hf_hub_download_to_local_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1304, in _hf_hub_download_to_local_dir
+    _download_to_tmp_and_move(
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1742, in _download_to_tmp_and_move
+    http_get(
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 500, in http_get
+    for chunk in r.iter_content(chunk_size=constants.DOWNLOAD_CHUNK_SIZE):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/requests/models.py", line 939, in generate
+    raise ChunkedEncodingError(e)
+requests.exceptions.ChunkedEncodingError: ('Connection broken: IncompleteRead(112716103 bytes read, 1897556065 more expected)', IncompleteRead(112716103 bytes read, 1897556065 more expected))
+download attempt 2 failed; retrying in 30 s
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Downloading 'model.safetensors' to 'models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/download/xGOKKLRSlIhH692hSVvI1-gpoa8=.1ff795ff6a07e6a68085d206fb84417da2f083f68391c2843cd2b8ac6df8538f.incomplete' (resume from 566231040/2471645608)
+Fetching 9 files:  89%|████████▉ | 8/9 [00:10<00:01,  1.25s/it]Fetching 9 files: 100%|██████████| 9/9 [08:14<00:00, 54.92s/it]Fetching 9 files: 100%|██████████| 9/9 [08:14<00:00, 54.92s/it]
+Traceback (most recent call last):
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 929, in _error_catcher
+    yield
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 1067, in _raw_read
+    raise IncompleteRead(self._fp_bytes_read, self.length_remaining)
+urllib3.exceptions.IncompleteRead: IncompleteRead(708161648 bytes read, 1197252920 more expected)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/requests/models.py", line 937, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 1291, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 1179, in read
+    data = self._raw_read(amt)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 1045, in _raw_read
+    with self._error_catcher():
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 949, in _error_catcher
+    raise ProtocolError(arg, e) from e
+urllib3.exceptions.ProtocolError: ('Connection broken: IncompleteRead(708161648 bytes read, 1197252920 more expected)', IncompleteRead(708161648 bytes read, 1197252920 more expected))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/sohaib/venvs/llama-convert/bin/hf", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/cli/hf.py", line 59, in main
+    service.run()
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/cli/download.py", line 136, in run
+    print(self._download())  # Print path to downloaded files
+          ^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/cli/download.py", line 169, in _download
+    return snapshot_download(
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/_snapshot_download.py", line 332, in snapshot_download
+    thread_map(
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/tqdm/contrib/concurrent.py", line 191, in thread_map
+    return _executor_map(ThreadPoolExecutor, fn, *iterables, **tqdm_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/tqdm/contrib/concurrent.py", line 163, in _executor_map
+    return list(ex.map(
+           ^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/_snapshot_download.py", line 306, in _inner_hf_hub_download
+    return hf_hub_download(
+           ^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 994, in hf_hub_download
+    return _hf_hub_download_to_local_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1304, in _hf_hub_download_to_local_dir
+    _download_to_tmp_and_move(
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1742, in _download_to_tmp_and_move
+    http_get(
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 500, in http_get
+    for chunk in r.iter_content(chunk_size=constants.DOWNLOAD_CHUNK_SIZE):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/requests/models.py", line 939, in generate
+    raise ChunkedEncodingError(e)
+requests.exceptions.ChunkedEncodingError: ('Connection broken: IncompleteRead(708161648 bytes read, 1197252920 more expected)', IncompleteRead(708161648 bytes read, 1197252920 more expected))
+download attempt 3 failed; retrying in 30 s
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files:  89%|████████▉ | 8/9 [00:10<00:01,  1.25s/it]'(ReadTimeoutError("HTTPSConnectionPool(host='huggingface.co', port=443): Read timed out. (read timeout=10)"), '(Request ID: 8a82e1ef-494a-4cd4-973b-b2f2896b9a17)')' thrown while requesting HEAD https://huggingface.co/unsloth/Llama-3.2-1B-Instruct/resolve/5a8abab4a5d6f164389b1079fb721cfab8d7126c/model.safetensors
+Retrying in 1s [Retry 1/5].
+Downloading 'model.safetensors' to 'models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/download/xGOKKLRSlIhH692hSVvI1-gpoa8=.1ff795ff6a07e6a68085d206fb84417da2f083f68391c2843cd2b8ac6df8538f.incomplete' (resume from 1268776960/2471645608)
+Fetching 9 files: 100%|██████████| 9/9 [11:34<00:00, 77.20s/it]Fetching 9 files: 100%|██████████| 9/9 [11:34<00:00, 77.20s/it]
+Traceback (most recent call last):
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 929, in _error_catcher
+    yield
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 1067, in _raw_read
+    raise IncompleteRead(self._fp_bytes_read, self.length_remaining)
+urllib3.exceptions.IncompleteRead: IncompleteRead(644971499 bytes read, 557897149 more expected)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/requests/models.py", line 937, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 1291, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 1179, in read
+    data = self._raw_read(amt)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 1045, in _raw_read
+    with self._error_catcher():
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/urllib3/response.py", line 949, in _error_catcher
+    raise ProtocolError(arg, e) from e
+urllib3.exceptions.ProtocolError: ('Connection broken: IncompleteRead(644971499 bytes read, 557897149 more expected)', IncompleteRead(644971499 bytes read, 557897149 more expected))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/sohaib/venvs/llama-convert/bin/hf", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/cli/hf.py", line 59, in main
+    service.run()
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/cli/download.py", line 136, in run
+    print(self._download())  # Print path to downloaded files
+          ^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/cli/download.py", line 169, in _download
+    return snapshot_download(
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/_snapshot_download.py", line 332, in snapshot_download
+    thread_map(
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/tqdm/contrib/concurrent.py", line 191, in thread_map
+    return _executor_map(ThreadPoolExecutor, fn, *iterables, **tqdm_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/tqdm/contrib/concurrent.py", line 163, in _executor_map
+    return list(ex.map(
+           ^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Users/sohaib/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/_snapshot_download.py", line 306, in _inner_hf_hub_download
+    return hf_hub_download(
+           ^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 994, in hf_hub_download
+    return _hf_hub_download_to_local_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1304, in _hf_hub_download_to_local_dir
+    _download_to_tmp_and_move(
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1742, in _download_to_tmp_and_move
+    http_get(
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 500, in http_get
+    for chunk in r.iter_content(chunk_size=constants.DOWNLOAD_CHUNK_SIZE):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sohaib/venvs/llama-convert/lib/python3.12/site-packages/requests/models.py", line 939, in generate
+    raise ChunkedEncodingError(e)
+requests.exceptions.ChunkedEncodingError: ('Connection broken: IncompleteRead(644971499 bytes read, 557897149 more expected)', IncompleteRead(644971499 bytes read, 557897149 more expected))
+download attempt 4 failed; retrying in 30 s
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Downloading 'model.safetensors' to 'models/hf/Llama-3.2-1B-Instruct/.cache/huggingface/download/xGOKKLRSlIhH692hSVvI1-gpoa8=.1ff795ff6a07e6a68085d206fb84417da2f083f68391c2843cd2b8ac6df8538f.incomplete' (resume from 1908408320/2471645608)
+Fetching 9 files:  89%|████████▉ | 8/9 [00:10<00:01,  1.25s/it]Download complete. Moving file to models/hf/Llama-3.2-1B-Instruct/model.safetensors
+Fetching 9 files: 100%|██████████| 9/9 [07:59<00:00, 53.24s/it]Fetching 9 files: 100%|██████████| 9/9 [07:59<00:00, 53.24s/it]
+== convert to F16
+== quantize Q4_K_M
+0060df406df0e87f8e23e92691edcb538db28ceae34a361db1eac0589d127f99  models/gguf/Llama-3.2-1B-Instruct-Q4_K_M.gguf
+== done (unsloth/Llama-3.2-1B-Instruct @ 5a8abab4a5d6f164389b1079fb721cfab8d7126c)
+Llama-3.2-1B-Instruct-Q8_0: size  =  1252.41 MiB (8.50 BPW)
+Llama-3.2-1B-Instruct-Q4_K_M: linked from models/gguf
+imatrix Llama-3.2-1B-Instruct from F16 done
+Llama-3.2-1B-Instruct-Q4_K_M-imml: size  =   762.81 MiB (5.18 BPW)
+Llama-3.2-1B-Instruct-Q3_K_M-imml: size  =   651.37 MiB (4.42 BPW)
+Llama-3.2-1B-Instruct-Q2_K-imml: size  =   546.50 MiB (3.71 BPW)
+[12-05 18:10] llama accuracy
+F16-mc:      600 rows
+Q4_K_M-mc:      600 rows
+Q4_K_M-imml-mc:      600 rows
+Q3_K_M-imml-mc:      600 rows
+Q2_K-imml-mc:      600 rows
+F16:      450 rows
+Q4_K_M:      450 rows
+Q4_K_M-imml:      450 rows
+Q3_K_M-imml:      450 rows
+Q2_K-imml:      450 rows
+[12-06 00:18] gemma-4-e2b-it ladder (imatrix from Q4_K_M)
+have models/ladder/gemma-4-E2B-it-Q8_0.gguf
+have models/ladder/gemma-4-E2B-it-Q4_K_M.gguf
+imatrix gemma-4-E2B-it from Q4_K_M done
+gemma-4-E2B-it-Q4_K_M-imml: size  =  3253.99 MiB (5.87 BPW)
+gemma-4-E2B-it-Q3_K_M-imml: size  =  3037.96 MiB (5.48 BPW)
+gemma-4-E2B-it-Q2_K-imml: size  =  2835.53 MiB (5.12 BPW)
+[12-06 00:35] gemma-4-e2b-it accuracy
+runner failed for Q8_0-mc
+Q8_0-mc:        0 rows
+Q4_K_M-mc:      600 rows
+Q4_K_M-imml-mc:      600 rows
+Q3_K_M-imml-mc:      600 rows
+Q2_K-imml-mc:      600 rows
+runner failed for Q8_0-math30
+Q8_0-math30:        0 rows
+Q4_K_M-math30:      210 rows
+Q4_K_M-imml-math30:      210 rows
+Q3_K_M-imml-math30:      210 rows
+Q2_K-imml-math30:      210 rows
+[12-06 05:03] qwen3.5-4b ladder (imatrix from Q4_K_M)
+have models/ladder/Qwen3.5-4B-Q8_0.gguf
+have models/ladder/Qwen3.5-4B-Q4_K_M.gguf
+imatrix Qwen3.5-4B from Q4_K_M done
+Qwen3.5-4B-Q4_K_M-imml: size  =  2644.04 MiB (5.13 BPW)
+Qwen3.5-4B-Q3_K_M-imml: size  =  2200.93 MiB (4.27 BPW)
+Qwen3.5-4B-Q2_K-imml: size  =  1857.95 MiB (3.60 BPW)
+[12-06 05:13] qwen3.5-4b accuracy
+runner failed for Q8_0-mc
+Q8_0-mc:        0 rows
+Q4_K_M-mc:      600 rows
+Q4_K_M-imml-mc:      600 rows
+Q3_K_M-imml-mc:      600 rows
+Q2_K-imml-mc:      600 rows
+runner failed for Q8_0-math30
+Q8_0-math30:        0 rows
+Q4_K_M-math30:      210 rows
+Q4_K_M-imml-math30:      210 rows
+Q3_K_M-imml-math30:      210 rows
+Q2_K-imml-math30:      210 rows
+[12-06 11:39] done

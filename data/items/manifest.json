@@ -1,0 +1,30 @@
+{
+  "seed": 20261006,
+  "benchmarks": {
+    "mmlu": {
+      "file": "mmlu.jsonl",
+      "count": 200,
+      "sha256": "ecc89fb00bbdf889ce068a467393461390a6a0d4b6b470ef773384879b029470"
+    },
+    "arc_challenge": {
+      "file": "arc_challenge.jsonl",
+      "count": 200,
+      "sha256": "4df7a7bae54b9ec3bb89a9c5779b2eb526c6d4f54873b2f02715d48980ab6e71"
+    },
+    "hellaswag": {
+      "file": "hellaswag.jsonl",
+      "count": 200,
+      "sha256": "b8fe8ba549a80c05072907931b606dfd18180d7b30a43d6da2239ebe2be584a3"
+    },
+    "gsm8k": {
+      "file": "gsm8k.jsonl",
+      "count": 150,
+      "sha256": "064fd12eba075c24b719a5b96c5e481902fe8c06a7933c33d79ac44ec97f6613"
+    },
+    "mgsm": {
+      "file": "mgsm.jsonl",
+      "count": 300,
+      "sha256": "244e0cb802d125bdafffcf56b1bcf2710bd89897c4b9a1a6ed8476d5ee60a16e"
+    }
+  }
+}

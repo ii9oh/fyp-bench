@@ -1,0 +1,57 @@
+name: FYPBench
+options:
+  bundleIdPrefix: com.sohaibalamodi
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    DEVELOPMENT_TEAM: LH6KSW2982
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "5.0"
+    ENABLE_BITCODE: NO
+targets:
+  FYPBench:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    entitlements:
+      path: FYPBench.entitlements
+      properties:
+        # Lets the app use more of the phone's RAM (needed for 4B models at 8-bit).
+        com.apple.developer.kernel.increased-memory-limit: true
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: FYP Bench
+        UILaunchScreen: {}
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        NSLocalNetworkUsageDescription: The benchmark server is reached from the researcher's Mac over the local network.
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sohaibalamodi.fypbench
+        SWIFT_OBJC_BRIDGING_HEADER: Sources/BridgingHeader.h
+        TARGETED_DEVICE_FAMILY: "1"
+        LLAMA_IOS_BUILD: $(SRCROOT)/../../vendor/llama.cpp/build-ios
+        OTHER_LDFLAGS:
+          - -ObjC
+          - -lc++
+          - $(LLAMA_IOS_BUILD)/tools/server/libllama-server-impl.a
+          - $(LLAMA_IOS_BUILD)/tools/server/libserver-context.a
+          - $(LLAMA_IOS_BUILD)/tools/ui/libllama-ui.a
+          - $(LLAMA_IOS_BUILD)/tools/mtmd/libmtmd.a
+          - $(LLAMA_IOS_BUILD)/common/libllama-common.a
+          - $(LLAMA_IOS_BUILD)/common/libllama-common-base.a
+          - $(LLAMA_IOS_BUILD)/vendor/cpp-httplib/libcpp-httplib.a
+          - $(LLAMA_IOS_BUILD)/vendor/hash/libvendor-hash.a
+          - $(LLAMA_IOS_BUILD)/src/libllama.a
+          - $(LLAMA_IOS_BUILD)/ggml/src/libggml.a
+          - $(LLAMA_IOS_BUILD)/ggml/src/libggml-base.a
+          - $(LLAMA_IOS_BUILD)/ggml/src/libggml-cpu.a
+          - $(LLAMA_IOS_BUILD)/ggml/src/ggml-metal/libggml-metal.a
+          - $(LLAMA_IOS_BUILD)/ggml/src/ggml-blas/libggml-blas.a
+          - -framework Metal
+          - -framework MetalKit
+          - -framework Accelerate
+          - -framework Foundation

@@ -1,0 +1,40 @@
+0.00.502.979 W common_fit_params: failed to fit params to free device memory: n_gpu_layers already set by user to 99, abort
+0.00.590.098 W load_arch_hparams: Phi SWA is currently disabled - results might be suboptimal for some models (see https://github.com/ggml-org/llama.cpp/pull/13676)
+0.04.138.484 I cmn          init: llama threadpool init, n_threads = 4
+0.04.138.561 I 
+0.04.138.678 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | LLAMAFILE = 1 | ACCELERATE = 1 | REPACK = 1 | 
+0.04.138.681 I compute_imatrix: tokenizing the input ..
+0.04.248.568 I compute_imatrix: tokenization took 109.888 ms
+0.04.248.579 I compute_imatrix: computing over 64 chunks, n_ctx=512, batch_size=2048, n_seq=4
+0.16.122.965 I compute_imatrix: 11.87 seconds per pass - ETA 3.15 minutes
+[1]2.9527,[2]5.5396,[3]5.3576,[4]5.4328,[5]5.0502,[6]5.4293,[7]5.7669,[8]6.6083,0.54.817.160 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+0.54.817.163 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+
+[9]7.5848,[10]7.6005,[11]7.5239,[12]7.4268,[13]7.4246,[14]6.9921,[15]6.7916,[16]6.5469,48.53.176.229 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+48.53.176.233 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+
+[17]6.6907,[18]6.5087,[19]6.5210,[20]6.4201,[21]6.3681,[22]6.5138,[23]6.5908,[24]6.8503,[25]6.7247,[26]6.7575,[27]6.7305,[28]6.4258,123.56.922.701 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+123.56.922.705 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+
+[29]6.2611,[30]6.2573,[31]6.1624,[32]6.0941,[33]6.2549,[34]6.1956,[35]6.0102,[36]6.0881,245.50.911.589 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+245.50.911.590 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+
+[37]6.1846,[38]6.1967,[39]6.2228,[40]6.3464,[41]6.3742,[42]6.3877,[43]6.4272,[44]6.3255,[45]6.5091,[46]6.5941,[47]6.5409,[48]6.5456,258.17.932.914 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+258.17.932.916 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+
+[49]6.5103,[50]6.4850,[51]6.4840,[52]6.4923,[53]6.4577,[54]6.3701,[55]6.4189,[56]6.5604,293.41.893.601 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+293.41.893.603 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+
+[57]6.4547,[58]6.4119,[59]6.3210,[60]6.3656,[61]6.4030,[62]6.4059,[63]6.4353,[64]6.4173,
+Final estimate: PPL = 6.4173 +/- 0.13710
+296.31.506.640 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+296.31.506.643 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+
+

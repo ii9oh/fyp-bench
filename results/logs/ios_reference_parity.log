@@ -1,0 +1,30 @@
+[00:32:31] llama-3.2-1b-instruct Q4_K_M: launch
+[00:34:36] llama-3.2-1b-instruct Q4_K_M: thermal 0, running
+[00:37:34] llama-3.2-1b-instruct Q4_K_M:       30 rows
+identical tokens: 30/30 (100.0%)  (prompt_tokens and output_tokens)
+
+PARITY: 100% IDENTICAL
+[00:37:34] qwen3.5-2b Q4_K_M-imml: launch
+[00:40:51] qwen3.5-2b Q4_K_M-imml: thermal 0, running
+[00:47:47] qwen3.5-2b Q4_K_M-imml:       30 rows
+identical tokens: 30/30 (100.0%)  (prompt_tokens and output_tokens)
+
+PARITY: 100% IDENTICAL
+[00:47:47] gemma-4-e2b-it Q4_K_M: launch
+[00:55:24] gemma-4-e2b-it Q4_K_M: thermal 0, running
+[01:04:33] gemma-4-e2b-it Q4_K_M:       30 rows
+identical tokens: 30/30 (100.0%)  (prompt_tokens and output_tokens)
+
+PARITY: 100% IDENTICAL
+[01:04:33] phi-4-mini-instruct Q4_K_M: launch
+[01:13:16] phi-4-mini-instruct Q4_K_M: thermal 0, running
+[01:26:03] phi-4-mini-instruct Q4_K_M:       30 rows
+identical tokens: 30/30 (100.0%)  (prompt_tokens and output_tokens)
+
+PARITY: 100% IDENTICAL
+[01:26:03] qwen3.5-4b Q4_K_M: launch
+[01:35:50] qwen3.5-4b Q4_K_M: thermal 0, running
+[01:53:13] qwen3.5-4b Q4_K_M:       30 rows
+identical tokens: 30/30 (100.0%)  (prompt_tokens and output_tokens)
+
+PARITY: 100% IDENTICAL

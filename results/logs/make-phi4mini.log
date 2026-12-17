@@ -1,0 +1,6 @@
+== download microsoft/Phi-4-mini-instruct @ cfbefacb99257ffa30c83adab238a50856ac3083
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+== convert to F16
+== quantize Q4_K_M
+108a89b553455167bd0bcb502163e03710b918968585f1aeb2bce51b0f2b3379  models/gguf/Phi-4-mini-instruct-Q4_K_M.gguf
+== done (microsoft/Phi-4-mini-instruct @ cfbefacb99257ffa30c83adab238a50856ac3083)

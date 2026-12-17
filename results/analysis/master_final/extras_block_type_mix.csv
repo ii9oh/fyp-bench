@@ -1,0 +1,16 @@
+model,version,block_weight_mib,pct_repacked,pct_q3k_q2k,pct_other,mib_by_type,source
+llama-3.2-1b-instruct,Q4_K_M-imml,556.96,100.00,0.00,0.00,"{""Q4_K"": 445.44, ""Q6_K"": 111.52}",results/quant/logs/ladder-Llama-3.2-1B-Instruct-Q4_K_M-imml.log
+llama-3.2-1b-instruct,Q3_K_M-imml,445.78,42.90,57.10,0.00,"{""Q3_K"": 254.56, ""Q4_K"": 178.84, ""Q5_K"": 12.38}",results/quant/logs/ladder-Llama-3.2-1B-Instruct-Q3_K_M-imml.log
+llama-3.2-1b-instruct,Q2_K-imml,340.80,2.63,97.37,0.00,"{""Q2_K"": 194.24, ""Q3_K"": 137.6, ""Q4_K"": 8.96}",results/quant/logs/ladder-Llama-3.2-1B-Instruct-Q2_K-imml.log
+qwen3.5-2b,Q4_K_M-imml,842.60,99.80,0.00,0.20,"{""Q4_K"": 612.13, ""Q6_K"": 228.78, ""F32"": 1.69}",results/quant/logs/quantize-Q4_K_M-imml.log
+qwen3.5-2b,Q3_K_M-imml,666.92,47.14,52.60,0.25,"{""Q3_K"": 350.81, ""Q5_K"": 24.75, ""F32"": 1.69, ""Q4_K"": 289.67}",results/quant/logs/quantize-Q3_K_M-imml.log
+qwen3.5-2b,Q2_K-imml,535.94,23.40,76.28,0.32,"{""Q2_K"": 267.79, ""Q4_K"": 125.42, ""Q3_K"": 141.04, ""F32"": 1.69}",results/quant/logs/quantize-Q2_K-imml.log
+gemma-4-e2b-it,Q4_K_M-imml,1073.94,100.00,0.00,0.00,"{""Q4_K"": 868.38, ""Q6_K"": 205.56}",results/quant/logs/ladder-gemma-4-E2B-it-Q4_K_M-imml.log
+gemma-4-e2b-it,Q3_K_M-imml,857.86,42.02,57.98,0.00,"{""Q3_K"": 497.4, ""Q4_K"": 347.56, ""Q5_K"": 12.9}",results/quant/logs/ladder-gemma-4-E2B-it-Q3_K_M-imml.log
+gemma-4-e2b-it,Q2_K-imml,655.29,1.35,98.65,0.00,"{""Q2_K"": 379.64, ""Q3_K"": 266.83, ""Q4_K"": 8.82}",results/quant/logs/ladder-gemma-4-E2B-it-Q2_K-imml.log
+phi-4-mini-instruct,Q4_K_M-imml,1888.80,100.00,0.00,0.00,"{""Q4_K"": 1376.96, ""Q6_K"": 511.84}",results/quant/logs/ladder-Phi-4-mini-instruct-Q4_K_M-imml.log
+phi-4-mini-instruct,Q3_K_M-imml,1533.58,56.97,43.03,0.00,"{""Q4_K"": 820.12, ""Q5_K"": 53.62, ""Q3_K"": 659.84}",results/quant/logs/ladder-Phi-4-mini-instruct-Q3_K_M-imml.log
+phi-4-mini-instruct,Q2_K-imml,1164.16,0.00,100.00,0.00,"{""Q3_K"": 660.16, ""Q2_K"": 504.0}",results/quant/logs/ladder-Phi-4-mini-instruct-Q2_K-imml.log
+qwen3.5-4b,Q4_K_M-imml,2145.98,99.86,0.00,0.14,"{""Q4_K"": 1621.99, ""Q6_K"": 520.99, ""F32"": 3.0}",results/quant/logs/ladder-Qwen3.5-4B-Q4_K_M-imml.log
+qwen3.5-4b,Q3_K_M-imml,1703.04,44.72,55.10,0.18,"{""Q3_K"": 938.37, ""Q5_K"": 58.44, ""F32"": 3.0, ""Q4_K"": 703.23}",results/quant/logs/ladder-Qwen3.5-4B-Q3_K_M-imml.log
+qwen3.5-4b,Q2_K-imml,1359.98,20.79,78.99,0.22,"{""Q2_K"": 716.48, ""Q4_K"": 282.69, ""Q3_K"": 357.81, ""F32"": 3.0}",results/quant/logs/ladder-Qwen3.5-4B-Q2_K-imml.log

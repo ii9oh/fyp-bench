@@ -1,0 +1,15 @@
+6ec575254a5c8d4a1104333dc63e261fcd2e9c5858aead1ebd16633c04e0d388  models/recipes/Qwen3.5-2B-IQ4_NL-imen.gguf
+bbef7a506d355a73e56ccaaae91c7684d023ab7c0d0a5f1b9f7fb22f6ba6c5f1  models/recipes/Qwen3.5-2B-IQ4_NL-imml.gguf
+09565467b005ad031ac5ede464fcb264a62fd79404331414532479657c8c736e  models/recipes/Qwen3.5-2B-IQ4_NL.gguf
+f40b458ee64456ba40de924daf00bac4fe10807177ded1f953e562a4ed971476  models/recipes/Qwen3.5-2B-Q2_K-imen.gguf
+e319ae2170068afd23ac48907b0b0f2705aeb4c83b77d0255350f3c84a0dd3a7  models/recipes/Qwen3.5-2B-Q2_K-imkn.gguf
+d347589641e7d81381bb335af60666bea9688c2c03d94306a623ce88f0aa171f  models/recipes/Qwen3.5-2B-Q2_K-imml.gguf
+ca71f4a9f735e5ad03b4b9c3c9a7282219600bdf64c014a65569d1e86ec2d0f2  models/recipes/Qwen3.5-2B-Q2_K.gguf
+704bae4d525fb704154d8a65834b97a158d1d6c085ec60223f90655137cffd5b  models/recipes/Qwen3.5-2B-Q3_K_M-imen.gguf
+7ca9d3b18f3ca735da1dc62d52753db38e0e20df1c9e7df147e755fb10244794  models/recipes/Qwen3.5-2B-Q3_K_M-imml.gguf
+7707359becf3d1639506455faff1c402d38384ff84ccd8c86672abf77dba890a  models/recipes/Qwen3.5-2B-Q4_0-imen.gguf
+16c25e5d0e5f16078e9e854e34e7a17bf91ec69320dbaee2ecad325e4b43bd38  models/recipes/Qwen3.5-2B-Q4_0-imml.gguf
+69df473dd2ac224d814c9ba4d1c2dfe3b8bad87c7e00b85c861fa9176b354b8b  models/recipes/Qwen3.5-2B-Q4_K_M-imen.gguf
+b935a53b80d561a039891aee3578a4e865a60b161f5a20acf41524632929e51e  models/recipes/Qwen3.5-2B-Q4_K_M-imkn.gguf
+0f8c01e36b0a379fde74720e0cbfeb2acaa1e0c7d7b6019d3cceca2bf9cb3e7f  models/recipes/Qwen3.5-2B-Q4_K_M-imml.gguf
+7c2597ec358fca48e8b1f38e130b15730bfdac2f0a8ecaff05cf7541b0df7812  models/recipes/Qwen3.5-2B-m-q40-hot.gguf

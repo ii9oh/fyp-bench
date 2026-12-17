@@ -1,0 +1,12 @@
+android_run,model,variant,mode,sha12,comparator,common,identical_text,flips,mac_only_right,android_only_right,flips_knowledge,flips_commonsense,flips_maths,flips_multilingual,n_knowledge,n_commonsense,n_maths,n_multilingual
+20261026-125921-android-llama-3.2-1b-instruct-Q4_K_M,llama-3.2-1b-instruct,Q4_K_M,test,6f85a640a97c,no Mac run of this file (bartowski spike file),0,,,,,,,,,,,,
+20261026-134927-android-llama-3.2-1b-instruct-Q4_K_M,llama-3.2-1b-instruct,Q4_K_M,unplugged,6f85a640a97c,no Mac run of this file (bartowski spike file),0,,,,,,,,,,,,
+20261205-193403-android-llama-3.2-1b-instruct-Q4_K_M-imml,llama-3.2-1b-instruct,Q4_K_M-imml,unplugged,ac737ceb9d33,Mac Metal,30,11,4,3,1,1,0,3,2,3,6,21,18
+20261128-074738-android-qwen3.5-2b-Q4_K_M-imml,qwen3.5-2b,Q4_K_M-imml,test,0f8c01e36b0a,Mac Metal,30,11,1,0,1,0,0,1,1,3,6,21,18
+20261202-120320-android-qwen3.5-2b-Q4_K_M-imml,qwen3.5-2b,Q4_K_M-imml,unplugged,0f8c01e36b0a,Mac Metal,30,11,1,0,1,0,0,1,1,3,6,21,18
+20261201-111732-android-gemma-4-e2b-it-Q4_K_M,gemma-4-e2b-it,Q4_K_M,test,bdf11791220f,Mac Metal,30,10,4,0,4,0,0,4,4,3,6,21,18
+20261206-120435-android-gemma-4-e2b-it-Q4_K_M-imml,gemma-4-e2b-it,Q4_K_M-imml,unplugged,69d8eb6de4d3,Mac Metal,30,10,1,0,1,0,0,1,1,3,6,21,18
+20261201-204448-android-phi-4-mini-instruct-Q4_K_M,phi-4-mini-instruct,Q4_K_M,test,108a89b55345,Mac Metal,30,13,2,0,2,0,0,2,2,3,6,21,18
+20261205-131444-android-phi-4-mini-instruct-Q4_K_M-imml,phi-4-mini-instruct,Q4_K_M-imml,unplugged,c71a8778063a,Mac Metal,30,11,1,0,1,0,0,1,1,3,6,21,18
+20261130-124756-android-qwen3.5-4b-Q4_K_M,qwen3.5-4b,Q4_K_M,test,9ab03d05c8a2,Mac Metal,30,11,2,1,1,0,0,2,2,3,6,21,18
+20261206-130424-android-qwen3.5-4b-Q4_K_M-imml,qwen3.5-4b,Q4_K_M-imml,unplugged,9d2574e61c7c,Mac Metal,30,12,1,1,0,0,0,1,1,3,6,21,18

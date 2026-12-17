@@ -1,0 +1,15 @@
+# Frozen evaluation item sets. Changing seed or n invalidates every result produced so far.
+seed: 20261006
+
+benchmarks:
+  mmlu:          {n: 200}   # knowledge
+  arc_challenge: {n: 200}   # commonsense / science reasoning
+  hellaswag:     {n: 200}   # commonsense
+  gsm8k:         {n: 150}   # math (chain-of-thought)
+  mgsm:                     # multilingual math (parallel items across languages)
+    n: 50
+    languages: [en, zh, ja, th, bn, sw]
+
+generation:
+  mc:  {max_tokens: 8,   temperature: 0.0}
+  cot: {max_tokens: 512, temperature: 0.0}

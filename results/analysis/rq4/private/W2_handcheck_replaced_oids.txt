@@ -1,0 +1,6 @@
+W2 fix pass, 2026-12-10 (AI agent, Claude). Researcher-sheet outputs (in_researcher = 1) that the first draft of
+RQ4_ANALYSIS.md §11 quoted with model, version, automatic score, judge-1 scores and an excerpt, before the
+researcher had scored the sheet. They were removed from §11 and replaced. Per RQ4_PROTOCOL.md §10, report the
+researcher-vs-judge statistics both with and without these 2 outputs.
+o9605bac9d6d7  (was §11 row 3; truncation_last_number_fallback miss)  -> replaced by o60a2d6fff678
+o19796fc07e90  (was §11 row 8; partly_right_wrong_number exaggeration) -> replaced by o8f6002126924

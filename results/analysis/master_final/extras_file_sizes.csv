@@ -1,0 +1,31 @@
+model,version,tensor_bytes,file_bytes,bpw,pct_vs_Q4_K_M,tensor_src,file_src
+llama-3.2-1b-instruct,F16,2471764096,2479595808,16.0009,209.02,models/gguf/Llama-3.2-1B-Instruct-F16.gguf header,models/gguf/Llama-3.2-1B-Instruct-F16.gguf on disk
+llama-3.2-1b-instruct,Q8_0,1313247068.16,,8.5013,64.18,results/quant/logs/ladder-Llama-3.2-1B-Instruct-Q8_0.log 'quant size 1252.41 MiB',
+llama-3.2-1b-instruct,Q4_K_M,799862912,807694624,5.1779,0.00,models/ladder/Llama-3.2-1B-Instruct-Q4_K_M.gguf header,models/ladder/Llama-3.2-1B-Instruct-Q4_K_M.gguf on disk
+llama-3.2-1b-instruct,Q4_K_M-imml,799864258.56,,5.1779,0.00,results/quant/logs/ladder-Llama-3.2-1B-Instruct-Q4_K_M-imml.log 'quant size 762.81 MiB',
+llama-3.2-1b-instruct,Q3_K_M-imml,683010949.12,,4.4214,-14.61,results/quant/logs/ladder-Llama-3.2-1B-Instruct-Q3_K_M-imml.log 'quant size 651.37 MiB',
+llama-3.2-1b-instruct,Q2_K-imml,573046784.0,,3.7096,-28.36,results/quant/logs/ladder-Llama-3.2-1B-Instruct-Q2_K-imml.log 'quant size 546.5 MiB',
+qwen3.5-2b,F16,3886425344,3897387968,16.0046,198.68,models/gguf/Qwen3.5-2B-F16.gguf header,models/gguf/Qwen3.5-2B-F16.gguf on disk
+qwen3.5-2b,Q8_0,2061584302.08,,8.4898,58.44,results/speed/20261205-152925-b.md llama-bench size (1966.08 MiB),
+qwen3.5-2b,Q4_K_M,1301202176,1312164800,5.3585,0.00,models/gguf/Qwen3.5-2B-Q4_K_M.gguf header,models/gguf/Qwen3.5-2B-Q4_K_M.gguf on disk
+qwen3.5-2b,Q4_K_M-imml,1301198929.92,1311768576.0,5.3584,-0.00,results/quant/logs/quantize-Q4_K_M-imml.log 'quant size 1240.92 MiB',results/quant/kld.csv size_mib (whole MiB)
+qwen3.5-2b,Q3_K_M-imml,1116838297.6,1127219200.0,4.5992,-14.17,results/quant/logs/quantize-Q3_K_M-imml.log 'quant size 1065.1 MiB',results/quant/kld.csv size_mib (whole MiB)
+qwen3.5-2b,Q2_K-imml,979527270.4,989855744.0,4.0338,-24.72,results/quant/logs/quantize-Q2_K-imml.log 'quant size 934.15 MiB',results/quant/kld.csv size_mib (whole MiB)
+gemma-4-e2b-it,F16,9295485068,9311299520,16.0010,172.43,models/gguf/gemma-4-E2B-it-F16.gguf header,models/gguf/gemma-4-E2B-it-F16.gguf on disk
+gemma-4-e2b-it,Q8_0,4951677068,4967491520,8.5237,45.12,models/ladder/gemma-4-E2B-it-Q8_0.gguf header,models/ladder/gemma-4-E2B-it-Q8_0.gguf on disk
+gemma-4-e2b-it,Q4_K_M,3412060300,3427874752,5.8734,0.00,models/ladder/gemma-4-E2B-it-Q4_K_M.gguf header,models/ladder/gemma-4-E2B-it-Q4_K_M.gguf on disk
+gemma-4-e2b-it,Q4_K_M-imml,3412060300,3427875008,5.8734,0.00,models/ladder/gemma-4-E2B-it-Q4_K_M-imml.gguf header,models/ladder/gemma-4-E2B-it-Q4_K_M-imml.gguf on disk
+gemma-4-e2b-it,Q3_K_M-imml,3185531020,3201345728,5.4835,-6.64,models/ladder/gemma-4-E2B-it-Q3_K_M-imml.gguf header,models/ladder/gemma-4-E2B-it-Q3_K_M-imml.gguf on disk
+gemma-4-e2b-it,Q2_K-imml,2973268108,2989082816,5.1181,-12.86,models/ladder/gemma-4-E2B-it-Q2_K-imml.gguf header,models/ladder/gemma-4-E2B-it-Q2_K-imml.gguf on disk
+phi-4-mini-instruct,F16,7672443264,7680694592,16.0008,208.68,models/gguf/Phi-4-mini-instruct-F16.gguf header,models/gguf/Phi-4-mini-instruct-F16.gguf on disk
+phi-4-mini-instruct,Q8_0,4076360171.52,,8.5012,64.00,results/quant/logs/ladder-Phi-4-mini-instruct-Q8_0.log 'quant size 3887.52 MiB',
+phi-4-mini-instruct,Q4_K_M,2485589376,2493840704,5.1837,0.00,models/ladder/Phi-4-mini-instruct-Q4_K_M.gguf header,models/ladder/Phi-4-mini-instruct-Q4_K_M.gguf on disk
+phi-4-mini-instruct,Q4_K_M-imml,2485586493.44,,5.1837,-0.00,results/quant/logs/ladder-Phi-4-mini-instruct-Q4_K_M-imml.log 'quant size 2370.44 MiB',
+phi-4-mini-instruct,Q3_K_M-imml,2113216184.32,,4.4071,-14.98,results/quant/logs/ladder-Phi-4-mini-instruct-Q3_K_M-imml.log 'quant size 2015.32 MiB',
+phi-4-mini-instruct,Q2_K-imml,1725505208.32,,3.5985,-30.58,results/quant/logs/ladder-Phi-4-mini-instruct-Q2_K-imml.log 'quant size 1645.57 MiB',
+qwen3.5-4b,F16,8654651392,8665620320,16.0036,212.16,models/gguf/Qwen3.5-4B-F16.gguf header,models/gguf/Qwen3.5-4B-F16.gguf on disk
+qwen3.5-4b,Q8_0,4599611392,4610580320,8.5053,65.90,models/ladder/Qwen3.5-4B-Q8_0.gguf header,models/ladder/Qwen3.5-4B-Q8_0.gguf on disk
+qwen3.5-4b,Q4_K_M,2772477952,2783446880,5.1267,0.00,models/ladder/Qwen3.5-4B-Q4_K_M.gguf header,models/ladder/Qwen3.5-4B-Q4_K_M.gguf on disk
+qwen3.5-4b,Q4_K_M-imml,2772477952,2783447104,5.1267,0.00,models/ladder/Qwen3.5-4B-Q4_K_M-imml.gguf header,models/ladder/Qwen3.5-4B-Q4_K_M-imml.gguf on disk
+qwen3.5-4b,Q3_K_M-imml,2307837952,2318807104,4.2675,-16.76,models/ladder/Qwen3.5-4B-Q3_K_M-imml.gguf header,models/ladder/Qwen3.5-4B-Q3_K_M-imml.gguf on disk
+qwen3.5-4b,Q2_K-imml,1948198912,1959168064,3.6025,-29.73,models/ladder/Qwen3.5-4B-Q2_K-imml.gguf header,models/ladder/Qwen3.5-4B-Q2_K-imml.gguf on disk

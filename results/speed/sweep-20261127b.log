@@ -1,0 +1,118 @@
+waiting for the phone...
+vendor/llama.cpp/build-android/bin/llama-bench: 1 file pushed, 0 skipped. 29.3 MB/s (7256 bytes in 0.000s)
+vendor/llama.cpp/build-android/bin/libggml-base.so: 1 file pushed, 0 skipped. 237.5 MB/s (7027144 bytes in 0.028s)
+vendor/llama.cpp/build-android/bin/libggml-cpu.so: 1 file pushed, 0 skipped. 100.3 MB/s (4814488 bytes in 0.046s)
+vendor/llama.cpp/build-android/bin/libggml.so: 1 file pushed, 0 skipped. 33.4 MB/s (645584 bytes in 0.018s)
+vendor/llama.cpp/build-android/bin/libllama-bench-impl.so: 1 file pushed, 0 skipped. 141.6 MB/s (4489712 bytes in 0.030s)
+vendor/llama.cpp/build-android/bin/libllama-cli-impl.so: 1 file pushed, 0 skipped. 118.0 MB/s (3226384 bytes in 0.026s)
+vendor/llama.cpp/build-android/bin/libllama-common.so: 1 file pushed, 0 skipped. 139.6 MB/s (83004864 bytes in 0.567s)
+vendor/llama.cpp/build-android/bin/libllama-server-impl.so: 1 file pushed, 0 skipped. 130.7 MB/s (52984784 bytes in 0.387s)
+vendor/llama.cpp/build-android/bin/libllama.so: 1 file pushed, 0 skipped. 136.4 MB/s (40728872 bytes in 0.285s)
+vendor/llama.cpp/build-android/bin/libmtmd.so: 1 file pushed, 0 skipped. 137.2 MB/s (21115832 bytes in 0.147s)
+10 files pushed, 0 skipped. 128.6 MB/s (218044920 bytes in 1.617s)
+# a1: -p 128 -n 64 -t 2,4,6,8  (models models/Llama-3.2-1B-Instruct-Q4_K_M.gguf, Fri Nov 27 23:12:18 +03 2026)
+waiting for the phone...
+vendor/llama.cpp/build-android/bin/llama-bench: 1 file pushed, 0 skipped. 21.8 MB/s (7256 bytes in 0.000s)
+vendor/llama.cpp/build-android/bin/libggml-base.so: 1 file pushed, 0 skipped. 285.7 MB/s (7027144 bytes in 0.023s)
+vendor/llama.cpp/build-android/bin/libggml-cpu.so: 1 file pushed, 0 skipped. 99.7 MB/s (4814488 bytes in 0.046s)
+vendor/llama.cpp/build-android/bin/libggml.so: 1 file pushed, 0 skipped. 232.4 MB/s (645584 bytes in 0.003s)
+vendor/llama.cpp/build-android/bin/libllama-bench-impl.so: 1 file pushed, 0 skipped. 184.7 MB/s (4489712 bytes in 0.023s)
+vendor/llama.cpp/build-android/bin/libllama-cli-impl.so: 1 file pushed, 0 skipped. 139.0 MB/s (3226384 bytes in 0.022s)
+vendor/llama.cpp/build-android/bin/libllama-common.so: 1 file pushed, 0 skipped. 159.9 MB/s (83004864 bytes in 0.495s)
+vendor/llama.cpp/build-android/bin/libllama-server-impl.so: 1 file pushed, 0 skipped. 130.0 MB/s (52984784 bytes in 0.389s)
+vendor/llama.cpp/build-android/bin/libllama.so: 1 file pushed, 0 skipped. 119.7 MB/s (40728872 bytes in 0.325s)
+vendor/llama.cpp/build-android/bin/libmtmd.so: 1 file pushed, 0 skipped. 149.6 MB/s (21115832 bytes in 0.135s)
+10 files pushed, 0 skipped. 135.6 MB/s (218044920 bytes in 1.534s)
+# a3: -p 128 -n 64 -t 8 -fa off,on  (models models/Llama-3.2-1B-Instruct-Q4_K_M.gguf, Fri Nov 27 23:12:48 +03 2026)
+| model                          |       size |     params | backend    | threads |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --: | --------------: | -------------------: |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       8 |   0 |           pp128 |         45.62 ± 1.43 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       8 |   0 |            tg64 |          8.25 ± 0.65 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       8 |   1 |           pp128 |         45.86 ± 2.48 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       8 |   1 |            tg64 |          8.77 ± 0.30 |
+
+build: 5e03bdd (1)
+vendor/llama.cpp/build-android/bin/llama-bench: 1 file pushed, 0 skipped. 27.6 MB/s (7256 bytes in 0.000s)
+vendor/llama.cpp/build-android/bin/libggml-base.so: 1 file pushed, 0 skipped. 243.8 MB/s (7027144 bytes in 0.027s)
+vendor/llama.cpp/build-android/bin/libggml-cpu.so: 1 file pushed, 0 skipped. 136.3 MB/s (4814488 bytes in 0.034s)
+vendor/llama.cpp/build-android/bin/libggml.so: 1 file pushed, 0 skipped. 261.6 MB/s (645584 bytes in 0.002s)
+vendor/llama.cpp/build-android/bin/libllama-bench-impl.so: 1 file pushed, 0 skipped. 129.2 MB/s (4489712 bytes in 0.033s)
+vendor/llama.cpp/build-android/bin/libllama-cli-impl.so: 1 file pushed, 0 skipped. 340.7 MB/s (3226384 bytes in 0.009s)
+vendor/llama.cpp/build-android/bin/libllama-common.so: 1 file pushed, 0 skipped. 153.5 MB/s (83004864 bytes in 0.516s)
+vendor/llama.cpp/build-android/bin/libllama-server-impl.so: 1 file pushed, 0 skipped. 127.4 MB/s (52984784 bytes in 0.397s)
+vendor/llama.cpp/build-android/bin/libllama.so: 1 file pushed, 0 skipped. 128.2 MB/s (40728872 bytes in 0.303s)
+vendor/llama.cpp/build-android/bin/libmtmd.so: 1 file pushed, 0 skipped. 159.5 MB/s (21115832 bytes in 0.126s)
+10 files pushed, 0 skipped. 136.4 MB/s (218044920 bytes in 1.524s)
+# a4: -p 512 -n 0 -t 8 -ub 128,256,512 -b 512,2048  (models models/Llama-3.2-1B-Instruct-Q4_K_M.gguf, Fri Nov 27 23:14:05 +03 2026)
+| model                          |       size |     params | backend    | threads | n_batch | n_ubatch |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | ------: | -------: | --------------: | -------------------: |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       8 |     512 |      128 |           pp512 |         47.34 ± 0.51 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       8 |     512 |      256 |           pp512 |         48.13 ± 0.53 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       8 |     512 |      512 |           pp512 |         49.17 ± 0.56 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       8 |    2048 |      128 |           pp512 |         48.48 ± 0.11 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       8 |    2048 |      256 |           pp512 |         48.72 ± 0.05 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       8 |    2048 |      512 |           pp512 |         49.35 ± 0.13 |
+
+build: 5e03bdd (1)
+vendor/llama.cpp/build-android/bin/llama-bench: 1 file pushed, 0 skipped. 21.5 MB/s (7256 bytes in 0.000s)
+vendor/llama.cpp/build-android/bin/libggml-base.so: 1 file pushed, 0 skipped. 244.7 MB/s (7027144 bytes in 0.027s)
+vendor/llama.cpp/build-android/bin/libggml-cpu.so: 1 file pushed, 0 skipped. 123.4 MB/s (4814488 bytes in 0.037s)
+vendor/llama.cpp/build-android/bin/libggml.so: 1 file pushed, 0 skipped. 247.0 MB/s (645584 bytes in 0.002s)
+vendor/llama.cpp/build-android/bin/libllama-bench-impl.so: 1 file pushed, 0 skipped. 123.3 MB/s (4489712 bytes in 0.035s)
+vendor/llama.cpp/build-android/bin/libllama-cli-impl.so: 1 file pushed, 0 skipped. 358.3 MB/s (3226384 bytes in 0.009s)
+vendor/llama.cpp/build-android/bin/libllama-common.so: 1 file pushed, 0 skipped. 153.7 MB/s (83004864 bytes in 0.515s)
+vendor/llama.cpp/build-android/bin/libllama-server-impl.so: 1 file pushed, 0 skipped. 131.7 MB/s (52984784 bytes in 0.384s)
+vendor/llama.cpp/build-android/bin/libllama.so: 1 file pushed, 0 skipped. 127.6 MB/s (40728872 bytes in 0.304s)
+vendor/llama.cpp/build-android/bin/libmtmd.so: 1 file pushed, 0 skipped. 147.3 MB/s (21115832 bytes in 0.137s)
+10 files pushed, 0 skipped. 135.4 MB/s (218044920 bytes in 1.536s)
+models/gguf/Qwen3.5-2B-Q4_K_M.gguf: 1 file pushed, 0 skipped. 29.9 MB/s (1312164800 bytes in 41.806s)
+models/recipes/Qwen3.5-2B-Q4_K_M-imml.gguf: 1 file pushed, 0 skipped. 30.1 MB/s (1312165024 bytes in 41.606s)
+models/recipes/Qwen3.5-2B-Q4_0-imml.gguf: 1 file pushed, 0 skipped. 31.1 MB/s (1239100576 bytes in 37.964s)
+models/recipes/Qwen3.5-2B-m-q40-hot.gguf: 1 file pushed, 0 skipped. 30.9 MB/s (1328229536 bytes in 40.929s)
+models/recipes/Qwen3.5-2B-IQ4_NL-imml.gguf: 1 file pushed, 0 skipped. 30.0 MB/s (1265970336 bytes in 40.199s)
+models/recipes/Qwen3.5-2B-Q3_K_M-imml.gguf: 1 file pushed, 0 skipped. 30.8 MB/s (1127803040 bytes in 34.923s)
+models/recipes/Qwen3.5-2B-Q2_K-imml.gguf: 1 file pushed, 0 skipped. 30.1 MB/s (990491808 bytes in 31.380s)
+# b: -p 128 -n 64 -t 8  (models models/Qwen3.5-2B-Q4_K_M.gguf,models/Qwen3.5-2B-Q4_K_M-imml.gguf,models/Qwen3.5-2B-Q4_0-imml.gguf,models/Qwen3.5-2B-m-q40-hot.gguf,models/Qwen3.5-2B-IQ4_NL-imml.gguf,models/Qwen3.5-2B-Q3_K_M-imml.gguf,models/Qwen3.5-2B-Q2_K-imml.gguf, Fri Nov 27 23:22:58 +03 2026)
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| qwen35 2B Q4_K - Medium        |   1.21 GiB |     1.94 B | CPU        |       8 |           pp128 |         27.86 ± 0.28 |
+| qwen35 2B Q4_K - Medium        |   1.21 GiB |     1.94 B | CPU        |       8 |            tg64 |          5.13 ± 0.07 |
+| qwen35 2B Q4_K - Medium        |   1.21 GiB |     1.94 B | CPU        |       8 |           pp128 |         26.50 ± 0.31 |
+| qwen35 2B Q4_K - Medium        |   1.21 GiB |     1.94 B | CPU        |       8 |            tg64 |          4.95 ± 0.04 |
+| qwen35 2B Q4_0                 |   1.14 GiB |     1.94 B | CPU        |       8 |           pp128 |         32.26 ± 0.25 |
+| qwen35 2B Q4_0                 |   1.14 GiB |     1.94 B | CPU        |       8 |            tg64 |          5.42 ± 0.04 |
+| qwen35 2B Q4_0                 |   1.23 GiB |     1.94 B | CPU        |       8 |           pp128 |         31.53 ± 1.54 |
+| qwen35 2B Q4_0                 |   1.23 GiB |     1.94 B | CPU        |       8 |            tg64 |          5.04 ± 0.01 |
+| qwen35 2B IQ4_NL - 4.5 bpw     |   1.17 GiB |     1.94 B | CPU        |       8 |           pp128 |         30.33 ± 0.07 |
+| qwen35 2B IQ4_NL - 4.5 bpw     |   1.17 GiB |     1.94 B | CPU        |       8 |            tg64 |          5.24 ± 0.02 |
+| qwen35 2B Q3_K - Medium        |   1.04 GiB |     1.94 B | CPU        |       8 |           pp128 |         14.26 ± 0.31 |
+| qwen35 2B Q3_K - Medium        |   1.04 GiB |     1.94 B | CPU        |       8 |            tg64 |          5.43 ± 0.03 |
+| qwen35 2B Q2_K - Medium        | 934.15 MiB |     1.94 B | CPU        |       8 |           pp128 |         12.90 ± 0.01 |
+| qwen35 2B Q2_K - Medium        | 934.15 MiB |     1.94 B | CPU        |       8 |            tg64 |          5.82 ± 0.02 |
+
+build: 5e03bdd (1)
+vendor/llama.cpp/build-android/bin/llama-bench: 1 file pushed, 0 skipped. 28.4 MB/s (7256 bytes in 0.000s)
+vendor/llama.cpp/build-android/bin/libggml-base.so: 1 file pushed, 0 skipped. 244.5 MB/s (7027144 bytes in 0.027s)
+vendor/llama.cpp/build-android/bin/libggml-cpu.so: 1 file pushed, 0 skipped. 128.9 MB/s (4814488 bytes in 0.036s)
+vendor/llama.cpp/build-android/bin/libggml.so: 1 file pushed, 0 skipped. 253.0 MB/s (645584 bytes in 0.002s)
+vendor/llama.cpp/build-android/bin/libllama-bench-impl.so: 1 file pushed, 0 skipped. 121.8 MB/s (4489712 bytes in 0.035s)
+vendor/llama.cpp/build-android/bin/libllama-cli-impl.so: 1 file pushed, 0 skipped. 359.5 MB/s (3226384 bytes in 0.009s)
+vendor/llama.cpp/build-android/bin/libllama-common.so: 1 file pushed, 0 skipped. 149.8 MB/s (83004864 bytes in 0.528s)
+vendor/llama.cpp/build-android/bin/libllama-server-impl.so: 1 file pushed, 0 skipped. 130.0 MB/s (52984784 bytes in 0.389s)
+vendor/llama.cpp/build-android/bin/libllama.so: 1 file pushed, 0 skipped. 127.1 MB/s (40728872 bytes in 0.306s)
+vendor/llama.cpp/build-android/bin/libmtmd.so: 1 file pushed, 0 skipped. 149.7 MB/s (21115832 bytes in 0.134s)
+10 files pushed, 0 skipped. 134.0 MB/s (218044920 bytes in 1.552s)
+models/gguf/Qwen3.5-4B-Q4_K_M.gguf: 1 file pushed, 0 skipped. 30.3 MB/s (2783446880 bytes in 87.645s)
+models/gguf/Phi-4-mini-instruct-Q4_K_M.gguf: 1 file pushed, 0 skipped. 29.9 MB/s (2493840704 bytes in 79.621s)
+models/gguf/gemma-4-E2B-it-Q4_K_M.gguf: 1 file pushed, 0 skipped. 29.9 MB/s (3427874752 bytes in 109.366s)
+# b: -p 128 -n 64 -t 8  (models models/Qwen3.5-4B-Q4_K_M.gguf,models/Phi-4-mini-instruct-Q4_K_M.gguf,models/gemma-4-E2B-it-Q4_K_M.gguf, Fri Nov 27 23:35:38 +03 2026)
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| qwen35 4B Q4_K - Medium        |   2.58 GiB |     4.33 B | CPU        |       8 |           pp128 |         10.97 ± 0.08 |
+| qwen35 4B Q4_K - Medium        |   2.58 GiB |     4.33 B | CPU        |       8 |            tg64 |          2.39 ± 0.02 |
+| phi3 3B Q4_K - Medium          |   2.31 GiB |     3.84 B | CPU        |       8 |           pp128 |         13.98 ± 0.03 |
+| phi3 3B Q4_K - Medium          |   2.31 GiB |     3.84 B | CPU        |       8 |            tg64 |          2.97 ± 0.06 |
+| gemma4 E2B Q4_K - Medium       |   3.18 GiB |     4.65 B | CPU        |       8 |           pp128 |         18.58 ± 2.80 |
+| gemma4 E2B Q4_K - Medium       |   3.18 GiB |     4.65 B | CPU        |       8 |            tg64 |          4.08 ± 0.03 |
+
+build: 5e03bdd (1)

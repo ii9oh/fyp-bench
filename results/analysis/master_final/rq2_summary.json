@@ -1,0 +1,652 @@
+{
+ "rescore": {
+  "runs": 30,
+  "rows": 27206,
+  "mismatches": 0,
+  "metadata_mismatches": 0
+ },
+ "sig_counts": {
+  "Q4_K_M": [
+   [
+    "qwen3.5-2b",
+    "cap:maths",
+    -9.8,
+    0.00015502681985416568
+   ],
+   [
+    "qwen3.5-2b",
+    "cap:multilingual",
+    -9.3,
+    0.0021100127482727715
+   ],
+   [
+    "gemma-4-e2b-it",
+    "cap:commonsense",
+    -5.0,
+    0.023212735366541892
+   ],
+   [
+    "phi-4-mini-instruct",
+    "cap:maths",
+    -11.0,
+    0.002940768754342571
+   ],
+   [
+    "phi-4-mini-instruct",
+    "cap:multilingual",
+    -13.3,
+    0.0012778370874002576
+   ]
+  ],
+  "Q4_K_M-imml": [],
+  "Q3_K_M-imml": [
+   [
+    "llama-3.2-1b-instruct",
+    "cap:maths",
+    -7.3,
+    0.005296798684250901
+   ],
+   [
+    "qwen3.5-2b",
+    "cap:maths",
+    -16.4,
+    3.88974029980308e-09
+   ],
+   [
+    "qwen3.5-2b",
+    "cap:multilingual",
+    -19.0,
+    2.68151758991423e-08
+   ],
+   [
+    "gemma-4-e2b-it",
+    "cap:commonsense",
+    -6.2,
+    0.018953392086531948
+   ],
+   [
+    "phi-4-mini-instruct",
+    "cap:maths",
+    -11.9,
+    0.0004950910806655884
+   ],
+   [
+    "phi-4-mini-instruct",
+    "cap:multilingual",
+    -14.4,
+    8.014356717467308e-05
+   ]
+  ],
+  "Q2_K-imml": [
+   [
+    "llama-3.2-1b-instruct",
+    "cap:maths",
+    -21.8,
+    2.388824720191372e-22
+   ],
+   [
+    "llama-3.2-1b-instruct",
+    "cap:multilingual",
+    -15.3,
+    5.704453576171886e-10
+   ],
+   [
+    "qwen3.5-2b",
+    "cap:knowledge",
+    -17.0,
+    9.041630359665764e-05
+   ],
+   [
+    "qwen3.5-2b",
+    "cap:commonsense",
+    -15.5,
+    1.2312255016951653e-06
+   ],
+   [
+    "qwen3.5-2b",
+    "cap:maths",
+    -17.3,
+    7.328520998677175e-10
+   ],
+   [
+    "qwen3.5-2b",
+    "cap:multilingual",
+    -17.0,
+    4.3181025843066504e-07
+   ],
+   [
+    "gemma-4-e2b-it",
+    "cap:commonsense",
+    -19.5,
+    3.093344637566077e-11
+   ],
+   [
+    "phi-4-mini-instruct",
+    "cap:commonsense",
+    -13.0,
+    7.3602437676609e-08
+   ],
+   [
+    "phi-4-mini-instruct",
+    "cap:maths",
+    -25.2,
+    1.9029222642075183e-12
+   ],
+   [
+    "phi-4-mini-instruct",
+    "cap:multilingual",
+    -28.3,
+    6.435268984361642e-12
+   ]
+  ]
+ },
+ "findings": [
+  "**Two separate results at 4 bits: Q4_K_M-imml shows no Holm-significant loss against the anchor (F16 or Q8_0) on any capability of any model (one uncorrected p < 0.05: Phi-4-mini multilingual -7.2 [-13.7, -0.6]), while stock Q4_K_M shows 5 Holm-significant losses. Tested directly per capability (Holm over 4 capabilities), stock vs imatrix differs detectably only for Qwen3.5 2B maths (overall, uncorrected p < 0.05: 4 of 5 models, all gains; Extras finding 2).** Q4_K_M-imml: 0 of 20 model \u00d7 capability tests are Holm-significant (\u0394 from -7.2 points, Phi-4-mini multilingual, to +3.5, Llama 3.2 1B knowledge; smallest Holm p 0.38; uncorrected p < 0.05 only for Phi-4-mini multilingual -7.2, p 0.047). Stock Q4_K_M (no imatrix): 5 Holm-significant losses: Qwen3.5 2B maths -9.8 (Holm p 1.6e-04); Qwen3.5 2B multilingual -9.3 (Holm p 0.0021); Gemma 4 E2B commonsense -5.0 (Holm p 0.023); Phi-4-mini maths -11.0 (Holm p 0.0029); Phi-4-mini multilingual -13.3 (Holm p 0.0013). Direct test stock \u2192 Q4_K_M-imml (own item sets; Holm over the 4 capabilities of each model): Holm-significant only for Qwen3.5 2B maths (+9.8 points, 25/69, Holm p 2.5e-05); for the other stock losses the stock-vs-imatrix difference is not detectable (Qwen3.5 2B multilingual +6.0 [+1.3, +10.7], 17/35, p 0.018, Holm p 0.053; Gemma 4 E2B commonsense +4.2 [+1.0, +7.5], 14/31, p 0.016, Holm p 0.064; Phi-4-mini maths +5.7 [+0.6, +10.8], 9/21, p 0.043, Holm p 0.17; Phi-4-mini multilingual +6.1 [+0.2, +11.9], 9/20, p 0.061, Holm p 0.18 \u2014 the CI excludes 0 although p \u2265 0.05: borderline), so the contrast between a significant and a non-significant verdict against the anchor does not by itself show that the imatrix is better. The imatrix calibration text (`data/quant/calib_ml.txt`) contains ARC-train, HellaSwag-train and GSM8K-train material (docs/QUANT_RECIPES.md), i.e. in-domain for commonsense, maths and multilingual. Under capped = wrong the Qwen3.5 2B maths gain stays Holm-significant on all 450 items (27/71, Holm p 4.0e-05) but not on the 210-item common set (15/33, Holm p 0.053; RQ3 stock-vs-imatrix caveat). The Q8_0 anchors (Gemma 4 E2B, Phi-4-mini, Qwen3.5 4B) are themselves 8-bit files. \"No detectable difference\" is not proof of none (detection limits: Table RQ2-26). Source: `results/quant/acc/mac-<model>-<variant>{,-mc,-math30}.jsonl` (25 core-ladder runs); Tables RQ2-3, -7, -11, -15, -19.",
+  "**Along the imatrix ladder (rule R1; own item sets: 1,050 items for Llama 3.2 1B and Qwen3.5 2B, 810 for the others), maths is the first capability to lose significantly for Llama 3.2 1B, Qwen3.5 2B, Phi-4-mini (with multilingual tied for Qwen3.5 2B, Phi-4-mini; maths alone for Llama 3.2 1B); for Gemma 4 E2B it is commonsense; Qwen3.5 4B has none.** The Gemma 4 E2B and Qwen3.5 4B anchors ran on the Mac CPU, which may shrink their measured maths losses (limitation 1). The item sets differ from RQ3 (common 810-item set), so the Llama 3.2 1B and Qwen3.5 2B numbers here differ from RQ3's. First Holm-significant loss: Llama 3.2 1B at Q3_K_M-imml: maths -7.3 (58/25, Holm p 0.0053); Qwen3.5 2B at Q3_K_M-imml: maths -16.4 (107/33, Holm p 3.9e-09), multilingual -19.0 (75/18, Holm p 2.7e-08); Gemma 4 E2B at Q3_K_M-imml: commonsense -6.2 (41/16, Holm p 0.019); Phi-4-mini at Q3_K_M-imml: maths -11.9 (31/6, Holm p 5.0e-04), multilingual -14.4 (30/4, Holm p 8.0e-05). Gemma 4 E2B maths has no Holm-significant loss even at Q2_K-imml under lenient scoring (-9.0 [-15.8, -2.1], 37/18, n 210, p 0.014, Holm p 0.19; Holm-significant under strict scoring, Holm p 0.049). On the 810 set (n 210) Llama 3.2 1B Q3_K_M-imml maths is no longer Holm-significant (-7.1, Holm p 0.077). Source: `results/quant/acc/mac-<model>-<variant>{,-mc,-math30}.jsonl` (25 core-ladder runs); Tables RQ2-3, -7, -11, -15, -19, -22; Figure RQ2-2.",
+  "**Knowledge (MMLU) had the fewest Holm-significant losses (1 of 20; commonsense 5, maths 8, multilingual 7); this may partly reflect power (n = 200 vs 400) and answer format; it is not evidence of robustness.** Knowledge tests have n = 200 against commonsense n = 400, and MC answers are a single constrained letter while maths is generated reasoning under a 512-token cap. At Q2_K-imml the knowledge losses (-17.0 to -3.5, mean -10.0 points) are similar in size to the commonsense losses (-19.5 to -4.5, mean -11.7). 1 of 20 knowledge tests is Holm-significant: Qwen3.5 2B Q2_K-imml (-17.0 points, 46/12, n 200, Holm p 9.0e-05). Above 2 bits the knowledge \u0394 ranges from -4.5 to +6.5 points. Uncorrected p < 0.05 but not after Holm: Llama 3.2 1B Q3_K_M-imml +6.5 (p 0.047, Holm 0.45); Llama 3.2 1B Q2_K-imml -11.0 (p 0.0054, Holm 0.07); Qwen3.5 4B Q2_K-imml -11.0 (p 0.0046, Holm 0.073). With n = 200 the Newcombe 95 % CIs of these \u0394 have half-widths of 2.9\u20137.5 points, so knowledge losses of a few points cannot be ruled out. Source: `results/quant/acc/mac-<model>-<variant>{,-mc,-math30}.jsonl` (25 core-ladder runs); Tables RQ2-3, -7, -11, -15, -19.",
+  "**Q2_K-imml is where most damage appears (10 of 20 tests Holm-significant), but not for Qwen3.5 4B.** Holm-significant capabilities at Q2_K-imml: Llama 3.2 1B 2/4; Qwen3.5 2B 4/4; Gemma 4 E2B 1/4; Phi-4-mini 3/4; Qwen3.5 4B 0/4. The largest loss is Phi-4-mini multilingual (-28.3 points, 54/3, n 180, Holm p 6.4e-12). Qwen3.5 4B has no Holm-significant loss at any version; its smallest Holm p is at Q2_K-imml knowledge (-11.0 points, 39/17, n 200, Holm p 0.073). Its anchor maths covers 116 of 210 items (no MGSM th, bn, sw), which lowers power and leaves out bn, sw, the two lowest-scoring MGSM languages of every other Qwen3.5 4B version (Table RQ2-18). Source: `results/quant/acc/mac-<model>-<variant>{,-mc,-math30}.jsonl` (25 core-ladder runs); Tables RQ2-3, -7, -11, -15, -19.",
+  "**The scoring rule changes 1 of 80 Holm verdicts on the own item sets and 2 of 80 on the common 810-item set** (own item sets: Gemma 4 E2B Q2_K-imml maths: 37/18 lenient, Holm p 0.19 lenient, 0.049 strict, 0.12 capped = wrong; 810-item set: Qwen3.5 2B Q4_K_M (stock) multilingual: 26/8 lenient, Holm p 0.026 lenient, 0.085 strict, 0.085 capped = wrong; Gemma 4 E2B Q2_K-imml maths: 37/18 lenient, Holm p 0.19 lenient, 0.049 strict, 0.12 capped = wrong; each is a borderline case at the 0.05 line, not a substantive difference between the rules), and 9 of 128 uncorrected GSM8K / per-language verdicts (n = 30 or 50 each; listed under Table RQ2-24). The largest rule effect is Qwen3.5 2B Q2_K-imml maths: \u0394 -17.3 points lenient, -18.2 strict, -29.8 capped = wrong; significant under all three rules. Source: `finish_reason`, `output_text` and `correct` in `results/quant/acc/mac-<model>-<variant>{,-mc,-math30}.jsonl` (25 core-ladder runs); Tables RQ2-23, -24.",
+  "**Per-language results are underpowered.** With exact McNemar, p < 0.05 needs at least 6 one-directional discordant pairs, so the smallest loss that can reach significance is 20 points at n = 30 (810 set; Gemma, Phi, Qwen 4B), 23.1 points at n = 26 (Qwen3.5 4B ja) and 12 points at n = 50 (Llama, Qwen 2B). The observed per-language \u0394 CIs have a median half-width of 17.0 points at n = 30, 17.9 at n = 26 (4 tests) and 12.8 at n = 50. Source: `rq2_tests_vs_anchor.csv`; Table RQ2-26."
+ ],
+ "changes": [
+  [
+   "raw",
+   "llama-3.2-1b-instruct",
+   [
+    "Q2_K-imml",
+    "lang:th"
+   ],
+   {
+    "lenient": {
+     "delta": -0.12,
+     "b": 7,
+     "c": 1,
+     "p": 0.0703125,
+     "p_holm": null
+    },
+    "strict": {
+     "delta": -0.16,
+     "b": 8,
+     "c": 0,
+     "p": 0.0078125,
+     "p_holm": null
+    },
+    "capped_wrong": {
+     "delta": -0.16,
+     "b": 8,
+     "c": 0,
+     "p": 0.0078125,
+     "p_holm": null
+    }
+   }
+  ],
+  [
+   "raw",
+   "qwen3.5-2b",
+   [
+    "Q4_K_M",
+    "lang:ja"
+   ],
+   {
+    "lenient": {
+     "delta": -0.16,
+     "b": 12,
+     "c": 4,
+     "p": 0.076812744140625,
+     "p_holm": null
+    },
+    "strict": {
+     "delta": -0.18,
+     "b": 12,
+     "c": 3,
+     "p": 0.03515625,
+     "p_holm": null
+    },
+    "capped_wrong": {
+     "delta": -0.18,
+     "b": 12,
+     "c": 3,
+     "p": 0.03515625,
+     "p_holm": null
+    }
+   }
+  ],
+  [
+   "raw",
+   "qwen3.5-2b",
+   [
+    "Q3_K_M-imml",
+    "lang:zh"
+   ],
+   {
+    "lenient": {
+     "delta": -0.18,
+     "b": 12,
+     "c": 3,
+     "p": 0.03515625,
+     "p_holm": null
+    },
+    "strict": {
+     "delta": -0.14,
+     "b": 10,
+     "c": 3,
+     "p": 0.09228515625,
+     "p_holm": null
+    },
+    "capped_wrong": {
+     "delta": -0.14,
+     "b": 10,
+     "c": 3,
+     "p": 0.09228515625,
+     "p_holm": null
+    }
+   }
+  ],
+  [
+   "raw",
+   "qwen3.5-2b",
+   [
+    "Q3_K_M-imml",
+    "lang:sw"
+   ],
+   {
+    "lenient": {
+     "delta": -0.08,
+     "b": 7,
+     "c": 3,
+     "p": 0.34375,
+     "p_holm": null
+    },
+    "strict": {
+     "delta": -0.14,
+     "b": 7,
+     "c": 0,
+     "p": 0.015625,
+     "p_holm": null
+    },
+    "capped_wrong": {
+     "delta": -0.14,
+     "b": 7,
+     "c": 0,
+     "p": 0.015625,
+     "p_holm": null
+    }
+   }
+  ],
+  [
+   "raw",
+   "qwen3.5-2b",
+   [
+    "Q2_K-imml",
+    "lang:en"
+   ],
+   {
+    "lenient": {
+     "delta": -0.2,
+     "b": 14,
+     "c": 4,
+     "p": 0.0308837890625,
+     "p_holm": null
+    },
+    "strict": {
+     "delta": -0.14,
+     "b": 14,
+     "c": 7,
+     "p": 0.18924713134765625,
+     "p_holm": null
+    },
+    "capped_wrong": {
+     "delta": -0.16,
+     "b": 15,
+     "c": 7,
+     "p": 0.13380050659179688,
+     "p_holm": null
+    }
+   }
+  ],
+  [
+   "raw",
+   "qwen3.5-2b",
+   [
+    "Q2_K-imml",
+    "lang:zh"
+   ],
+   {
+    "lenient": {
+     "delta": -0.1,
+     "b": 12,
+     "c": 7,
+     "p": 0.359283447265625,
+     "p_holm": null
+    },
+    "strict": {
+     "delta": -0.06,
+     "b": 9,
+     "c": 6,
+     "p": 0.60723876953125,
+     "p_holm": null
+    },
+    "capped_wrong": {
+     "delta": -0.28,
+     "b": 17,
+     "c": 3,
+     "p": 0.0025768280029296875,
+     "p_holm": null
+    }
+   }
+  ],
+  [
+   "raw",
+   "qwen3.5-2b",
+   [
+    "Q2_K-imml",
+    "lang:th"
+   ],
+   {
+    "lenient": {
+     "delta": -0.14,
+     "b": 11,
+     "c": 4,
+     "p": 0.11846923828125,
+     "p_holm": null
+    },
+    "strict": {
+     "delta": -0.24,
+     "b": 14,
+     "c": 2,
+     "p": 0.004180908203125,
+     "p_holm": null
+    },
+    "capped_wrong": {
+     "delta": -0.28,
+     "b": 15,
+     "c": 1,
+     "p": 0.000518798828125,
+     "p_holm": null
+    }
+   }
+  ],
+  [
+   "holm",
+   "gemma-4-e2b-it",
+   [
+    "Q2_K-imml",
+    "cap:maths"
+   ],
+   {
+    "lenient": {
+     "delta": -0.09047619047619047,
+     "b": 37,
+     "c": 18,
+     "p": 0.014453833533827731,
+     "p_holm": 0.1878998359397605
+    },
+    "strict": {
+     "delta": -0.1,
+     "b": 35,
+     "c": 14,
+     "p": 0.003801654409748778,
+     "p_holm": 0.049421507326734115
+    },
+    "capped_wrong": {
+     "delta": -0.09047619047619047,
+     "b": 34,
+     "c": 15,
+     "p": 0.009399241523873059,
+     "p_holm": 0.12219013981034976
+    }
+   }
+  ],
+  [
+   "raw",
+   "phi-4-mini-instruct",
+   [
+    "Q3_K_M-imml",
+    "lang:sw"
+   ],
+   {
+    "lenient": {
+     "delta": -0.2,
+     "b": 7,
+     "c": 1,
+     "p": 0.0703125,
+     "p_holm": null
+    },
+    "strict": {
+     "delta": -0.23333333333333334,
+     "b": 8,
+     "c": 1,
+     "p": 0.0390625,
+     "p_holm": null
+    },
+    "capped_wrong": {
+     "delta": -0.23333333333333334,
+     "b": 8,
+     "c": 1,
+     "p": 0.0390625,
+     "p_holm": null
+    }
+   }
+  ],
+  [
+   "raw",
+   "qwen3.5-4b",
+   [
+    "Q2_K-imml",
+    "lang:en"
+   ],
+   {
+    "lenient": {
+     "delta": -0.1,
+     "b": 5,
+     "c": 2,
+     "p": 0.453125,
+     "p_holm": null
+    },
+    "strict": {
+     "delta": -0.2,
+     "b": 6,
+     "c": 0,
+     "p": 0.03125,
+     "p_holm": null
+    },
+    "capped_wrong": {
+     "delta": -0.2,
+     "b": 6,
+     "c": 0,
+     "p": 0.03125,
+     "p_holm": null
+    }
+   }
+  ]
+ ],
+ "power": {
+  "m_min": 6
+ },
+ "cluster_bootstrap_W3a": {
+  "losses_per_version": {
+   "lenient:Q4_K_M": [
+    5,
+    5,
+    20,
+    0
+   ],
+   "lenient:Q4_K_M-imml": [
+    0,
+    0,
+    20,
+    0
+   ],
+   "lenient:Q3_K_M-imml": [
+    6,
+    7,
+    20,
+    0
+   ],
+   "lenient:Q2_K-imml": [
+    10,
+    10,
+    20,
+    0
+   ],
+   "strict:Q4_K_M": [
+    5,
+    5,
+    20,
+    0
+   ],
+   "strict:Q4_K_M-imml": [
+    0,
+    0,
+    20,
+    0
+   ],
+   "strict:Q3_K_M-imml": [
+    6,
+    7,
+    20,
+    1
+   ],
+   "strict:Q2_K-imml": [
+    11,
+    10,
+    20,
+    0
+   ],
+   "capped_wrong:Q4_K_M": [
+    5,
+    5,
+    20,
+    0
+   ],
+   "capped_wrong:Q4_K_M-imml": [
+    0,
+    0,
+    20,
+    0
+   ],
+   "capped_wrong:Q3_K_M-imml": [
+    6,
+    7,
+    20,
+    1
+   ],
+   "capped_wrong:Q2_K-imml": [
+    10,
+    10,
+    20,
+    0
+   ]
+  },
+  "boot": 200000,
+  "boundary_halfwidth": 0.01,
+  "n_tests_clustered": 168,
+  "n_tests_in_families": 336,
+  "n_families_per_rule": 7,
+  "duplicate_own_set_models": [
+   "gemma-4-e2b-it",
+   "phi-4-mini-instruct",
+   "qwen3.5-4b"
+  ],
+  "verdict_changes": 8,
+  "verdict_changes_lenient": 3,
+  "verdict_changes_boundary": 3,
+  "verdict_changes_lenient_boundary": 1,
+  "n_lost": 4,
+  "boundary_unchanged": 3,
+  "boundary_unchanged_lenient": 1,
+  "max_mc_se_p": 0.0011173666894245598,
+  "changes": [
+   {
+    "rule": "lenient",
+    "item_set": "own_full_set",
+    "model": "llama-3.2-1b-instruct",
+    "variant": "Q3_K_M-imml",
+    "stratum": "cap:multilingual",
+    "p_holm_mcnemar": 0.09499076801876072,
+    "p_holm_cluster": 0.024569877150614247,
+    "boundary": false
+   },
+   {
+    "rule": "lenient",
+    "item_set": "COMMON810",
+    "model": "llama-3.2-1b-instruct",
+    "variant": "Q3_K_M-imml",
+    "stratum": "cap:maths",
+    "p_holm_mcnemar": 0.07701995968818665,
+    "p_holm_cluster": 0.045599772001139995,
+    "boundary": true
+   },
+   {
+    "rule": "lenient",
+    "item_set": "COMMON810",
+    "model": "qwen3.5-2b",
+    "variant": "Q4_K_M",
+    "stratum": "cap:multilingual",
+    "p_holm_mcnemar": 0.026415500789880753,
+    "p_holm_cluster": 0.102159489202554,
+    "boundary": false
+   },
+   {
+    "rule": "strict",
+    "item_set": "own_full_set",
+    "model": "llama-3.2-1b-instruct",
+    "variant": "Q3_K_M-imml",
+    "stratum": "cap:multilingual",
+    "p_holm_mcnemar": 0.13809347682399675,
+    "p_holm_cluster": 0.04159979200104,
+    "boundary": true
+   },
+   {
+    "rule": "strict",
+    "item_set": "COMMON810",
+    "model": "qwen3.5-2b",
+    "variant": "Q4_K_M",
+    "stratum": "cap:maths",
+    "p_holm_mcnemar": 0.014504910141113214,
+    "p_holm_cluster": 0.0782996085019575,
+    "boundary": false
+   },
+   {
+    "rule": "strict",
+    "item_set": "COMMON810",
+    "model": "gemma-4-e2b-it",
+    "variant": "Q2_K-imml",
+    "stratum": "cap:maths",
+    "p_holm_mcnemar": 0.049421507326734115,
+    "p_holm_cluster": 0.21904890475547625,
+    "boundary": false
+   },
+   {
+    "rule": "capped_wrong",
+    "item_set": "own_full_set",
+    "model": "llama-3.2-1b-instruct",
+    "variant": "Q3_K_M-imml",
+    "stratum": "cap:multilingual",
+    "p_holm_mcnemar": 0.13809347682399675,
+    "p_holm_cluster": 0.04159979200104,
+    "boundary": true
+   },
+   {
+    "rule": "capped_wrong",
+    "item_set": "COMMON810",
+    "model": "qwen3.5-2b",
+    "variant": "Q4_K_M",
+    "stratum": "cap:maths",
+    "p_holm_mcnemar": 0.014504910141113214,
+    "p_holm_cluster": 0.0782996085019575,
+    "boundary": false
+   }
+  ],
+  "sd_ratio_lenient": [
+   0.8031178568009782,
+   1.0428816594944545,
+   1.4040708357524692
+  ],
+  "sd_ratio_all": [
+   0.7606493414419516,
+   1.0264649615959736,
+   1.4040708357524692
+  ]
+ }
+}

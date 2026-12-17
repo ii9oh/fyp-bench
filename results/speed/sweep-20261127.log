@@ -1,0 +1,31 @@
+vendor/llama.cpp/build-android/bin/llama-bench: 1 file pushed, 0 skipped. 28.8 MB/s (7256 bytes in 0.000s)
+vendor/llama.cpp/build-android/bin/libggml-base.so: 1 file pushed, 0 skipped. 244.4 MB/s (7027144 bytes in 0.027s)
+vendor/llama.cpp/build-android/bin/libggml-cpu.so: 1 file pushed, 0 skipped. 133.3 MB/s (4814488 bytes in 0.034s)
+vendor/llama.cpp/build-android/bin/libggml.so: 1 file pushed, 0 skipped. 258.4 MB/s (645584 bytes in 0.002s)
+vendor/llama.cpp/build-android/bin/libllama-bench-impl.so: 1 file pushed, 0 skipped. 129.1 MB/s (4489712 bytes in 0.033s)
+vendor/llama.cpp/build-android/bin/libllama-cli-impl.so: 1 file pushed, 0 skipped. 376.5 MB/s (3226384 bytes in 0.008s)
+vendor/llama.cpp/build-android/bin/libllama-common.so: 1 file pushed, 0 skipped. 163.6 MB/s (83004864 bytes in 0.484s)
+vendor/llama.cpp/build-android/bin/libllama-server-impl.so: 1 file pushed, 0 skipped. 134.4 MB/s (52984784 bytes in 0.376s)
+vendor/llama.cpp/build-android/bin/libllama.so: 1 file pushed, 0 skipped. 131.2 MB/s (40728872 bytes in 0.296s)
+vendor/llama.cpp/build-android/bin/libmtmd.so: 1 file pushed, 0 skipped. 160.5 MB/s (21115832 bytes in 0.126s)
+10 files pushed, 0 skipped. 141.3 MB/s (218044920 bytes in 1.472s)
+# a1: -p 128 -n 64 -t 2,4,6,8  (models models/Llama-3.2-1B-Instruct-Q4_K_M.gguf, Fri Nov 27 23:09:27 +03 2026)
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       2 |           pp128 |         15.60 ± 0.42 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       2 |            tg64 |          7.50 ± 0.18 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       4 |           pp128 |         28.27 ± 0.06 |
+adb: no devices/emulators found
+adb: no devices/emulators found
+adb: error: failed to get feature set: no devices/emulators found
+adb: no devices/emulators found
+adb: no devices/emulators found
+adb: error: failed to get feature set: no devices/emulators found
+adb: no devices/emulators found
+adb: no devices/emulators found
+adb: no devices/emulators found
+adb: error: failed to get feature set: no devices/emulators found
+adb: no devices/emulators found
+adb: no devices/emulators found
+adb: error: failed to get feature set: no devices/emulators found
+adb: no devices/emulators found

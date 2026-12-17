@@ -1,0 +1,21 @@
+# Evidence files are stored byte-for-byte: no line-ending normalisation.
+# data/items/manifest.json, models/**/SHA256SUMS, RQ4_PROTOCOL.sha256 and the
+# analysis scripts check SHA-256 hashes of these files, and the CSVs written by
+# Python's csv module use CRLF. Never let git rewrite them.
+data/**      -text
+requests/**  -text
+plans/**     -text
+results/**   -text
+models/**    -text
+
+# Binary blobs (only the small imatrix files are tracked; see .gitignore).
+*.gguf  binary
+*.png   binary
+*.pdf   binary
+*.numbers binary
+
+# Keep GitHub's language bar and PR diffs about the code, not the evidence.
+results/**   linguist-generated=true
+requests/**  linguist-generated=true
+data/**      linguist-generated=true
+plans/**     linguist-generated=true

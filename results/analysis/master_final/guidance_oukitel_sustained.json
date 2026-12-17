@@ -1,0 +1,25 @@
+{
+ "ratio_min": 0.7123198451999737,
+ "ratio_max": 0.9494961267623917,
+ "n_runs": 9,
+ "power_modes": [
+  "test",
+  "unplugged"
+ ],
+ "qwen2b_ratios": [
+  [
+   0.8951891075213787,
+   "unplugged"
+  ],
+  [
+   0.9494961267623917,
+   "test"
+  ]
+ ],
+ "qwen2b_picks_tg64": {
+  "Q4_K_M": 5.14,
+  "Q3_K_M-imml": 5.39,
+  "Q2_K-imml": 5.85
+ },
+ "floor": 5.0
+}

@@ -1,0 +1,81 @@
+0.00.807.880 W model has unused tensor blk.32.attn_norm.weight (size = 10240 bytes) -- ignoring
+0.00.807.887 W model has unused tensor blk.32.post_attention_norm.weight (size = 10240 bytes) -- ignoring
+0.00.807.892 W model has unused tensor blk.32.attn_q.weight (size = 11796480 bytes) -- ignoring
+0.00.807.894 W model has unused tensor blk.32.attn_k.weight (size = 1474560 bytes) -- ignoring
+0.00.807.897 W model has unused tensor blk.32.attn_v.weight (size = 2150400 bytes) -- ignoring
+0.00.807.904 W model has unused tensor blk.32.attn_output.weight (size = 5898240 bytes) -- ignoring
+0.00.807.906 W model has unused tensor blk.32.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.00.807.908 W model has unused tensor blk.32.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.00.807.910 W model has unused tensor blk.32.ffn_gate.weight (size = 13271040 bytes) -- ignoring
+0.00.807.912 W model has unused tensor blk.32.ffn_down.weight (size = 19353600 bytes) -- ignoring
+0.00.807.914 W model has unused tensor blk.32.ffn_up.weight (size = 13271040 bytes) -- ignoring
+0.00.807.918 W model has unused tensor blk.32.nextn.eh_proj.weight (size = 7372800 bytes) -- ignoring
+0.00.807.920 W model has unused tensor blk.32.nextn.enorm.weight (size = 10240 bytes) -- ignoring
+0.00.807.922 W model has unused tensor blk.32.nextn.hnorm.weight (size = 10240 bytes) -- ignoring
+0.00.807.929 W model has unused tensor blk.32.nextn.shared_head_norm.weight (size = 10240 bytes) -- ignoring
+0.02.969.791 I cmn          init: llama threadpool init, n_threads = 4
+0.02.969.845 I 
+0.02.969.877 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | LLAMAFILE = 1 | ACCELERATE = 1 | REPACK = 1 | 
+0.02.969.880 I compute_imatrix: tokenizing the input ..
+0.03.010.092 I compute_imatrix: tokenization took 40.208 ms
+0.03.010.103 I compute_imatrix: computing over 64 chunks, n_ctx=512, batch_size=2048, n_seq=4
+0.18.981.125 I compute_imatrix: 15.97 seconds per pass - ETA 4.25 minutes
+[1]2.8024,[2]5.3724,[3]5.8819,[4]5.8702,[5]5.5336,[6]5.5226,[7]5.5496,[8]5.3580,0.49.214.781 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+0.49.214.782 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+0.49.227.568 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+0.49.228.051 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+0.49.228.698 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+0.49.228.804 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+[9]4.6009,[10]4.5426,[11]4.6085,[12]4.6685,[13]4.8686,[14]4.9014,[15]4.9470,[16]5.1129,1.49.909.723 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+1.49.909.725 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+1.49.924.621 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+1.49.925.139 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+1.49.925.892 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+1.49.926.026 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+[17]5.2726,[18]5.2224,[19]5.1127,[20]5.1094,[21]5.0626,[22]5.0712,[23]5.1224,[24]5.0712,[25]5.1423,[26]5.0761,[27]5.0893,[28]5.0797,2.55.835.970 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+2.55.835.971 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+2.55.850.914 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+2.55.851.402 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+2.55.852.092 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+2.55.852.201 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+[29]4.9623,[30]4.9667,[31]4.8848,[32]4.8302,[33]4.9172,[34]4.9030,[35]4.8260,[36]4.8523,3.54.428.826 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+3.54.428.828 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+3.54.442.613 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+3.54.443.077 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+3.54.443.724 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+3.54.443.830 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+[37]4.8844,[38]4.9542,[39]4.9823,[40]5.0784,[41]5.0555,[42]5.0597,[43]5.0512,[44]5.0702,[45]5.0427,[46]5.0738,[47]5.1637,[48]5.1912,5.00.382.893 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+5.00.382.895 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+5.00.399.027 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+5.00.399.486 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+5.00.400.134 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+5.00.400.241 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+[49]5.2105,[50]5.2265,[51]5.2490,[52]5.2638,[53]5.2193,[54]5.1905,[55]5.1931,[56]5.2454,6.03.566.590 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+6.03.566.592 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+6.03.581.179 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+6.03.581.640 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+6.03.582.287 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+6.03.582.396 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+[57]5.2586,[58]5.3291,[59]5.3409,[60]5.3688,[61]5.3694,[62]5.3560,[63]5.4069,[64]5.4091,
+Final estimate: PPL = 5.4091 +/- 0.10529
+6.41.447.287 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+6.41.447.288 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+6.41.601.370 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+6.41.601.807 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+6.41.602.416 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+6.41.602.516 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+

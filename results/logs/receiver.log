@@ -1,0 +1,9 @@
+receiver_url:   http://192.168.100.70:8765/upload
+receiver_token: Flvn_jw5l_PWURPvxqqn2Q
+saving to /Users/sohaib/Desktop/APU/Semester 2/RMCE/final assignment/fyp-bench/results/app_inbox  (Ctrl-C to stop)
+192.168.100.6 - - [26/Oct/2026 22:14:15] saved 20261026-134927-android-llama-3.2-1b-instruct-Q4_K_M.jsonl (56166 bytes, 30 lines)
+192.168.100.6 - - [26/Oct/2026 22:14:15] "PUT /upload?name=20261026-134927-android-llama-3.2-1b-instruct-Q4_K_M.jsonl HTTP/1.1" 201 -
+192.168.100.6 - - [26/Oct/2026 22:14:15] saved 20261026-134927-android-llama-3.2-1b-instruct-Q4_K_M.meta.json (10089 bytes, 1 lines)
+192.168.100.6 - - [26/Oct/2026 22:14:15] "PUT /upload?name=20261026-134927-android-llama-3.2-1b-instruct-Q4_K_M.meta.json HTTP/1.1" 201 -
+192.168.100.6 - - [26/Oct/2026 22:14:15] saved 20261026-134927-android-llama-3.2-1b-instruct-Q4_K_M.samples.jsonl (825956 bytes, 2608 lines)
+192.168.100.6 - - [26/Oct/2026 22:14:15] "PUT /upload?name=20261026-134927-android-llama-3.2-1b-instruct-Q4_K_M.samples.jsonl HTTP/1.1" 201 -

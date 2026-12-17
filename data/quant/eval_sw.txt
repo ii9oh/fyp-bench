@@ -1,0 +1,37 @@
+Maelezo: Mary ana kumia kumia 10 mabati ya mwezi kwa mazingira ya kigomo. Kila mabati inahitaji 8 mwezi na ana kumia 50 mwezi kutoka kwa mwezi wa mazingira yake. Ikiwa ni 10 mabati, ni mwezi wote wa mwezi wanaotumika?
+Jibu: Ana kumia 10*8=80 mwezi kwa mabati
+Hivyo ana kumia 80-50=30 mwezi zote
+Jibu ni 30.
+
+Masho: Ivory na Brayan wanapataa shule kwa kazi za shule na kufika kwa muda mrefu. Wanapataa kofaa kubwa ili kuwa na mchakato wa kufika. Ikiwa Brayan anapataa kofaa mbili kwa kila kofaa kama Ivory, na Brayan anapataa 4 kofaa kila siku, angalia kumbukumbu ya kila kofaa wote wote wanaotataa katika 5 siku.
+Jibu: Ikiwa Brayan anapataa 4 kofaa kila siku, mbili kwa kila kofaa kama Ivory, basi Ivory anapataa 4/2 = 2 kofaa kila siku.
+Kumbuka, wanataa 4+2 = 6 kofaa kila siku.
+Katika 5 siku, wanataa 5*6 = 30 kofaa kumbukumbu wote wote.
+Jibu ni 30.
+
+Maelezo: Carla inua chakula kwa watu wawili, Anna na Billy. Inawanya kwa kila mtu kuwa na muda sawa wa kufanya. Kufuta chakula inapiga 3 dakika kwa kila kama, kuzalisha chakula inapiga 2 dakika kwa kila chakula, na kufanya kazi ya kufungua inapiga 9 dakika kwa kila kazi. Ikiwa Anna inafanya kufuta chakula kwa 10 kama na Billy inafanya kazi ya kufungua kwa miaka 2, jinsi inahitaji Billy kuwa na chakula zote zote kwa kila chakula ili kuwa na muda sawa wa kufanya chakula?
+Jibu: Kwanza, angalia muda wa kila Billy inapiga kwa kazi ya kufungua: 2 kazi * 9 dakika/kazi = 18 dakika
+Kisha, angalia muda wa kila Anna inafanya kufuta chakula: 3 dakika/kama * 10 kama = 30 dakika
+Kisha, angalia muda ambao Anna inafanya zaidi kuliko Billy: 30 dakika - 18 dakika = 12 dakika
+Kisha, angalia muda wa kufanya kila chakula kwa kila chakula ili kuangalia muda wa kufanya chakula kwa kila mtu: 12 dakika / 2 dakika/chakula = 6 chakula
+Jibu ni 6.
+
+Maelezo: Kuna chakula chini ya rangi ya mwelekeo, chakula chini ya rangi ya mwelekeo, na chakula chini ya rangi ya mwelekeo. Kuna chakula chini ya rangi ya mwelekeo 10. Chakula chini ya rangi ya mwelekeo ni 3 baada ya chakula chini ya rangi ya mwelekeo, na kuna chakula chini ya rangi ya mwelekeo 13 chini ya chakula chini ya rangi ya mwelekeo na chakula chini ya rangi ya mwelekeo. Kwa nini kuna chakula chini ya rangi ya mwelekeo?
+Jibu: Kuna 10 x 3 = 30 chakula chini ya rangi ya mwelekeo.
+Jibu: Jumla ya chakula chini ya rangi ya mwelekeo na chakula chini ya rangi ya mwelekeo ni 10 + 30 = 40.
+Jibu: Kwa hiyo, kuna 40 - 13 = 27 chakula chini ya rangi ya mwelekeo.
+Jibu: Kwa hiyo, kuna 40 + 27 = 67 chakula chini ya rangi ya mwelekeo.
+Jibu: The answer is 67.
+
+Mchakato: Donald ndiye 3 ndani ya kumbukumbu ya Paul.
+Jibu: Kumbukumbu ya Paul ni 3.
+Mchakato: Kumbukumbu ya Paul ni 3 * 2 = 6 kumbukumbu.
+Jibu: Kumbukumbu ya Donald ni 6 + 3 = 9 kumbukumbu.
+Mchakato: Jibu ni 9.
+
+Sauti: Ili kuwa na uwezo wa kufuta, Rocky inapata mchakato wa kufuta 4 miwa kulingana na siku ya kwanza ya kuendeleza. Rocky inapata mchakato wa kufuta mchakato wa kufuta wa siku ya kwanza kwa kufuta mchakato wa kufuta wa siku ya kwanza. Kwa nini mchakato wa kufuta wa siku ya kwanza wa Rocky ni 4 miwa?
+Jibu: Siku ya kwanza: 4
+Siku ya kwanza: 4(2)=8
+Siku ya kwanza: 8(3)=24
+Jumla: 4+8+24=36 miwa
+The answer is 36.

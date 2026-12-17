@@ -1,0 +1,41 @@
+0.01.020.925 W load: control-looking token:     50 '<|tool_response>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.01.024.555 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.01.033.611 W load: '</s>' is a normal token here, removing it from EOG list
+0.04.929.548 I cmn          init: llama threadpool init, n_threads = 4
+0.04.931.711 I 
+0.04.933.869 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | LLAMAFILE = 1 | ACCELERATE = 1 | REPACK = 1 | 
+0.04.934.021 I compute_imatrix: tokenizing the input ..
+0.04.995.837 I compute_imatrix: tokenization took 61.864 ms
+0.04.995.854 I compute_imatrix: computing over 64 chunks, n_ctx=512, batch_size=2048, n_seq=4
+0.14.730.880 I compute_imatrix: 9.73 seconds per pass - ETA 2.58 minutes
+[1]8.4916,[2]17.8871,[3]25.2209,[4]27.2566,[5]26.2779,[6]29.7138,[7]28.5433,[8]26.8871,0.53.303.479 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+0.53.303.479 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+
+[9]28.0355,[10]29.2666,[11]31.9525,[12]32.7230,[13]32.0753,[14]31.7563,[15]29.8201,[16]30.1639,1.52.186.533 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+1.52.186.574 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+
+[17]29.7472,[18]29.0132,[19]27.2557,[20]26.8902,[21]27.2534,[22]27.1272,[23]26.0078,[24]26.7372,[25]27.7501,[26]27.2794,[27]27.2272,[28]27.4157,2.59.635.473 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+2.59.635.474 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+
+[29]27.3724,[30]27.1014,[31]27.3400,[32]26.3649,[33]26.6726,[34]26.7206,[35]27.5285,[36]27.3160,4.05.730.102 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+4.05.730.103 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+
+[37]27.5619,[38]27.3285,[39]27.4839,[40]28.0738,[41]28.0910,[42]28.1420,[43]28.3837,[44]29.2024,[45]29.9360,[46]30.0262,[47]29.6590,[48]29.6676,5.22.791.699 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+5.22.791.701 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+
+[49]29.6169,[50]28.8739,[51]29.1721,[52]29.1264,[53]29.3396,[54]28.8496,[55]28.0986,[56]28.5970,6.28.145.757 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+6.28.145.758 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+
+[57]29.0112,[58]29.3059,[59]29.9149,[60]30.0264,[61]30.1454,[62]30.0891,[63]30.8098,[64]31.0929,
+Final estimate: PPL = 31.0929 +/- 1.18891
+7.14.645.129 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+7.14.645.130 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+
+

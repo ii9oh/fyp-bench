@@ -1,0 +1,4 @@
+Still waiting to acquire lock on /Users/sohaib/Desktop/APU/Semester 2/RMCE/final assignment/fyp-bench/models/hf/Qwen3.5-2B/.cache/huggingface/.gitignore.lock (elapsed: 0.2 seconds)
+Still waiting to acquire lock on /Users/sohaib/Desktop/APU/Semester 2/RMCE/final assignment/fyp-bench/models/hf/Qwen3.5-2B/.cache/huggingface/.gitignore.lock (elapsed: 0.2 seconds)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+path=/Users/sohaib/Desktop/APU/Semester 2/RMCE/final assignment/fyp-bench/models/hf/Qwen3.5-2B

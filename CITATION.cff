@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the dissertation below."
+type: software
+title: "fyp-bench: harness, analysis and results for Capability-Resolved Benchmarking of Deployment-Grade Quantization for Small Language Models on Smartphones"
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT
+repository-code: "https://github.com/ii9oh/fyp-bench"
+authors:
+  - family-names: Alamodi
+    given-names: Sohaib Mohammed Hasan
+    email: TP140148@mail.apu.edu.my
+    affiliation: Asia Pacific University of Technology & Innovation
+keywords:
+  - quantization
+  - small language models
+  - on-device inference
+  - llama.cpp
+  - GGUF
+  - benchmarking
+  - smartphones
+preferred-citation:
+  type: thesis
+  thesis-type: "Master of Science in Artificial Intelligence dissertation"
+  title: "Capability-Resolved Benchmarking of Deployment-Grade Quantization for Small Language Models on Smartphones"
+  authors:
+    - family-names: Alamodi
+      given-names: Sohaib Mohammed Hasan
+  institution:
+    name: Asia Pacific University of Technology & Innovation
+    city: Kuala Lumpur
+    country: MY
+  year: 2026
+  # url: "https://..."   (add the thesis link when it is online)

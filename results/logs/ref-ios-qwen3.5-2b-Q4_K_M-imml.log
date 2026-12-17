@@ -1,0 +1,32 @@
+30 items to run (0 already in ref-ios-qwen3.5-2b-Q4_K_M-imml.jsonl)
+[1/30   3%] mmlu-107                 correct=1 decode=28.5 tok/s item=0.6s elapsed=0.0m eta=0.4m
+[2/30   7%] mmlu-124                 correct=0 decode=30.7 tok/s item=0.3s elapsed=0.0m eta=0.3m
+[3/30  10%] mmlu-394                 correct=1 decode=30.7 tok/s item=0.4s elapsed=0.0m eta=0.2m
+[4/30  13%] arc-MCAS_2006_9_44       correct=1 decode=30.6 tok/s item=0.5s elapsed=0.0m eta=0.2m
+[5/30  17%] arc-Mercury_7166425      correct=1 decode=31.0 tok/s item=0.5s elapsed=0.1m eta=0.3m
+[6/30  20%] arc-Mercury_7186568      correct=1 decode=30.7 tok/s item=0.3s elapsed=0.1m eta=0.2m
+[7/30  23%] hellaswag-712            correct=1 decode=30.6 tok/s item=0.5s elapsed=0.1m eta=0.2m
+[8/30  27%] hellaswag-951            correct=1 decode=29.1 tok/s item=0.5s elapsed=0.1m eta=0.2m
+[9/30  30%] hellaswag-1085           correct=0 decode=27.3 tok/s item=0.4s elapsed=0.1m eta=0.2m
+[10/30  33%] gsm8k-263                correct=1 decode=31.9 tok/s item=9.6s elapsed=0.2m eta=0.5m
+[11/30  37%] gsm8k-265                correct=1 decode=34.4 tok/s item=10.7s elapsed=0.4m eta=0.7m
+[12/30  40%] gsm8k-284                correct=1 decode=34.2 tok/s item=12.4s elapsed=0.6m eta=1.0m
+[13/30  43%] mgsm-en-0                correct=1 decode=27.1 tok/s item=11.8s elapsed=0.8m eta=1.1m
+[14/30  47%] mgsm-en-11               correct=1 decode=23.7 tok/s item=21.9s elapsed=1.2m eta=1.4m
+[15/30  50%] mgsm-en-20               correct=0 decode=21.8 tok/s item=24.1s elapsed=1.6m eta=1.6m
+[16/30  53%] mgsm-zh-0                correct=1 decode=21.3 tok/s item=11.8s elapsed=1.8m eta=1.6m
+[17/30  57%] mgsm-zh-11               correct=0 decode=21.3 tok/s item=24.7s elapsed=2.2m eta=1.7m
+[18/30  60%] mgsm-zh-20               correct=0 decode=21.6 tok/s item=24.4s elapsed=2.6m eta=1.8m
+[19/30  63%] mgsm-ja-0                correct=0 decode=22.3 tok/s item=7.7s elapsed=2.8m eta=1.6m
+[20/30  67%] mgsm-ja-11               correct=0 decode=21.9 tok/s item=24.2s elapsed=3.2m eta=1.6m
+[21/30  70%] mgsm-ja-20               correct=0 decode=21.8 tok/s item=24.3s elapsed=3.6m eta=1.5m
+[22/30  73%] mgsm-th-0                correct=1 decode=21.9 tok/s item=14.0s elapsed=3.8m eta=1.4m
+[23/30  77%] mgsm-th-11               correct=1 decode=21.7 tok/s item=19.9s elapsed=4.1m eta=1.3m
+[24/30  80%] mgsm-th-20               correct=0 decode=21.3 tok/s item=24.9s elapsed=4.6m eta=1.1m
+[25/30  83%] mgsm-bn-0                correct=0 decode=21.2 tok/s item=15.8s elapsed=4.8m eta=1.0m
+[26/30  87%] mgsm-bn-11               correct=1 decode=21.2 tok/s item=18.2s elapsed=5.1m eta=0.8m
+[27/30  90%] mgsm-bn-20               correct=0 decode=20.8 tok/s item=25.8s elapsed=5.6m eta=0.6m
+[28/30  93%] mgsm-sw-0                correct=0 decode=20.5 tok/s item=23.6s elapsed=6.0m eta=0.4m
+[29/30  97%] mgsm-sw-11               correct=1 decode=19.8 tok/s item=26.5s elapsed=6.4m eta=0.2m
+[30/30 100%] mgsm-sw-20               correct=0 decode=19.0 tok/s item=28.1s elapsed=6.9m eta=0.0m
+results -> results/raw/ref-ios-qwen3.5-2b-Q4_K_M-imml.jsonl

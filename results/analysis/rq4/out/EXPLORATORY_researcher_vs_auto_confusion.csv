@@ -1,0 +1,13 @@
+subset,auto_correct,researcher_c2,n
+all,0,0,40
+all,0,1,1
+all,1,0,2
+all,1,1,37
+excl_2_exposed,0,0,39
+excl_2_exposed,0,1,1
+excl_2_exposed,1,0,2
+excl_2_exposed,1,1,36
+excl_defective_refs,0,0,37
+excl_defective_refs,0,1,1
+excl_defective_refs,1,0,2
+excl_defective_refs,1,1,37

@@ -1,0 +1,12 @@
+file,setting,VmHWM_kB,VmRSS_kB,RssAnon_kB,RssFile_kB,VmHWM_change_pct,RssAnon_change_pct,RssFile_change_pct
+Qwen3.5-2B-Q4_K_M-imml.gguf,default,2739744,2739744,1492356,1247136,,,
+Qwen3.5-2B-Q4_K_M-imml.gguf,--no-mmap,,,,,,,
+Qwen3.5-4B-Q4_K_M.gguf,default,5781288,5781288,3136524,2644516,,,
+Qwen3.5-4B-Q4_K_M.gguf,--no-mmap,,,,,,,
+gemma-4-E2B-it-Q4_K_M.gguf,default,4770852,4734384,1597280,3136848,,,
+gemma-4-E2B-it-Q4_K_M.gguf,--no-mmap,,,,,,,
+Qwen3.5-2B-Q4_K_M-imml.gguf,--load-mode none,1912304,1912304,1901804,10244,-30.20,27.44,-99.18
+Qwen3.5-4B-Q4_K_M.gguf,--load-mode none,3598440,3598440,3585128,13056,-37.76,14.30,-99.51
+gemma-4-E2B-it-Q4_K_M.gguf,--load-mode none,3842856,3842856,3829532,13068,-19.45,139.75,-99.58
+gemma-4-E2B-it-Q4_K_M.gguf,--lazy-mode on,3061608,3061608,1597308,1464044,-35.83,0.00,-53.33
+gemma-4-E2B-it-Q4_K_M.gguf,--load-mode none --lazy-mode on,1961856,1961856,1947896,13704,-58.88,21.95,-99.56

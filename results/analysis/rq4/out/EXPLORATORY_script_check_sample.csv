@@ -1,0 +1,22 @@
+scope,n,rule1_judge1,rule1_judge0,rule0_judge1,rule0_judge0
+sample zh/ja/th/bn,468,89,14,0,365
+sample zh/ja/th/bn llama-3.2-1b-instruct F16,24,0,0,0,24
+sample zh/ja/th/bn llama-3.2-1b-instruct Q4_K_M,24,0,0,0,24
+sample zh/ja/th/bn llama-3.2-1b-instruct Q4_K_M-imml,24,0,0,0,24
+sample zh/ja/th/bn llama-3.2-1b-instruct Q2_K-imml,24,1,0,0,23
+sample zh/ja/th/bn qwen3.5-2b F16,24,3,0,0,21
+sample zh/ja/th/bn qwen3.5-2b Q4_K_M,24,2,0,0,22
+sample zh/ja/th/bn qwen3.5-2b Q4_K_M-imml,24,2,0,0,22
+sample zh/ja/th/bn qwen3.5-2b Q2_K-imml,24,24,0,0,0
+sample zh/ja/th/bn gemma-4-e2b-it Q8_0-cpu,24,1,5,0,18
+sample zh/ja/th/bn gemma-4-e2b-it Q4_K_M,24,0,5,0,19
+sample zh/ja/th/bn gemma-4-e2b-it Q4_K_M-imml,24,4,3,0,17
+sample zh/ja/th/bn gemma-4-e2b-it Q2_K-imml,24,23,0,0,1
+sample zh/ja/th/bn phi-4-mini-instruct Q8_0,24,0,0,0,24
+sample zh/ja/th/bn phi-4-mini-instruct Q4_K_M,24,0,0,0,24
+sample zh/ja/th/bn phi-4-mini-instruct Q4_K_M-imml,24,0,0,0,24
+sample zh/ja/th/bn phi-4-mini-instruct Q2_K-imml,24,9,1,0,14
+sample zh/ja/th/bn qwen3.5-4b Q8_0-cpu,12,0,0,0,12
+sample zh/ja/th/bn qwen3.5-4b Q4_K_M,24,0,0,0,24
+sample zh/ja/th/bn qwen3.5-4b Q4_K_M-imml,24,0,0,0,24
+sample zh/ja/th/bn qwen3.5-4b Q2_K-imml,24,20,0,0,4

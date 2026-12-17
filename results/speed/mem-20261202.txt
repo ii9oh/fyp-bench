@@ -1,0 +1,11 @@
+Qwen3.5-2B-Q4_K_M-imml.gguf default: VmHWM:	 2739744 kB VmRSS:	 2739744 kB RssAnon:	 1492356 kB RssFile:	 1247136 kB 
+Qwen3.5-2B-Q4_K_M-imml.gguf --no-mmap: 
+Qwen3.5-4B-Q4_K_M.gguf default: VmHWM:	 5781288 kB VmRSS:	 5781288 kB RssAnon:	 3136524 kB RssFile:	 2644516 kB 
+Qwen3.5-4B-Q4_K_M.gguf --no-mmap: 
+gemma-4-E2B-it-Q4_K_M.gguf default: VmHWM:	 4770852 kB VmRSS:	 4734384 kB RssAnon:	 1597280 kB RssFile:	 3136848 kB 
+gemma-4-E2B-it-Q4_K_M.gguf --no-mmap: 
+Qwen3.5-2B-Q4_K_M-imml.gguf --load-mode none: VmHWM:	 1912304 kB VmRSS:	 1912304 kB RssAnon:	 1901804 kB RssFile:	 10244 kB 
+Qwen3.5-4B-Q4_K_M.gguf --load-mode none: VmHWM:	 3598440 kB VmRSS:	 3598440 kB RssAnon:	 3585128 kB RssFile:	 13056 kB 
+gemma-4-E2B-it-Q4_K_M.gguf --load-mode none: VmHWM:	 3842856 kB VmRSS:	 3842856 kB RssAnon:	 3829532 kB RssFile:	 13068 kB 
+gemma-4-E2B-it-Q4_K_M.gguf --lazy-mode on: VmHWM:	 3061608 kB VmRSS:	 3061608 kB RssAnon:	 1597308 kB RssFile:	 1464044 kB 
+gemma-4-E2B-it-Q4_K_M.gguf --load-mode none --lazy-mode on: VmHWM:	 1961856 kB VmRSS:	 1961856 kB RssAnon:	 1947896 kB RssFile:	 13704 kB 

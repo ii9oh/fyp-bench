@@ -1,0 +1,25 @@
+waiting for the phone...
+vendor/llama.cpp/build-android/bin/llama-bench: 1 file pushed, 0 skipped. 8.5 MB/s (7256 bytes in 0.001s)
+vendor/llama.cpp/build-android/bin/libggml-base.so: 1 file pushed, 0 skipped. 227.8 MB/s (7027144 bytes in 0.029s)
+vendor/llama.cpp/build-android/bin/libggml-cpu.so: 1 file pushed, 0 skipped. 141.1 MB/s (4814488 bytes in 0.033s)
+vendor/llama.cpp/build-android/bin/libggml.so: 1 file pushed, 0 skipped. 248.9 MB/s (645584 bytes in 0.002s)
+vendor/llama.cpp/build-android/bin/libllama-bench-impl.so: 1 file pushed, 0 skipped. 130.1 MB/s (4489712 bytes in 0.033s)
+vendor/llama.cpp/build-android/bin/libllama-cli-impl.so: 1 file pushed, 0 skipped. 396.3 MB/s (3226384 bytes in 0.008s)
+vendor/llama.cpp/build-android/bin/libllama-common.so: 1 file pushed, 0 skipped. 161.5 MB/s (83004864 bytes in 0.490s)
+vendor/llama.cpp/build-android/bin/libllama-server-impl.so: 1 file pushed, 0 skipped. 134.5 MB/s (52984784 bytes in 0.376s)
+vendor/llama.cpp/build-android/bin/libllama.so: 1 file pushed, 0 skipped. 133.2 MB/s (40728872 bytes in 0.292s)
+vendor/llama.cpp/build-android/bin/libmtmd.so: 1 file pushed, 0 skipped. 114.3 MB/s (21115832 bytes in 0.176s)
+10 files pushed, 0 skipped. 137.4 MB/s (218044920 bytes in 1.514s)
+# a1: -p 128 -n 64 -t 2,4,6,8  (models models/Llama-3.2-1B-Instruct-Q4_K_M.gguf, Sat Nov 28 10:34:37 +03 2026)
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       2 |           pp128 |         17.03 ± 0.01 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       2 |            tg64 |          7.72 ± 0.01 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       4 |           pp128 |         28.23 ± 0.15 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       4 |            tg64 |          8.78 ± 0.04 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       6 |           pp128 |         38.94 ± 0.10 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       6 |            tg64 |          9.28 ± 0.01 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       8 |           pp128 |         50.28 ± 0.18 |
+| llama 1B Q4_K - Medium         | 762.81 MiB |     1.24 B | CPU        |       8 |            tg64 |          9.18 ± 0.05 |
+
+build: 5e03bdd (1)

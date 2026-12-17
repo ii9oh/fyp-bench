@@ -1,0 +1,18 @@
+device,stratum,k,n,acc_pct,lo,hi,p_vs_mac_metal,sources
+iPhone Metal (app),overall,494,810,60.99,57.58,64.29,1.0,results/raw/20261203-174731-ios-qwen3.5-2b-Q4_K_M-imml.jsonl
+iPhone Metal (app),cap:knowledge,130,200,65.0,58.16,71.27,1.0,results/raw/20261203-174731-ios-qwen3.5-2b-Q4_K_M-imml.jsonl
+iPhone Metal (app),cap:commonsense,275,400,68.75,64.05,73.1,1.0,results/raw/20261203-174731-ios-qwen3.5-2b-Q4_K_M-imml.jsonl
+iPhone Metal (app),cap:maths,89,210,42.38,35.89,49.14,1.0,results/raw/20261203-174731-ios-qwen3.5-2b-Q4_K_M-imml.jsonl
+iPhone Metal (app),cap:multilingual,68,180,37.78,31.02,45.05,1.0,results/raw/20261203-174731-ios-qwen3.5-2b-Q4_K_M-imml.jsonl
+Mac Metal,overall,494,810,60.99,57.58,64.29,,results/quant/acc/mac-qwen3.5-2b-Q4_K_M-imml.jsonl;results/quant/acc/mac-qwen3.5-2b-Q4_K_M-imml-mc.jsonl
+Mac Metal,cap:knowledge,130,200,65.0,58.16,71.27,,results/quant/acc/mac-qwen3.5-2b-Q4_K_M-imml.jsonl;results/quant/acc/mac-qwen3.5-2b-Q4_K_M-imml-mc.jsonl
+Mac Metal,cap:commonsense,275,400,68.75,64.05,73.1,,results/quant/acc/mac-qwen3.5-2b-Q4_K_M-imml.jsonl;results/quant/acc/mac-qwen3.5-2b-Q4_K_M-imml-mc.jsonl
+Mac Metal,cap:maths,89,210,42.38,35.89,49.14,,results/quant/acc/mac-qwen3.5-2b-Q4_K_M-imml.jsonl;results/quant/acc/mac-qwen3.5-2b-Q4_K_M-imml-mc.jsonl
+Mac Metal,cap:multilingual,68,180,37.78,31.02,45.05,,results/quant/acc/mac-qwen3.5-2b-Q4_K_M-imml.jsonl;results/quant/acc/mac-qwen3.5-2b-Q4_K_M-imml-mc.jsonl
+Android CPU,overall,502,810,61.98,58.58,65.25,0.36629400670329104,results/quant/acc/android-qwen3.5-2b-Q4_K_M-imml-math30.jsonl;results/quant/acc/android-qwen3.5-2b-Q4_K_M-imml-mc.jsonl
+Android CPU,cap:knowledge,134,200,67.0,60.22,73.14,0.21875,results/quant/acc/android-qwen3.5-2b-Q4_K_M-imml-math30.jsonl;results/quant/acc/android-qwen3.5-2b-Q4_K_M-imml-mc.jsonl
+Android CPU,cap:commonsense,275,400,68.75,64.05,73.1,1.0,results/quant/acc/android-qwen3.5-2b-Q4_K_M-imml-math30.jsonl;results/quant/acc/android-qwen3.5-2b-Q4_K_M-imml-mc.jsonl
+Android CPU,cap:maths,93,210,44.29,37.73,51.05,0.6654658120766186,results/quant/acc/android-qwen3.5-2b-Q4_K_M-imml-math30.jsonl;results/quant/acc/android-qwen3.5-2b-Q4_K_M-imml-mc.jsonl
+Android CPU,cap:multilingual,69,180,38.33,31.54,45.61,1.0,results/quant/acc/android-qwen3.5-2b-Q4_K_M-imml-math30.jsonl;results/quant/acc/android-qwen3.5-2b-Q4_K_M-imml-mc.jsonl
+Mac CPU,cap:maths,86,210,40.95,34.52,47.71,0.7492586247608415,results/quant/acc/mac-qwen3.5-2b-Q4_K_M-imml-cpu.jsonl
+Mac CPU,cap:multilingual,66,180,36.67,29.97,43.92,0.8714146793645341,results/quant/acc/mac-qwen3.5-2b-Q4_K_M-imml-cpu.jsonl

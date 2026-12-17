@@ -1,0 +1,100 @@
+{
+  "plan_id": "ios-ladder-gemma4e2b-2026-12-06",
+  "platform_engine_args": {
+    "android": [
+      "-c",
+      "4096",
+      "-t",
+      "8",
+      "--jinja",
+      "--cache-ram",
+      "0"
+    ],
+    "ios": [
+      "-c",
+      "4096",
+      "-ngl",
+      "99",
+      "--jinja",
+      "--cache-ram",
+      "0"
+    ]
+  },
+  "min_cooldown_s": 120,
+  "idle_baseline_s": 30,
+  "cooldown_between_items_s": 0,
+  "receiver_url": "http://192.168.8.112:8765/upload",
+  "receiver_token": "QIbf5eaCpegrhsP7wVQ9gQ",
+  "jobs": [
+    {
+      "job_id": "gemma-4-e2b-it__Q8_0",
+      "model": "gemma-4-e2b-it",
+      "method": "gguf",
+      "variant": "Q8_0",
+      "bits": 8,
+      "file": "gemma-4-E2B-it-Q8_0.gguf",
+      "sha256": "827713f3b9a415771766fcf414cb0e1b3058bda9c0741a4a4fc2fdc4560f1065",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "gemma-4-e2b-it__Q4_K_M",
+      "model": "gemma-4-e2b-it",
+      "method": "gguf",
+      "variant": "Q4_K_M",
+      "bits": 4,
+      "file": "gemma-4-E2B-it-Q4_K_M.gguf",
+      "sha256": "bdf11791220f39d71edc032903b726af956ccdf066363f6389fbfd1fa83469a3",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "gemma-4-e2b-it__gguf-imatrix__Q4_K_M-imml",
+      "model": "gemma-4-e2b-it",
+      "method": "gguf-imatrix",
+      "variant": "Q4_K_M-imml",
+      "bits": 4,
+      "file": "gemma-4-E2B-it-Q4_K_M-imml.gguf",
+      "sha256": "69d8eb6de4d3a757a2b973345e8c37ccacd1fc330ca077751567bbdc56b029b2",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "gemma-4-e2b-it__gguf-imatrix__Q3_K_M-imml",
+      "model": "gemma-4-e2b-it",
+      "method": "gguf-imatrix",
+      "variant": "Q3_K_M-imml",
+      "bits": 3,
+      "file": "gemma-4-E2B-it-Q3_K_M-imml.gguf",
+      "sha256": "fd4e814272ba22ec2c8fbe99c0ab1cdd004d2d95777504a13a7b488aa6669b50",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    },
+    {
+      "job_id": "gemma-4-e2b-it__gguf-imatrix__Q2_K-imml",
+      "model": "gemma-4-e2b-it",
+      "method": "gguf-imatrix",
+      "variant": "Q2_K-imml",
+      "bits": 2,
+      "file": "gemma-4-E2B-it-Q2_K-imml.gguf",
+      "sha256": "cf7ce33b4afe62fb98495d88469d467232799a890ccc24d57a65ac9c94214e5c",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": ""
+    }
+  ]
+}

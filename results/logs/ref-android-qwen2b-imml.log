@@ -1,0 +1,55 @@
+vendor/llama.cpp/build-android/bin/llama-server: 1 file pushed, 0 skipped. 16.6 MB/s (7280 bytes in 0.000s)
+vendor/llama.cpp/build-android/bin/llama-cli: 1 file pushed, 0 skipped. 42.3 MB/s (7288 bytes in 0.000s)
+vendor/llama.cpp/build-android/bin/llama-bench: 1 file pushed, 0 skipped. 49.8 MB/s (7256 bytes in 0.000s)
+vendor/llama.cpp/build-android/bin/libggml-base.so: 1 file pushed, 0 skipped. 261.5 MB/s (7027144 bytes in 0.026s)
+vendor/llama.cpp/build-android/bin/libggml-cpu.so: 1 file pushed, 0 skipped. 129.9 MB/s (4814488 bytes in 0.035s)
+vendor/llama.cpp/build-android/bin/libggml.so: 1 file pushed, 0 skipped. 261.2 MB/s (645584 bytes in 0.002s)
+vendor/llama.cpp/build-android/bin/libllama-bench-impl.so: 1 file pushed, 0 skipped. 186.0 MB/s (4489712 bytes in 0.023s)
+vendor/llama.cpp/build-android/bin/libllama-cli-impl.so: 1 file pushed, 0 skipped. 138.5 MB/s (3226384 bytes in 0.022s)
+vendor/llama.cpp/build-android/bin/libllama-common.so: 1 file pushed, 0 skipped. 165.5 MB/s (83004864 bytes in 0.478s)
+vendor/llama.cpp/build-android/bin/libllama-server-impl.so: 1 file pushed, 0 skipped. 107.9 MB/s (52984784 bytes in 0.468s)
+vendor/llama.cpp/build-android/bin/libllama.so: 1 file pushed, 0 skipped. 84.8 MB/s (40728872 bytes in 0.458s)
+vendor/llama.cpp/build-android/bin/libmtmd.so: 1 file pushed, 0 skipped. 150.1 MB/s (21115832 bytes in 0.134s)
+12 files pushed, 0 skipped. 118.8 MB/s (218059488 bytes in 1.750s)
+8080
+{"status":"ok"}
+Device: C51 | Android 14
+Engine args: -c 4096 -t 8 --jinja --cache-ram 0
+bench.runner flag: --engine-args '-c 4096 -t 8 --jinja --cache-ram 0'
+30 items to run (0 already in ref-android-qwen2b-imml.jsonl)
+[1/30   3%] mmlu-107                 correct=1 decode=3.1 tok/s item=3.3s elapsed=0.1m eta=1.6m
+[2/30   7%] mmlu-124                 correct=0 decode=4.3 tok/s item=4.7s elapsed=0.1m eta=1.9m
+[3/30  10%] mmlu-394                 correct=1 decode=4.9 tok/s item=4.1s elapsed=0.2m eta=1.8m
+[4/30  13%] arc-MCAS_2006_9_44       correct=1 decode=5.1 tok/s item=5.8s elapsed=0.3m eta=1.9m
+[5/30  17%] arc-Mercury_7166425      correct=1 decode=5.1 tok/s item=4.6s elapsed=0.4m eta=1.9m
+[6/30  20%] arc-Mercury_7186568      correct=1 decode=5.1 tok/s item=4.2s elapsed=0.4m eta=1.8m
+[7/30  23%] hellaswag-712            correct=1 decode=3.6 tok/s item=5.1s elapsed=0.5m eta=1.7m
+[8/30  27%] hellaswag-951            correct=1 decode=5.0 tok/s item=6.5s elapsed=0.6m eta=1.8m
+[9/30  30%] hellaswag-1085           correct=0 decode=4.7 tok/s item=5.2s elapsed=0.7m eta=1.7m
+[10/30  33%] gsm8k-263                correct=1 decode=4.4 tok/s item=69.9s elapsed=1.9m eta=3.8m
+[11/30  37%] gsm8k-265                correct=1 decode=4.4 tok/s item=88.1s elapsed=3.4m eta=5.8m
+[12/30  40%] gsm8k-284                correct=1 decode=4.4 tok/s item=105.9s elapsed=5.1m eta=7.7m
+[13/30  43%] mgsm-en-0                correct=1 decode=4.4 tok/s item=71.8s elapsed=6.3m eta=8.3m
+[14/30  47%] mgsm-en-11               correct=1 decode=4.4 tok/s item=120.4s elapsed=8.3m eta=9.5m
+[15/30  50%] mgsm-en-20               correct=0 decode=4.4 tok/s item=122.0s elapsed=10.4m eta=10.4m
+[16/30  53%] mgsm-zh-0                correct=1 decode=4.4 tok/s item=64.5s elapsed=11.4m eta=10.0m
+[17/30  57%] mgsm-zh-11               correct=0 decode=4.4 tok/s item=120.4s elapsed=13.4m eta=10.3m
+[18/30  60%] mgsm-zh-20               correct=0 decode=4.2 tok/s item=126.3s elapsed=15.5m eta=10.4m
+[19/30  63%] mgsm-ja-0                correct=1 decode=4.5 tok/s item=74.3s elapsed=16.8m eta=9.7m
+[20/30  67%] mgsm-ja-11               correct=0 decode=4.4 tok/s item=122.9s elapsed=18.8m eta=9.4m
+[21/30  70%] mgsm-ja-20               correct=0 decode=4.3 tok/s item=121.3s elapsed=20.9m eta=8.9m
+[22/30  73%] mgsm-th-0                correct=1 decode=4.4 tok/s item=64.7s elapsed=21.9m eta=8.0m
+[23/30  77%] mgsm-th-11               correct=1 decode=4.4 tok/s item=96.1s elapsed=23.5m eta=7.2m
+[24/30  80%] mgsm-th-20               correct=0 decode=4.4 tok/s item=112.5s elapsed=25.4m eta=6.4m
+[25/30  83%] mgsm-bn-0                correct=0 decode=4.4 tok/s item=81.1s elapsed=26.8m eta=5.4m
+[26/30  87%] mgsm-bn-11               correct=1 decode=4.4 tok/s item=75.6s elapsed=28.0m eta=4.3m
+[27/30  90%] mgsm-bn-20               correct=0 decode=4.4 tok/s item=125.4s elapsed=30.1m eta=3.3m
+[28/30  93%] mgsm-sw-0                correct=0 decode=4.4 tok/s item=124.8s elapsed=32.2m eta=2.3m
+[29/30  97%] mgsm-sw-11               correct=1 decode=4.3 tok/s item=125.0s elapsed=34.3m eta=1.2m
+[30/30 100%] mgsm-sw-20               correct=0 decode=4.3 tok/s item=124.8s elapsed=36.4m eta=0.0m
+results -> results/raw/ref-android-qwen2b-imml.jsonl
+items compared: 30 (only in A: 0, only in B: 0)
+identical text:   30/30 (100.0%)
+identical tokens: 30/30 (100.0%)  (prompt_tokens and output_tokens)
+
+PARITY: 100% IDENTICAL

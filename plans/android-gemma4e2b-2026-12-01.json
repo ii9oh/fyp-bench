@@ -1,0 +1,44 @@
+{
+  "plan_id": "android-gemma4e2b-2026-12-01",
+  "platform_engine_args": {
+    "android": [
+      "-c",
+      "4096",
+      "-t",
+      "8",
+      "--jinja",
+      "--cache-ram",
+      "0"
+    ],
+    "ios": [
+      "-c",
+      "4096",
+      "-ngl",
+      "99",
+      "--jinja",
+      "--cache-ram",
+      "0"
+    ]
+  },
+  "min_cooldown_s": 120,
+  "idle_baseline_s": 30,
+  "cooldown_between_items_s": 0,
+  "receiver_url": "http://192.168.8.112:8765/upload",
+  "receiver_token": "45uazCpV8uszPXBBs7K7TQ",
+  "jobs": [
+    {
+      "job_id": "gemma-4-e2b-it__Q4_K_M",
+      "model": "gemma-4-e2b-it",
+      "method": "gguf",
+      "variant": "Q4_K_M",
+      "bits": 4,
+      "file": "gemma-4-E2B-it-Q4_K_M.gguf",
+      "sha256": "bdf11791220f39d71edc032903b726af956ccdf066363f6389fbfd1fa83469a3",
+      "requests": "smoke30-nothink.jsonl",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "notes": "parity run, stock Q4_K_M (no imatrix)"
+    }
+  ]
+}

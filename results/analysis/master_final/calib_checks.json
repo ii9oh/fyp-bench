@@ -1,0 +1,109 @@
+{
+ "imatrix_source": {
+  "phi-4-mini-instruct": {
+   "file": "Q8_0",
+   "evidence": "results/logs/final_mac.log L1714"
+  },
+  "llama-3.2-1b-instruct": {
+   "file": "F16",
+   "evidence": "results/logs/final_mac3.log L396"
+  },
+  "gemma-4-e2b-it": {
+   "file": "Q4_K_M",
+   "evidence": "results/logs/final_mac3.log L414"
+  },
+  "qwen3.5-4b": {
+   "file": "Q4_K_M",
+   "evidence": "results/logs/final_mac3.log L434"
+  },
+  "qwen3.5-2b": {
+   "file": "F16",
+   "evidence": "scripts/quant/run_mac.sh L40"
+  }
+ },
+ "imatrix_metadata": [
+  {
+   "file": "models/ladder/Llama-3.2-1B-Instruct-imatrix-ml.gguf",
+   "datasets": "data/quant/calib_ml.txt",
+   "chunk_count": 64,
+   "chunk_size": 512
+  },
+  {
+   "file": "models/ladder/Phi-4-mini-instruct-imatrix-ml.gguf",
+   "datasets": "data/quant/calib_ml.txt",
+   "chunk_count": 64,
+   "chunk_size": 512
+  },
+  {
+   "file": "models/ladder/Qwen3.5-4B-imatrix-ml.gguf",
+   "datasets": "data/quant/calib_ml.txt",
+   "chunk_count": 64,
+   "chunk_size": 512
+  },
+  {
+   "file": "models/ladder/gemma-4-E2B-it-imatrix-ml.gguf",
+   "datasets": "data/quant/calib_ml.txt",
+   "chunk_count": 64,
+   "chunk_size": 512
+  },
+  {
+   "file": "models/recipes/imatrix-en.gguf",
+   "datasets": "data/quant/calib_en.txt",
+   "chunk_count": 64,
+   "chunk_size": 512
+  },
+  {
+   "file": "models/recipes/imatrix-know.gguf",
+   "datasets": "data/quant/calib_know.txt",
+   "chunk_count": 64,
+   "chunk_size": 512
+  },
+  {
+   "file": "models/recipes/imatrix-ml.gguf",
+   "datasets": "data/quant/calib_ml.txt",
+   "chunk_count": 64,
+   "chunk_size": 512
+  }
+ ],
+ "leakage": {
+  "items": 1050,
+  "texts": [
+   "calib_en.txt",
+   "calib_know.txt",
+   "calib_ml.txt",
+   "eval_bn.txt",
+   "eval_en.txt",
+   "eval_ja.txt",
+   "eval_knowledge.txt",
+   "eval_sw.txt",
+   "eval_th.txt",
+   "eval_zh.txt"
+  ],
+  "prefix80_hits": 17,
+  "prefix80_hit_items": [
+   "arc-Mercury_400811",
+   "arc-Mercury_SC_LBS10597",
+   "arc-TIMSS_2003_8_pg47",
+   "mmlu-2524",
+   "mmlu-8607",
+   "mmlu-8618",
+   "mmlu-8907",
+   "mmlu-8943",
+   "mmlu-9037",
+   "mmlu-9058",
+   "mmlu-9080",
+   "mmlu-9153",
+   "mmlu-9215",
+   "mmlu-9248",
+   "mmlu-9390"
+  ],
+  "full_question_hits": 2,
+  "full_question_hit_items": [
+   "arc-Mercury_SC_LBS10597",
+   "arc-TIMSS_2003_8_pg47"
+  ],
+  "duplicates": 0,
+  "max_shingle13_share": 0.744,
+  "items_with_any_shingle13": 13
+ }
+}

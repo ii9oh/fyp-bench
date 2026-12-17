@@ -1,0 +1,15 @@
+label,judge1,judge2,n
+correctness,0,0,91
+correctness,0,1,2
+correctness,1,0,6
+correctness,1,1,21
+correctness,1,2,3
+correctness,2,0,2
+correctness,2,1,3
+correctness,2,2,102
+fluency,0,0,36
+fluency,1,0,6
+fluency,1,1,35
+fluency,1,2,13
+fluency,2,1,8
+fluency,2,2,138
